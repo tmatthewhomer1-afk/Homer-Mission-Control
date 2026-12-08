@@ -1,262 +1,248 @@
 {
-  "updatedAt": "2026-12-07T08:17:20.476923+00:00",
+  "updatedAt": "2026-12-08T02:27:21.951245+00:00",
   "categories": {
     "Top": [
       {
-        "id": "10681fcf021a9dee",
-        "title": "Israel’s Eisenkot says he has formed a new government for parliament approval - AP News",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+        "id": "70de818738e7b7f0",
+        "title": "A 17-year-old is indicted on murder charges in the Chinese chef's NYC subway beating death - AP News",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWhZaDB6NTd6SGY3cy00Z2UtUVhJWjVBSEZIeUtkaUF6RTdSR0xFVTBhZllEMDhOeV9oX1djMTRHSDRoa3NKQjdTUml6bXU3WkNMZG13UmpORzRrd2g0SGxySlBpWFlqemRuVkpqdHpuOFVxNTdTVnlES2tMT0JFdG1zVDh5a25PVGZIejZTZGgya1JqVWR2MXBHSFZNTjFmbEE?oc=5",
         "source": "AP News",
-        "published": "2026-12-07T00:25:00+00:00"
+        "published": "2026-12-07T23:23:00+00:00"
       },
       {
-        "id": "df85aede236171db",
-        "title": "Live Updates: Schumer Vows to Fight Trump, Expand Senate Majority Before Leaving Office - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1dy1pTmpUVmN2S1BPLUJ0NXBzUDVMWUxYOFV3ZXdBaXFCb3E0dEthaG40dlpqbUhLRmR6MEVpOU1SbGJfYXE4c1dMd0R4S3hxejJINnJaYzduNzdSLXUtQ2R0dTQxWFhvMEs2akEwYWtyMHM?oc=5",
-        "source": "The New York Times",
-        "published": "2026-12-07T03:45:00+00:00"
-      },
-      {
-        "id": "4355ac25987f8be2",
-        "title": "White House is using TikTok settlement money to pay for Trump’s DC construction projects - CNN",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaVg5ZjMzeThENGNuYXlCdG9FNzFtRWp5amxvbXZ1WkdXUjJ6UmZpanhQc1BISVZkTFpNdjhFdWhNdnRYYTBiU3FtM3dmMDVZWC1HM3Jra2Y2SlVwalo3Y0pWN0psc2p4QWRPWDRHLUxCQ1gzc20xMGdPNjd1cU5qcjN1X29aSC1UZlVRbU1ZYk1ZRXlaSUNPSVpKbw?oc=5",
-        "source": "CNN",
-        "published": "2026-12-07T03:14:00+00:00"
-      },
-      {
-        "id": "852e4e6dd4610a0c",
-        "title": "Outrage grows over death of Brooklyn chef following subway attack - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3MwWnBVeUJPbXo5YmlOTXFDMk1IM2lhZVd1ZkZUSXU1S3dFVWs4OURwWE4wM0F1dkxjUkhWMGNxWkdFU2hmcF9rcmx2ZlhIUjhZZ1RSSDNXdGUyZkVyQ3VyV1FwN0FEU2RIT0xBWGxKcU94bUZVVUg3My0xOC1iT0tZNENUbDJ1b1pEb1BrZllRT2QxRzZmU0JsVVh6NFJjdDZScHJR?oc=5",
-        "source": "NBC News",
-        "published": "2026-12-06T17:14:00+00:00"
-      },
-      {
-        "id": "486e7f6fea1f4253",
-        "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South - AP News",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzIxbUJqRlNXdkhaU2tUQk51dFFFbnJ4TXdVQUVobmFia0UyMkV0SnFrSzBNUDVtb2F3alB6ay1ueWQ4YjNORDZ3T2tXRmROa3V6T04tZHVmcEJvRld0N0ZDUFB5eHhabUc3aF9GR3FPeW9EZmd4LWxSVG15eGRmVjg1X2djVm5jSGduSUJB?oc=5",
-        "source": "AP News",
-        "published": "2026-12-07T01:50:00+00:00"
-      },
-      {
-        "id": "d5949ac2157a640b",
-        "title": "Why the GOP presidential primary is a \"jump ball\" - Axios",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4ySG1zUGZZajlDUWllUXcyWDA1Y1Vnd09nakZmYjVZQTFZUDVvTU56ZG9uNU5uTnlYSGVuMzJwYzAyZlZjOWRMcGhaZFE1SFIxQTBIdHRlZ3JVUVN0YWtYdTlHVmZ1YzJRR1dkdlotZUQ5OUdYVTFvV295MmpRZw?oc=5",
-        "source": "Axios",
-        "published": "2026-12-06T22:52:56+00:00"
-      },
-      {
-        "id": "a373d73855e44bff",
-        "title": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA?oc=5",
-        "source": "Reuters",
-        "published": "2026-12-07T05:08:02+00:00"
-      },
-      {
-        "id": "e019c8ee8be1b96e",
-        "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk?oc=5",
+        "id": "10a38dd96c515d6c",
+        "title": "White House uses $300m in settlement funds for Trump's DC projects - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqUVZuMU9MeW5fY21Jdl96QUVZR1VuV0FsZWVoTjFTUzc3cnNiT01Dc2EzckctV1EwNmYwUGdTU3YzRkY1S1puT1dpOEdFQmlZRjdnVDRPMlhjLUE?oc=5",
         "source": "BBC",
-        "published": "2026-12-07T00:45:21+00:00"
+        "published": "2026-12-07T20:59:09+00:00"
       },
       {
-        "id": "fb818a541fbcf890",
-        "title": "DOJ Conducting Criminal Probe Against Alice Huang, CBS Says - Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcC1meEliOE1PYXBVNDRWY1RRMWU3TUpyNUQwQS0tRVJjYkpreDVmeUNkMG4yVmc1cFdVa2xwVG02T014aEdKQk1ONTdTa1o2bDFGY0RfM09PNnRxQS1lTndRWTVUQTlNUGhEOV9ZN2R1d2I0cnJSUGx5b1lJbmwxWnY5S2ZGQlp0dXp4OWQyVDdTLVZhcEpZMEdZaTcyNHlWX3B5MVl6dnpmUGxmbWc?oc=5",
-        "source": "Bloomberg",
-        "published": "2026-12-06T23:48:23+00:00"
+        "id": "4710628c21eef35b",
+        "title": "Trump will attend Kennedy Center Honors, White House confirms - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3B3SFA0NHVCZWNGakE4RmJSUlUyLU9hYkhYNWtxUllzeDBCWHhsbE1lRmJqSGhpYkIxdENTMEdyMFVzSmpCeGkyTlhKRm16N2VpTEF3OThkVk41TklHNEljdC1aN2pxVFV3cHRNNFNZUEhpckNzRTh3aEZzZnhEZ0N3SXJaSGM4TG5wZjY1aGNaRnBUV1B1ZWxVSnJoeHZHRlpQcEZLQWxtREJqWDZhckN3?oc=5",
+        "source": "The Washington Post",
+        "published": "2026-12-07T22:01:48+00:00"
       },
       {
-        "id": "245b155daa414bb8",
-        "title": "Supreme Court to hear parental rights dispute involving Washington notification laws for runaway youth - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGtxUVFVM1Jud0U1OFE2YmlHRkFqVlVZb21PUk45MkttdkdiRFlvWnFhQll6bkZnZ3lva3lIR0JYSXVKSGEzbTNCRXRBVGliVDJydDdkNUdjOXJyWDB6UDZrNDM2RklqU2NWTk9zZkZSd2ZwY2p6Y1phY1JlOHNhckhaR3BSS1pveG9FMTZidHRnMVhtbV9FbS1seTJlOW1lRTVRV0Zia1hFTzF6?oc=5",
-        "source": "CBS News",
-        "published": "2026-12-06T20:41:43+00:00"
+        "id": "ef715b4bc38e9333",
+        "title": "Trump warns Democrats against a shutdown - Politico",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOGdQSU5RSEM0SHV0WFpiQnZibzJLUUhIVU93SXV5d20xZkd4TU16ZEVGUlg4SzZJRzZ2VjIzTEdUbUk3RVNYbWdLTExPY0U4UmVnS3V2TnZ4WkNGWEd6SmsxNnd0Ym42RlVuQXZVdTFwMlE2V2tsZFR0ckdSdnZpSTFMTGc5SGZNS1NvdXhVTmZDNnY3eGk1a3JZY20?oc=5",
+        "source": "Politico",
+        "published": "2026-12-08T00:50:10+00:00"
       },
       {
-        "id": "83bb3d2bc8b4cdbd",
-        "title": "India supertanker among vessels attacked off UAE over the weekend - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjdlTHo4X3JFLU5yN1VpaHUzNjJhWWxGbmhWTDZBeXVtUE5kWXNnSkVXeFFGcC1mMS1YLUFXa2EzdnFSMThQN2l5ZzFkOUtYWE9sOHFudmF6VjJsY1JXa3REMDFWb2NERjZuNmVkY3hieGxaN2xmWEdSclFLekxhekxWT3JJVElVNFg2dDRHSHlvSHB2ck84cEVDaEdSa2FpUTloU3gwNW8tNF80cVE?oc=5",
+        "id": "546615eca90597ed",
+        "title": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy - CNN",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ya3JWVUN0Mnk3RUlnZXFCdVJBTkE3RUVubmFmdlkyMGE0TEdrMzIzM291bXZ0N2hLbWRmVjF4RFJSeWJqbW9MWXE1LS1fZkFIa0NBSHZzcklieHdxTlB6ZFBfcHAzUUxJcFVnMnFxb09lbE5ZRUFtX0dKSQ?oc=5",
+        "source": "CNN",
+        "published": "2026-12-07T21:14:22+00:00"
+      },
+      {
+        "id": "fec13207d696ca5a",
+        "title": "Congress Reaches Deal on Aviation Safety - Newser",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbTUwcjVxeFNORmZzNGk5T254aTZXYUx5aFJEaWkzb0lBT2pmejE5SldEdkdYa3NyQnpVSkxHWGtSZER6YkdwaElKejVEYlIzYk9UaTJGYy1XTUtCVmYyWVVUMlpjWlVJbGxhZHJQQ2VTLTNrNG5kVnhrLVZrc3JKZW1tam05Z25D?oc=5",
+        "source": "Newser",
+        "published": "2026-12-07T19:41:00+00:00"
+      },
+      {
+        "id": "4c2062c38c9488f6",
+        "title": "Scores of Arkansas Lawyers With Altered Bar Results Will Lose Licenses - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDllREFnb0ZES3R4ZzQzUDFSVVZERndWS2RNaGRudmRCb0hrYlVxRUtKbU1IU2ZDR3hsVWRTQmVEUmQ5V2NZbE1RT0tJYjBZUzByYi02WFluOFhtRDhwbC1scXJCdTZjMFJsSUNGUnUzZzQ3YWhKWXRKNHJaX3I1Y3lZWjdKVHVFaTdSaVEtTUMwZkJhRXl4UTZn?oc=5",
+        "source": "The New York Times",
+        "published": "2026-12-07T20:07:47+00:00"
+      },
+      {
+        "id": "effb97ae7b8469b1",
+        "title": "Schumer succession jockeying begins: From the Politics Desk - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0tMQ25Lc2RtdjlaWTBlam9wa0N5OGhWX1M3am1xa1RfMktPaFZRc29scldqbzJhZmJ3emU2bzVERzZYVkZ6Q0VCSXhoRXZhcS1yNnFCZzZFSHRoV2ZfcEtJVEo5SUNDOElfTXR1NUc0dWNFMEI2UU5Va1ZLZHExdjFINmp4WjFIUUtWanV0OC04ZEdlZXZlbUxHeEhudEViV1NZRjE3eTBOMUE?oc=5",
+        "source": "NBC News",
+        "published": "2026-12-07T23:00:00+00:00"
+      },
+      {
+        "id": "08d087d2c24c4cc3",
+        "title": "Pete Hegseth Got the Horrifying Spectacle He Wanted With Nidal Hasan’s Execution - Slate",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbllrdlBqZGJLSTFfTFllNVhscTBBQk9OSzVMQURKOUh5WmZjR2dpanNrbkl2Z0ZaVjNrN3lOTXkwNTNhU1Z6WnBuaEtSSHU2aTZVaWkyX0p6bFVyWTJYQ0dXUGNZNmFXMVpLODNHdF9qU1lGRUcwcy1NT3U3SmI2aTZVdEY1YWRwaWhTbUNFd3h1QjF2QXJ3Wg?oc=5",
+        "source": "Slate",
+        "published": "2026-12-07T19:41:00+00:00"
+      },
+      {
+        "id": "40b0a89dd60d5761",
+        "title": "Navy says 14 sailors died by suicide, 124 attempted suicide across nine strike groups - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12dzktT2hFUUI1V1MwVnZ3UGFhMHcyZmJKS01sR2NvdVk1Q1pUM2ZIMXkwaVlIN29nOWJkUFMtbUxBVngyQUpNZmxsSU5FWkFEUWMzajluRkpyTGxkQjhsLVBmRU9fNU15X1hIc2RzTmE1cDBiZlHSAXtBVV95cUxPNTRBZWt5d24yRVo5UDNOei1JTXRYcEdZZS1MMkVTdmt4Mm9VdWFDM3Nhb180ZGtmTU9XMi1FYUZSOG11eExlbmwtNlJoeEJUb1JVRE1WMnJvUEw3SFRsbmlob2sxckVFbW5uSHBHNXJ5a1BfdFIta1FYUE0?oc=5",
+        "source": "The Hill",
+        "published": "2026-12-07T22:13:00+00:00"
+      },
+      {
+        "id": "e33ff6220517e05e",
+        "title": "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkk3c3YxR2tDb3pfcmc1T214MjRETzVXa3pSbVZnckRuSVBpM3FmLUdVYmdlUDJxT0RUYWNqejQxampORU1hRE5DTVQ2dnBzT1R2RTJUdFRQcTFOUGNpSmxVNGFmdExEcU83aEU5ZDVPeUhRUUlXbTd5cXFCb2R2Uy1YZmFmbk1TQXQ3UnBtZHBlZElRRkxkN05McjJNUmhzWmxRWV9XdUVLTWVJZTlmUUEwREZpWU9QXzZ1OUJkTmo?oc=5",
         "source": "Reuters",
-        "published": "2026-12-07T00:18:24+00:00"
+        "published": "2026-12-07T20:01:00+00:00"
       },
       {
-        "id": "e184d749215e9c88",
-        "title": "Ukraine army chief says battlefield losses fell 25% after reinforcement changes - AP News",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTk04UkZwUkU3cTZlQ3Q3aDBCWVMyTjdwMThaQnBfLXRNQndtZHRfb1puOUpMdEFXWU9vbVl2RnhSQmhiNnFHSGM5eGxvOGxCM19QU1c1V0RkNHZHcnRDSmJEZXpCbzZoT1J2blNiU3R0N3oycHZZUkNBcXpqMnJHMm1aWElqbHRqcUFnRHpHSUpMVm9MdnNVOTR0S0RVODg?oc=5",
-        "source": "AP News",
-        "published": "2026-12-06T20:38:00+00:00"
+        "id": "580726147d5794a6",
+        "title": "French billionaire Vincent Bolloré slapped inside courthouse - Financial Times",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPalgxNzRQQnJmX25MOHZySEFXRHRYY1dSWFpJRnRtTVJFY0gyUGpZMkdjLUdnVTB0cXJHM29HX0N1VmxoSUl0aDZFSi01WjVSME1ERUpweWtoUmxsUElhOG42U3NGUTdjNFJRU0NIUFZpejVkVTY0OERyX1pEeDlSUEZob3M?oc=5",
+        "source": "Financial Times",
+        "published": "2026-12-07T14:48:34+00:00"
       },
       {
-        "id": "94dc4a83ba983c97",
-        "title": "Taiwan expects even greater Chinese pressure in Xi Jinping's fourth term - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWHpmTnI1ZUl3SmVJRFZtSjlKWHVjd0t6M2JLRFlWVUNxTGVGb1VJVDhoMGxRZ0I4VGhPWmFRV3NPYmJZMkVWSzV4RjB3dkhpbGd6Nk96N25vNjVJdlQ2WDc5QV9IWmJLakE0X3ZLMWx2MktteEpWS3JVdXlBamN0S2lPQ0lUNnNTcTdOUUhaRE1TbU5fTGt2bWx4Q2xIZmY0aDhCeEdOOEV3N3FvWmo0cUtQTVEyaUU?oc=5",
-        "source": "Reuters",
-        "published": "2026-12-07T00:09:20+00:00"
-      },
-      {
-        "id": "d94c055e03f7b032",
-        "title": "Houthi drone strikes iconic Riyadh tower - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
+        "id": "66182f16c26b64e2",
+        "title": "More than 100 states pledge to uphold rules of war at Jordan conference - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkZCd0VUTzZGdF84MmJmUXpldFlIOWZHdldCX1owS3hWSjhRYkJWcTV6Q1I0cEh0LThKdmhCQkdmc2pSTHJQN1ltWTc0NWJpcUVBZ3dwRTFmZ3hIaVg1c25GY2NIbFR3UVJrZTd5Uk42SmdzRzBLOVZfaTU2TVNGdDBYeFVtSlVteV9NcW1mTkFsZ09FWmplT0tPXzNoTGp3ZTJpQXJMWjZWNGoxXzFabWJB0gG3AUFVX3lxTE5EN3JITEZtVTNDUTctQWxVVGNWbkp4bHFNMzh0N1M2U2YxNVNZM2xpN09jc1ZmSHUwTjFSWWozQ0d2dGQ1V2hIOEs3ZnkzbTdkSXh0X1pFaFdoMndPZFV4UEdydWd4el9NcXVOQzA1R21uOGxlUlZaMUg0Y21SWnhPTHpkc2xZWE4ybGtxVkFKZ2ZadElpRDJVNUZLNEZ1cHM5djJfRGY2RGZqOUppSFd5aDNFZ2R6dw?oc=5",
         "source": "Al Jazeera",
-        "published": "2026-12-07T02:40:56+00:00"
+        "published": "2026-12-07T23:35:37+00:00"
       },
       {
-        "id": "360f695803f611a5",
-        "title": "60 Minutes Transcript: The lawmakers pressing Nvidia's Jensen Huang for answers - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSkdmOXBmMFh6dENjb3ZSTzUwSzNtUFEzZElndU5aS3FIUG01bEs3bDl5WkFObmZMNS1YODFVMUZkWkVZUWxveU1GT3BlRjZNT1lwRDJYQXIwcUZZZ0Q5Ujd1QXFBN0pNUElUM2VpdkIzckZfeGFtb1JIWGstZXdhYnV1MGdoLUVDN0xrc1hRWmxnQ0ZoTVNjQk5pQ1RvUlpFYlUwclZoekVJNjQ?oc=5",
-        "source": "CBS News",
-        "published": "2026-12-07T00:37:05+00:00"
+        "id": "00888120e17492b0",
+        "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing - NPR",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY2VXRnZtUlpXUTVpNEphb1kxdFV4dnRJQmhXeG85eHVsY1l6M2kxa1MxTUhBOGkxNi1ES0UxblNXY1VXamppLU1qVElidkZIelBVQWNXend4LVRKbmt5QjRoVnozcFFiaVVsUHk2YWtNMTFpandDVGc3SngtSnNhQ2l6cUZ6R1Y0OXdBUQ?oc=5",
+        "source": "NPR",
+        "published": "2026-12-07T15:38:13+00:00"
+      },
+      {
+        "id": "c2ef84f3293f16b3",
+        "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV29SNVZEOFZhYmJRM1d2N2JSTWdRQ2tOQVNhY2JfbVplbGZvM0lfQTlqTFRXZS1PQVFLM1g2UnFabVZEQjd6VVpSZmdDaWEyb1VUajVwQjh6V2YySU1hWHRBcVYxQnAyOEhTZHhlY2J0QW42TFpGN2NVNDNQRENOVGR1cWhpMmp0cTJpM3o2Z3JpYlY1Vm1rUHEycXdwd0oxTmxRdi1FVdIBrAFBVV95cUxNbmItOFpGd3ctVjRINnc3LVdhOTB2ckQ2SlJqMFd4dnVsX0l3Qi1IWUxqQ0xReGF2Q0xJUG1NblViSExIWUVrbGEwX3lQWDlTMFpaYzBVMUhFWi1qY21Ddmo2RzdCNTBWcm1RWmlvWjJUVHhsSkRuTzJZazZQbUFRc01OUVUxSG02bkJKN01pVUNyb0EwT0NsYkhVTW1XbGxHem5DUTY1c3lKa1pP?oc=5",
+        "source": "CNBC",
+        "published": "2026-12-07T23:33:35+00:00"
       }
     ],
     "Texas": [
       {
-        "id": "aef94dcabf5b87be",
-        "title": "Wake Forest gets No. 4 seed over Texas in College Football Playoff - ESPN",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0pJS01uRGl2eGd4SVlETHJFU0dGSVBmWHRqMm1oUWNYNXNyNVlUNlJ2Nmc2Z2ZDTnkxdjd5enNTSGRaUE9Nb0N0ZUpkbXl5NkluN3hsdXkwMU03V3Uwckx0b0EzYzVHT195SGk4VUtIMnVCQm9HbG5kaGpMbXVKMlJJNUNIanRwdV9IdTNWUlVlWk9YdzJJN1VsN2gxRDFTV2lueDM0RXAyU0JpbHRlWHlGa1VBUQ?oc=5",
+        "id": "52c9e93ed50a7785",
+        "title": "North Texas children serenade seniors for the holidays - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSjUzS01uM1VoNmMwNEwwZW9mOHJMVjBMWWtIeDZYdFdxM2dnYlZsWmJyR2VJb1N3TmpZSTFBNXlNTWQ1eW9ndVZvNjhTLVJkcVNVRGpQMVlVckdIekxHMVc4TlI0X21mQi1CYW91d010UWNsV0FxbDNLZlc1U1dMWXRhbWdHNURIaVBRNjdlYWJacFRWb2c?oc=5",
+        "source": "CBS News",
+        "published": "2026-12-08T01:58:00+00:00"
+      },
+      {
+        "id": "d9a372185095c1c2",
+        "title": "State data shows homicide, firearms offenses are up among Texas juveniles - KEYE",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkhueTA5NENna2dEWGpkV3dFdDFIcnJ6QWp1Z3BuZmE4Xy11TlZPRDJhcW9oLUYtWlMwTkZoWC1Pd0MzLWZ3ckhNS3dOdktTRjl3YXRfVGJUM1VGVlFRQ0R0dkRGUF9hQ2lKR3U3dHZ2VkU0MWlQT1VzT2kwczdSU08tVzVqZF9aV0NoVUY4UnEtN2NOYlhfbkZ6YVMzQVBOaEw4Z21yNUw?oc=5",
+        "source": "KEYE",
+        "published": "2026-12-08T02:22:05+00:00"
+      },
+      {
+        "id": "16254efc8945b442",
+        "title": "How much are Texas vs. Boise State CFP tickets? See the cheapest prices - Austin American-Statesman",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU2c3VEhuQnBFZW9oRG1KQzdqZnVIaS1MVVJBNzhmdjYtQkVBX01JUlJxSUo1Tl9uTTc1c0h1TXN5Y2RJalp0OVpaeUt5NEdYSHNra1BVaWgxWV9GOUpBZUZsWUhVa1N4MVpsQ0trN3JGcnk3Z3ItX2prNTZyY25QWWE4anp6SEJ6SGE0aFM5M2N2OUNTaU5ZYlNjbG5JR3FGdk5IMUlXSExBQkF6TnBGb0dlcVRxOEpFblE?oc=5",
+        "source": "Austin American-Statesman",
+        "published": "2026-12-07T20:40:28+00:00"
+      },
+      {
+        "id": "74d5f5b13e00cb5f",
+        "title": "Texas Tech, Not Indiana, Gets Biggest Snub In College Football Playoff - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOejI0REhsdmlDaEVSQjBnZThpeFRGNlFMdjFtZTZYRDBwdjRtTzJWaDMyb2JMYUEwdTY0N3pkWUtZcGJMa2ZJSE81cEhtbEdJbjZyNzJCX0NEUy1kdFRIdjNHVDNaMnV2ZVlZWjd5RzdFLUczV3pXY2tlcS1aYlE5YmFrWklMa3VETnI2WkpIXzAtV3ExN21KcGpTZ3JiTTlPMGtBTkxfX2VWdHhjRmtYUXYzY0pzdEVmWm5SbmVxbkdadw?oc=5",
+        "source": "Forbes",
+        "published": "2026-12-07T16:20:28+00:00"
+      },
+      {
+        "id": "568c5780e02ff8c0",
+        "title": "Wake Forest rises to No. 4 ahead of Texas in AP Top 25 poll - ESPN",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZThiLVJIMTdnNVNtS25KQjZYbUl4SVhEV1Z0X2Zod0F1ckVwTzY0dWVxc19qUm5hc2gzZTUzM1BPdWFVeW5WN1oyZHIwVFdxamJVMG9za2ZrVXpFSkJldkItbHczV3YzbTkza3hPYzM1N2JZcGlBWEpsNEpfR2Y0ZzZ1aVFoSG1yT1RaanlzTEZDNkwzaHN1enFtX3RETVRpTEtRQ09HNC12Smc?oc=5",
         "source": "ESPN",
-        "published": "2026-12-06T17:32:00+00:00"
+        "published": "2026-12-06T16:10:00+00:00"
       },
       {
-        "id": "e38108815e827f13",
-        "title": "Red Raiders return to College Football Playoff - Texas Tech Red Raiders",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSVJicTNtS1RDNl9pcTRpbnRBQjNZTnlyRUpLTmZhb2FHNE10N0RKWVZZaEJWT0N1dF9fSkFGalpjSlppdk9XSEdrcjZkLXBaM3A2MDVDdnF1dWQxR1gtM1NrWWE3cWk5NjhNY2k1b1VmcWlweWRmM1hSZkw1LVRiaGxKQmtDeEdQaGs0?oc=5",
-        "source": "Texas Tech Red Raiders",
-        "published": "2026-12-06T20:47:41+00:00"
+        "id": "458aefa1ed3d11f2",
+        "title": "Texas No. 3, Notre Dame up to No. 9 in women's AP Top 25 poll - ESPN",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQWZBWHQyeXF5cFBmYnNQa1piYW43dHZtZW4yN0lxa3VmR0t6aHVzZF9QNXpsU0NPc25OOVJqZS1fVWVFR1MxTmZ2dXRzVVRTYjM4ZHB4aTh1M2NJYVA3TDFhN0xCQkpvOEhXZFVvaE8zbWZiYjV0UlhKT3NpY3l1dFhzZFVqa3d1NWx3RkVMSFhoNDg4WWtLNm02RzJHU2ZXVVBVdmdXYXZPRmptQ1RYMzNkV3I?oc=5",
+        "source": "ESPN",
+        "published": "2026-12-07T17:04:00+00:00"
       },
       {
-        "id": "e91d811e83c05225",
-        "title": "How much will it cost for Texas Tech fans to follow the Red Raiders in the CFP? - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSnZVWUxEaHN6elBUc2tyVXpJdnpMTU1VN1BPZGZ1TUdBc3RsYmljRkF5eFJkLVZjMXVnaS1MSEc0bGotcU9JejFPSkJQY2k1ODJzdE9aeU1jOWhjMkE3SmZFZFQ0bmJOZjZBbnkwQ0tVV29jdm1IVnI5OElVSUJEMmZSNVN2NnJoNXJFbHcxSUxXcDMzQ0E?oc=5",
+        "id": "a3a359dc3f212c5d",
+        "title": "College basketball rankings: Illinois, Texas move up in AP Top 25; Louisville, Tennessee drop in latest poll - CBS Sports",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMzN4cnliQVdjZVBmbXMxRWpaYW15c0JjdWtqMU95NktjS3ZMSkpIZGpVdTVCSkNIbGt1ZzU1LUVkMU5RYVVycFc1Nklsdnd6OThiaDZMWUFGZFNfTjFtQXpyLTRkY2FWOEJBY2NKRk04TVk0SWtIVEVHa1hRQUpFZ2ItODJaZmNTU2RxYzFvaFlodXQzbUpzbXhOZ2xMOWJJaGJwVWd6Y0NxUGRubVRWUWg1bElob3VCcDkxYXFmOU1faTQ2eFlZX1RR?oc=5",
+        "source": "CBS Sports",
+        "published": "2026-12-07T18:07:00+00:00"
+      },
+      {
+        "id": "6d9c122b2c453598",
+        "title": "Women's basketball AP poll: Madison Booker leads Texas to No. 3 after back-to-back wins, South Carolina holds No. 1 - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPRVVWbHdQYlF5MzdYSzd5MmNXa3R6VzFVUkRrYktnWVF1NFdpaGV0Ym11V3pLZkNuY2RBYUw2b251RjZpcHBwNTg3elROSEV4VVlDLVN3cWhKaXFlZGl1a1dTRzFLZnUzZWxjMmEwc1N5eW9YeXV4eGdXX3Z6RVR5NklRRklMRjFYOVlpWVRQVXBVekpIU1YtZDdEXzBKc3JjN0RpTWVTaVk3cEd3SVVGN0xWSUtuS2JmM2NFcklNWURGb2I5N3cwS3NBQkZ4Nl9wYllHXzJRYjdyMlBpWkxfc3ZrWDgwWlBzV01KYThxQ2swTUtFbERNU004MjltWWM3QURXVXQ5ZzcyaGVYNkswRFp2bWsyY2Y0OElNbjdUbVRoX0xu?oc=5",
         "source": "Yahoo Sports",
-        "published": "2026-12-07T06:48:00+00:00"
+        "published": "2026-12-07T17:24:01+00:00"
       },
       {
-        "id": "472cd9a1ad86218e",
-        "title": "Texas loss to Georgia shows why SEC Championship Game is ending - USA Today",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQN1BSTFBiaEtNejhBZ1NpWVpjNEtGNS1BVGs0RjFaM1VsREFiUldZaVp2Z0lWUmtoZDZmRF9nbUZ1WFhGTlFaMGdrWUxhYTk2WGZVSUIyLXQ0ai1aeWZCSlpqTC1kWmQ3Z00zcXJiQ3EyamdMTHJvRmZPek8tc3p0cWRpbmlQd01JRTRwUkRRdmM5ajNjSFJna1lqX1pYOWREbEJyQ3lqWjA2MVNNMXUtNEhaZ0VURWZuRDU1YTE0ejdtdjNnLUlpc1oyd0FwaHV4clVrWlFIMjlVOE42TUxFU3NIcw?oc=5",
-        "source": "USA Today",
-        "published": "2026-12-06T03:33:00+00:00"
+        "id": "0d92c915973df376",
+        "title": "Texas A&M volleyball freshman standout confirms return for 2027 - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaEg1OFhua0lPUU5CMmlzNVJKN1JMUGphdlBzd09jVEZkQVZFTURWeHI4U1R1TlpLNmV1RUVDNDdJam1jZ1ZEOXF0SEJfTzdZUVpNZ3hONDRnUFhjVlZsYTNBOTQyYkVNOUlIVWVyRU1EbGsyT0p4LWNtX1pYRmpQaThURzVQbnctRFJVang2bHM3LXk2ZUZ0TEtSV0pKdkhZYmc?oc=5",
+        "source": "Yahoo Sports",
+        "published": "2026-12-08T01:11:46+00:00"
       },
       {
-        "id": "c6a20cee8601b609",
-        "title": "Inside the Numbers: Georgia has the recipe against Texas - Burnt Orange Nation",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWlluTGN3dVdldEtXV1BTYkZ3NkY4aW5GaWgtX1B6WHRfVkhuNXZPY2tTNjhESWhWV0ZmM2tQSmtfN0RCRE1HTC1aNlBmLVJSeGtiQ195RV9JR2hEeFpvb3pUbjFZTzdJYVNKWG8wUGhZZmcyUl9XSHZRTEswWFdrU0FTQ3pwYjNqdnRRNkk2WlVIUjJieGJz?oc=5",
-        "source": "Burnt Orange Nation",
-        "published": "2026-12-06T23:39:14+00:00"
+        "id": "0f69a4a48d450bee",
+        "title": "East Texas A&M Lions vs. Lamar Cardinals: Game Highlights - ESPN",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XTC1jX2VXcTFDZ29iMlctUGttYWl5czA5eUkyLVAzbXZGbTBTQjhISXdEenhBeDNVa0sxMWthRHNiNEQwb3FRTmhTMGlnejB6TjZhaEFCRkNPVXZvT1hId3BScUNZWnBLRmRPNlZn?oc=5",
+        "source": "ESPN",
+        "published": "2026-12-08T02:02:00+00:00"
       },
       {
-        "id": "21e5aa69ed922978",
-        "title": "Instant Analysis: No. 1 Georgia tops No. 3 Texas 34-17 for SEC title | 12.05.26 - KXAN Austin",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS0pndnlEZ3hxdzBRMGxjcjBWcFoxMnVOWHMySWIxeGpBLWxQOXh3a3Q0ejFEQWprblVGSnVVdkVjZGlNaGRjTEc5elNkelRXZVNKNWNkTldzZnY2VXN5RFpZcWM2NlFadFd2dWJYbEZ2Z3hjVjBfb18tMTQ5by1VV2NZQWRScFNubmpWVkx1VnJUN0E4T1ZsM1E1ZVEyNzNSTVhSZVEwVWFWLWIwVGZzLQ?oc=5",
-        "source": "KXAN Austin",
-        "published": "2026-12-06T02:17:46+00:00"
+        "id": "8b50a8355dcabbbc",
+        "title": "Texas A&M Basketball Receives Good News Regarding PJ Haggerty - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0tKbzVCcUNhQkw0b3RKSlNWX1djY1lPV2tYdTBMSXY3SlJtQ0hCRTdDSHRpWDVpM2hrR09NTTJGY0lrdF80OEc2ZTZrUXE5M2pEUDRjN3ZZMnZrZDROTlhiN3hlSnBMOXczMlFqaEgtd3pOWEg3bnhUTVNNVk1Td05qV3VlY0JfSFd2Mk9rTkJnam9xaGxvcl9FbkFQa1VNd2lEeFV3?oc=5",
+        "source": "Sports Illustrated",
+        "published": "2026-12-08T02:18:22+00:00"
       },
       {
-        "id": "45f2c0b72350c53e",
-        "title": "Multiple reported tornadoes in Texas, Oklahoma as cross-country storm sweeps east - ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY01VSVJCYlN1T3dIai15WEtfWWNLQllTOUtnQXlIYVViUXFNc3NzaUtrMkl3enB6RmxVSGU3aS1vaFM1a0dWUjFVWk1uNnlIcHB6WXBCRjQ4Y1JWZHpiTVFYZ1U2N0xnTXFwdGxUSVVHMWh0WDRYWi1ZVnMwWXRGRUpFazdqTkZOcFkxa2dyVXhhZ19zTTA4eHZQa1nSAaIBQVVfeXFMTjFWbnpCcXpkVFFEVS10bmJqY0p1WWZGRjJhSXh3TTRtdzVIb2ZucDF3NmpfWUVwc2xhSS00RXloT2puV1VkUVN4ZlgyR0Z1T1hXc1N1QVYxMmxzNlhTZmd6VEIwR01kaDFZRXlCelZQOHdDRW5kRzBEbFpJUVQtXzBkeS1yTkZDX3dtR1hoanRtMzF5N2dnYS1DVWlheTFtSVJn?oc=5",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "published": "2026-12-06T03:30:59+00:00"
+        "id": "4a3dd02b9e284e58",
+        "title": "Death penalty opponents press Gov.-elect Gina Hinojosa to curb Texas executions - The Texas Tribune",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSS00NzZabTRqWDd1ekg2U1ZtanI1MDJFM2ozYktkNXd2TzhFZlgwdXFDYkdUS3JfR0p2eVVRNEpJS3gwQnN5cWZNQ2d2MWJ5T0pHZXg1SThWMkQ2dUNaQ1BIcmtwM1dMdkZ2d0tjN0phWHRYUHZKWGVManNxNXpOQ0hWMHkwaVNlc3lHVHE1S01GVEU3Z2ZhWQ?oc=5",
+        "source": "The Texas Tribune",
+        "published": "2026-12-07T11:00:00+00:00"
       },
       {
-        "id": "65a8703fffe828ac",
-        "title": "Dallas weather: Gusty winds and a second cold front move into North Texas - FOX 4 News Dallas-Fort Worth",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbUg1ejZQdkhoc01JVVMxQ3FSNWlhZmxtcXFhTm5uUENmSFQ4S092SHp3RGpJM2dvTExRNGxEekF0aHRXNnAwREttWkU2ZzZVeU1PVEZuNGhkSnNucDM1a0FXQ2psbUpGUVlkWUZoWE5rRGxleXlEZGp2WjAxV2FGU0QwdDI0ZEpFNUl2b1dodmIyWWt1V2pJU3JR?oc=5",
-        "source": "FOX 4 News Dallas-Fort Worth",
-        "published": "2026-12-06T13:49:47+00:00"
+        "id": "f1673534f91b73ed",
+        "title": "Execution date set for Patrick Murphy Jr., one of two surviving Texas 7 escapees - Dallas News",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORG1CbWhEYTR5ODlXSXBoTW1iUHNnbVk3cWoybFJlMExTSm1Fb05xRkJmcE9aQURZeWIxZXVQU3E2VlNKVHRQUVBWd25BbDdPOVRXcU9hN2lFTVBIWGRTdzZ5NW5rZ1dOM2oxaXA5NDNHRGtaOXBiUEpFT2hUY19hdXNMdXBsdUdJbHQ2Yk5TbHpOandQWWtF?oc=5",
+        "source": "Dallas News",
+        "published": "2026-12-07T20:54:26+00:00"
       },
       {
-        "id": "fcc08f0638cb4fb8",
-        "title": "Watch: Destruction as tornadoes hit southern US states - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WQkoxa080ZGc4UHRvN3dlTUl2UmV4OVVQbG1aVG1ORXdsUXVfU3E5eEtMdTlwU3VycDREeFZvdjkwMXZ5MDcxMG5TN3d2Zm9uU1BGNnBRTUk?oc=5",
+        "id": "0103c85a52cdbc0e",
+        "title": "BBC in Texas as Fort Hood killer executed - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94RktQZThaWkpiRktOZmtvMlFDOTNTWXk1Z05VX3Z0OWtWaHRJSjBVeVo2cTdoRGd1Ym5YQzFPdXMzUE13V0JDeGoxeDY5WTZnaFFVem1taHA?oc=5",
         "source": "BBC",
-        "published": "2026-12-06T21:27:27+00:00"
+        "published": "2026-12-06T02:52:14+00:00"
       },
       {
-        "id": "31c7f0b9cfd0fe3f",
-        "title": "Mizzou Tigers accept football bowl invitation. Eli Drinkwitz & Co. will head to Texas - Kansas City Star",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd3JxM1E5S2dpYkFJN3JZX2FKZHpBcVhKMVRsT1pnc21aTmdkTDJTc1VwYzlEY0RWLTctY2pTTXBYQmo3bTlTMzZTVVhSdWlZX1Ewd3R0V2VQM0M0YXZLOFJKcXpmV0JsM1JjSHR5TFBqUFNCRnZrY3c2ZmZUOFpEczQxc19GMDBDdTNoZW5wY240cTZn0gGUAUFVX3lxTE9EcmwyN3lGWTRiOUY4eDNvYWZjZ0ExT1FrencxNnlyWkU3V3BQNXhNOGpTLUN6ZG9pbWtHekR4N0Y5ODFZNG12aUl4VVRzYVMtTHhOcXZZYmVVZ09nWERZQ3p3aUlaYTBVMXZGemtMQTk3dU9BOTJadm1VbXlxNVpmREwycWpqOUxsbUpHODhXR09BYnk?oc=5",
-        "source": "Kansas City Star",
-        "published": "2026-12-06T19:45:00+00:00"
-      },
-      {
-        "id": "144237dcccbed123",
-        "title": "Mizzou Headed to Houston for Kinder’s Texas Bowl vs. Baylor - Mizzou Athletics",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWnFWYkFhVXgxRURCRGd1bjVjY2U2VVdhSklLZUhBWkMyb0Q0UGZGcHM4RWNEWFVQVmlENUxDY2d4cVpPczQzUU96cXRwcmhJYUdza1VMMi1paEpvdVB4Yi1LemR3czhpVUlUNEk1WWp6WDJyR2RSRERiS0RrWW9vamU4bi1NS2ctQ0dEMndmdk1NSlpmSlpoMEN3?oc=5",
-        "source": "Mizzou Athletics",
-        "published": "2026-12-06T19:34:33+00:00"
-      },
-      {
-        "id": "514f7d6d53149132",
-        "title": "Mizzou to play Baylor in Texas Bowl on New Year's Eve in Houston - Columbia Missourian",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc2dfNlh5Z1VxRElOVEt1enR4TW5fOVlDd1VJZ1ctWGZiSU04RzRDWUZHQlFBWlJwLVRqZV9ROEQ1bDFGRDF1dDB2d2F4YnB6dXVEbXhZelZnUkU2emlZZUdKZVBnTkkyaV92UzFPdnRLanJrTlZrUFJ1dUFZdTNIb1pha3FIWXRYd2VKUE1yZXRkWUR0YXMxSmlpTjFQQ1BzNWQxdHlZamwtU3JnOUkyVGt2WjRhNXYxOXJhRkstV29ZVTdicDdJS1JHMDV2S0hKanRKdmQzMGJKSk12ODI3QVh2ZzdQMGZybHpMd005REd3SXZKTVJ2VnpnYUNaalYw?oc=5",
-        "source": "Columbia Missourian",
-        "published": "2026-12-06T17:37:00+00:00"
-      },
-      {
-        "id": "e8e3e54acba572b6",
-        "title": "UTSA wins American title game in overtime over North Texas after controversial fumble call in 4th quarter - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUDlpN3B4MXNWczdhWlFXYjgyc0hlR3dnSldOd2JLTE5tY1dVaWhieVhDSFdBTXpoQ2VsbXlhM2FfTE1WY3U2d1lQYml1X0dNU0YwbmFZRms5LTBSTjI4YnVmTG5YbzdzRGp0eGFvMzJtTnNOQkhBbW1WTEZLUHNKV0ZQaG9aNnVuaDEwVGpsMVFpYVpxeW1fYjA0NzBnZmkwdTdKdTlVaFlWVWZ6Y1FERFFzQjE4Ynl5aTlFa01KN3NkTjhIUnhUbG43MzZCVnNSeUFaMWI2dkptRGdPdzN0Rk43MkxPeF84UF85ZkI5OGdzSUxPTTJNZURYTGEwMXk5ejhxb1VMbDFrY1RMNDZpWFl3?oc=5",
-        "source": "Yahoo Sports",
-        "published": "2026-12-06T05:27:00+00:00"
-      },
-      {
-        "id": "f5304e113c898575",
-        "title": "Alamodome tunnel fight follows UTSA’s title win over North Texas - MySA",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN093U3h5X2lCaVhlbGhJdzlmbHA2MGZROW82SF93dGhoRUdjakhaSWhwQVlvVGdxeWVxaDU2TTVNVjRfV1N4U1FNbWttQ1JNdFQ1aG84dkRRX3lKbUVVelZzTl9yakF1cWlEM2dhX1ZmQlZ2OHhRQlNPWVNEMU5MTEpMNmdGZW5VSlcwLXE1U2JLdXc?oc=5",
-        "source": "MySA",
-        "published": "2026-12-06T14:59:49+00:00"
-      },
-      {
-        "id": "44d4444858de4337",
-        "title": "Tunnel brawl spoils UTSA's overtime win over North Texas in conference title game with CFP hopes on the line - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYUVaUmV2ckZxTXB6X0JWeDRUNXh4OEJsNFJ3Z2FORS1FNDNSbWU4Z3BDVndHNUYyMTdHMmNHcENPVXowU1ZFS3dPZTlhNkZtMTl3M3BQLUFhcUotY2VhM2ZYcHhiZ19VZFJWZ2ZiWmFTXzhKTTRlQW9ZTUp0YklmUVF6SmtmbE90dzhqSFl4VzRvblZWd3hkNkl4ekE2TU0xUmdvRUw3UmVTWGNieERPMk5iTFFLVnM1TzlXcmt3Zzd4QkU?oc=5",
-        "source": "Fox News",
-        "published": "2026-12-06T15:23:01+00:00"
+        "id": "53c6bc2909a47100",
+        "title": "Katrina Pierson named chair of Texas House GOP Caucus - The Texas Tribune",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUJfWXR0Wkt1LUQ5RlJUdHRFZ2hwT3h3ajFna0xjRFBNSV9wckRCTGFrM2sxaXFUTFZVTkFXamZXZ0NPbm1yMWZvWmJfeXQtQmU4V2piVFppbjJRLTg1QzV5OEltaV9BajJJR1B1UzYzUFJhQnE1Rm5SNzFWZXVDQQ?oc=5",
+        "source": "The Texas Tribune",
+        "published": "2026-12-06T01:24:21+00:00"
       }
     ],
     "Politics": [
+      {
+        "id": "63bf20c969fff130",
+        "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX1hrUm9QZjFCUHMxRjNCUkpfanY1SWlrZjRyNDloc2Z4VDRQUGhUNjUtN1pnbE8xa19MMUxRX214TWpzUWJqQUdfMjR6Y1lWanZiMkFKaVc5NDJmdXJoWGVLMzR4cGRPYnpKTEx4eXVjeWRLRWR4RnpqMnVuenpHZXNHaEpnVXFDR1Qyc3ZyTEMwd1U?oc=5",
+        "source": "The New York Times",
+        "published": "2026-12-07T22:59:26+00:00"
+      },
+      {
+        "id": "3a08ff15e8662697",
+        "title": "Explainer: Why would the US government shut down? - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObklhSVFkOVUyRzlLeFR5dW5zelA2eW16TkVrbk9lX0ViTFhCT1JTcW84SVUxZ3h6OU1jeHVkWnNkNTNnU0hGMTA4aDV0QlQ0UHBrQWZYeV9hOEkxQ3VGNnQwYkFWYVlfcTRtQlBteEJnSVlUbzJLXzFHNlJybWFMTlRqLUY?oc=5",
+        "source": "Reuters",
+        "published": "2026-12-07T22:25:37+00:00"
+      },
       {
         "id": "fb0300b3570c4489",
         "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover - The New York Times",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXBaX3ZzQmJWWmI2WGFELTB2T0FtcnprSkNZUVpSd0cydEg3NDZwREE0RGhPQ0dETk0zWUU0N05ucElXU0hJNno3Z3FqQ0ZScld0WWc2RDYzSDJRbmJQU2xkZ0hTMzBIX3VYSGhGTy14RWl4YUpwM2dyWnpXdWtFZ01pZ2taRnIzQU5mZkZVRkw?oc=5",
         "source": "The New York Times",
-        "published": "2026-12-07T00:23:53+00:00"
+        "published": "2026-12-08T00:19:00+00:00"
       },
       {
-        "id": "273a4b6cd62f6a36",
-        "title": "Senate Democratic leader Chuck Schumer won’t run in 2028, ending a career that’s shaped his party - WTOP News",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOENSRXducjZtR3AyaWdTYkxCR19ZV2lUOTlZUHJiRG4zVWxCWjNiWHZKcG1rVUdoTExhc3pLbDE5NlVHT052bjliemlvRFZoUjh6dFg1ZjZja3hCZGRIbnpSUkYtZlRZUVd0Ql9xRjN6YVdjNlpZa3RZUG9SMnh0UHAzaWFobDk2dHNMTVNsdV9uNl91N1FjOWhsYk10Um9vTFVmMkpNaHlXdmZGSm5IeFZveGFTcXAxVEpiN3Bzemx3aTA0ckN3RGZIUnhSR1hJZDV2TEtrdXlvYjNqdkVHTFFkSS1tZHVWUkxZUg?oc=5",
-        "source": "WTOP News",
-        "published": "2026-12-06T18:43:09+00:00"
-      },
-      {
-        "id": "4d41ca85248dfaa8",
-        "title": "Building an Anti-Corruption Agenda To Restore Faith in American Government - Center for American Progress",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU091Z2ZQX3hneDlBTkFlUFZFVmZmc3NQa0RySWx6MC12OU1iVHRoR3RQaXpSeGNfNjNxOTFVTHNUTE94YWlJdzYtZ1ZMQjJfLWs2QUJNQjE3Y2tFTFlZRmREMG45Q25ocHVZZWxBeEl6dllLbjlYOGZGVzJfa2NFeGhUTTBvejNMbV9tcm12S01SOVBNUkQ3b3NDUk5JRjU1MmltTkpST1lBTUpFaXUyOVZ3Mi14LVE?oc=5",
-        "source": "Center for American Progress",
-        "published": "2026-11-11T08:00:00+00:00"
-      },
-      {
-        "id": "297f719c1d0ccdb4",
-        "title": "Israel’s Netanyahu Faces Ouster: What It Means for Trump - Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0h2WHJtZXpXS0cwX2JiaVQ5aHh2bWZQMWZSSjdRSE1QTElnc29TLWgxYzBkR250QzI0dnZmN1RjSVlNNHZLZ0c3YkpMaVhTczZheTB0QkVRZ2p3S05wTVoxV2N2MTlmckJDaVhXeDc1R2I5LVRhdXlRMWRoOW94MTlYSDQ1TVpyZWdDbHIxNjRZQQ?oc=5",
-        "source": "Newsweek",
-        "published": "2026-12-06T22:34:00+00:00"
-      },
-      {
-        "id": "2b3cac74f8b1a9cc",
-        "title": "Record-High 89% in U.S. Say Government Corruption Widespread - Gallup News",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQm53OU5rbENWSGtGNkxDRFdrTWRTb05ZVXpXSlhMX2ZlY0g4Ti1JZmlfRThpWVp4X2NBeXZ6VllHMy1iUk1JOHZfVVJ6RFFCWlN6ME5UYnpDbE9sU2hBODhieGUzNGtxQVFDN2dSM2xGUGsycTRnekhLQVFQUmxNUC1ZRkppYTVVVGxLVkp4R0E3ZWM?oc=5",
-        "source": "Gallup News",
-        "published": "2026-09-02T07:00:00+00:00"
-      },
-      {
-        "id": "b19189f28a58740b",
-        "title": "OpenAI's Altman says US government to oversee cryptography - KMVU FOX 26 Medford",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYTJqb3NtYllaWmZfaU96TXJfeDNJY1VKbE0yaWxTTEgwQno2NG5Yd1c0bEloRFVXRHV1VndnNGhWeTFESGRzRHFZVEJRUWdXTUJkUkRZZGlKb2lIcGFURkRKX0xOY3lHSVJVZjRrZ0F6SHZUUktySGVJQjhSajhzeXV0SFgtUUlMZDZ0T3dOZEtoazUwX2x5M0ZDdV90UnZQelhTMjVUNkFxeG4wbExrZGU5WVpWM0lqZzNkX3JFMWwxUVZhSnAzekxNWjl6MFhKSE5tWFZrMFA2WWFIWUxHekJlRGQ?oc=5",
-        "source": "KMVU FOX 26 Medford",
-        "published": "2026-12-07T01:24:16+00:00"
+        "id": "087341c17f86beb2",
+        "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVllkWVBycFdiVndVNWR1ckgwRC1jbUpaQkNoQmt4RG1IVmFEZVY2Q0NQVy1JTVJ1TUhfWl9DdUNwV2FmYUZmMTdieUJkbGlIYkxJc2ZyMXNlN0Q3aUxQOEt2elRyT1o5N3JpcVBGNGRWcjh1bGJ4S3VLcUJaNzZqcm1LTU5yREJpVnVqWGpKZkI?oc=5",
+        "source": "The Guardian",
+        "published": "2026-12-07T21:01:00+00:00"
       },
       {
         "id": "d429c1c9d6f10622",
@@ -266,11 +252,18 @@
         "published": "2026-11-26T08:00:00+00:00"
       },
       {
-        "id": "276219143fa021c4",
-        "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 - Buffalo News",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTzJFQVJ6UUpoRlBZNF9pZnZXUi1ILXhVOUwwWDFJckVuVzNhWnJFdHItVkkydWItT19GV2dLb2tPSEg4VGxNR3BQbUx0VHpYdHhtZW9ydWhLTENTa1hwLXdLRGxicXQtSG9pR1pwZU1iZktDVWFNbmdrV1dKck54cVJSVktHUlpnQ3g0TXdvdVpZcTU4WlBUXzdTLWRtNUcxV29MOEhGRQ?oc=5",
-        "source": "Buffalo News",
-        "published": "2026-12-06T13:59:00+00:00"
+        "id": "2b3cac74f8b1a9cc",
+        "title": "Record-High 89% in U.S. Say Government Corruption Widespread - Gallup News",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQm53OU5rbENWSGtGNkxDRFdrTWRTb05ZVXpXSlhMX2ZlY0g4Ti1JZmlfRThpWVp4X2NBeXZ6VllHMy1iUk1JOHZfVVJ6RFFCWlN6ME5UYnpDbE9sU2hBODhieGUzNGtxQVFDN2dSM2xGUGsycTRnekhLQVFQUmxNUC1ZRkppYTVVVGxLVkp4R0E3ZWM?oc=5",
+        "source": "Gallup News",
+        "published": "2026-09-02T07:00:00+00:00"
+      },
+      {
+        "id": "297f719c1d0ccdb4",
+        "title": "Israel’s Netanyahu Faces Ouster: What It Means for Trump - Newsweek",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0h2WHJtZXpXS0cwX2JiaVQ5aHh2bWZQMWZSSjdRSE1QTElnc29TLWgxYzBkR250QzI0dnZmN1RjSVlNNHZLZ0c3YkpMaVhTczZheTB0QkVRZ2p3S05wTVoxV2N2MTlmckJDaVhXeDc1R2I5LVRhdXlRMWRoOW94MTlYSDQ1TVpyZWdDbHIxNjRZQQ?oc=5",
+        "source": "Newsweek",
+        "published": "2026-12-06T22:34:00+00:00"
       },
       {
         "id": "475f592b135c3de8",
@@ -280,25 +273,11 @@
         "published": "2026-12-06T18:10:00+00:00"
       },
       {
-        "id": "61433f2afdeab65b",
-        "title": "Canada woos state politicians with Disneyland diplomacy - CBC",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVkc5eUhvQ0tmVWJMUThHRjEzekV0S2tQMXlQaFRkQUduZldXbXRtX2lhb29obkFQWXN6anNicHZGdHV5TEhSOTd5cU8xTVBCQURjNU56WjF3X1A3aVkxZy14ZklOdHFnVjMwTHp6dTVwQThfMUdMTnJtVVpWRHgwQzNnaUZSVlhMc3I4RVItUWJZRUxBbGZGX1BxWGVzZw?oc=5",
-        "source": "CBC",
-        "published": "2026-12-05T09:00:00+00:00"
-      },
-      {
-        "id": "8485fc03bdf50157",
-        "title": "How do perceptions of women’s political representation affect our thinking about U.S. politics? - CAWP",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRzRQdThIWUZFbmdrbzlaTFp5QmE5VDQ3Ti1yUzFYQkxpeEdKSkViWEI2ZnhfZ0w4dlExckRtdi1PMm1XbmRfcnNhSElHSzltTDBXRHNnTjZIV0paT1BiakJRdE9tX3E2SnBzWGhmQXZXeDhOSWNRUExJU21QWnphcXlSTWhuRUxIb1ExaXpPZnB0YUxMMXJ5cWFBQ2ZSdHNuUjQ3dHhPd1ZGbjF3dGYtb3pNT0xFY2ZhTUE?oc=5",
-        "source": "CAWP",
-        "published": "2026-11-04T17:00:36+00:00"
-      },
-      {
-        "id": "7a8bbf7e3821d6f6",
-        "title": "Best Politics Trading Apps in 2026 – Trade on Politics in the US - Federal News Network",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96MVA1MDVyelR0RVVUS3pRUnVtOEdUUjZjOVlWdk05UTlCLUMzRTZSSlF4d1R2cHhMaTFsdTB1VV9PODhfWFJUZVBPSUlFandDaVp1YXFrWGtZeGg1?oc=5",
+        "id": "0bd28eff7e6856ce",
+        "title": "Odds for Government Shutdown in December: Trade on Politics Markets - Federal News Network",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0dENjRTNVI2NmZSYVNNeFZKb1ZyMUFmX1cyRlFoUmdYUFhpMUtLb2VabUZScmZuOU45RkoybGN0YmVMN21SalRaRWxjbHZwQ1BZUmwxbDEzdVZtWkRXMkd2bjlXUWp3ZGwyOWkxMlNiZl91Rk1jS2Y2ck8wMWtCOUFwc2lWOG13UWVhbUQ1a0JidzVObHpGRTFpMXZvVVMxcjhQSUNWdmY3WGNQSExJU3h5NmN2QQ?oc=5",
         "source": "Federal News Network",
-        "published": "2026-12-01T08:00:00+00:00"
+        "published": "2026-11-13T08:00:00+00:00"
       },
       {
         "id": "40bde054adafc582",
@@ -308,155 +287,183 @@
         "published": "2026-10-29T07:00:00+00:00"
       },
       {
-        "id": "df1e078ececb34b1",
-        "title": "Trump’s East Potomac Park golf course plan approved despite overwhelming public opposition - WTOP News",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR2ZNT0l5S1lXWEhGYkxNcElFSzFnTDctUUt2bDBIc3UtU1ZaUlA0ZFdGeXpwa3I4MW5nTVVTb1EyaUdMMnRNcGZXN3NsTWFkY3AyTm5CMkoyUUhwcUtDY0I5eWpkNnllUjVYaThaSFBkYzZjVmx5UmdHci1ISlpiNDRzTGZ0UGR4WnA3dmVFVkQ3RHBHRktQdkJYcy1fTTdYQU9GMDBwTkFiMkRERV9tbDVDbDBPd25FS3VJZFBYdVhWbnJBUFE?oc=5",
-        "source": "WTOP News",
-        "published": "2026-12-04T03:58:59+00:00"
-      },
-      {
         "id": "cda09293926dcc4f",
         "title": "Alexandria Ocasio-Cortez - Britannica",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CVnNwUjc4ckV6Y3dvMmRyTDBLbG92eE05cXZMVVk0a1NGVkd0dXJ1ZXgtVGZQSlh6OU1SSVBPdlREd25sai0zcG1nMlZjeV90UjFienNUeExtQWlYYUNDRHk1SUFrbFRtM0lEOVpR?oc=5",
         "source": "Britannica",
         "published": "2026-12-01T08:00:00+00:00"
+      },
+      {
+        "id": "a4d281d848e9042c",
+        "title": "Trust in Federal Government Sinks to New Depths - Gallup News",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXdaNUFObnNtcFRSTFRwOWUwSV90NXlNeTFiOTlabHpiRkRoU01xdFRfc2QzaGdoU2xmeHhFQl90c1p2dWE2S2xtcThuYkhxVFZXWkE2SVkxRFNHbnVfb05lVERnMGgzWkxKaU96VTJ3eVFNeEFnNm8zS1dja0pDY0RXXzVMSGJnUFE?oc=5",
+        "source": "Gallup News",
+        "published": "2026-10-13T07:00:00+00:00"
+      },
+      {
+        "id": "7a8bbf7e3821d6f6",
+        "title": "Best Politics Trading Apps in 2026 – Trade on Politics in the US - Federal News Network",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96MVA1MDVyelR0RVVUS3pRUnVtOEdUUjZjOVlWdk05UTlCLUMzRTZSSlF4d1R2cHhMaTFsdTB1VV9PODhfWFJUZVBPSUlFandDaVp1YXFrWGtZeGg1?oc=5",
+        "source": "Federal News Network",
+        "published": "2026-12-01T08:00:00+00:00"
+      },
+      {
+        "id": "e2d267ba3e37fcd1",
+        "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaTVrbU5ZLVl0UXFrY2gyWmk1TTYyckxzemdiNmxtbGplNWVqbmdHRGNEN3o1QnNzQ3BCdmNXVllBRi1KWTI4TS10WW9GUHFxSGU3UGo3RXNDOHo5d2p6cGxNbjkwU0xvaEtERnl5MkpJREZLV1E0ekUzeTg3ZGlpR2V6TnBsdVNCUFNOM3phd0dKMF9rQkpWRTJnT01TOUJhSXQzd2NR?oc=5",
+        "source": "The Guardian",
+        "published": "2026-12-06T19:22:00+00:00"
+      },
+      {
+        "id": "6b20ff0119e00ec8",
+        "title": "‘I Was Sold a Bill of Goods’: Americans and the Distrust Election - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcHVVd3ljOGFhSGNKWWRPT3hwWWc5N3ZMdFhNOEZoSFVQVkl2dkhnOFdoUDJaN2VIRjlVUGRxc0hOZXlpckFvQTRvQVpNa1gwRWJkV1czTVFhbGx4M0R0QU5IQ25ncmJiaVEyQnNOZWtrWU4zSjBrSnFXNWxTMDJBX25yUFREUQ?oc=5",
+        "source": "The New York Times",
+        "published": "2026-09-22T07:00:00+00:00"
       }
     ],
     "Higher Ed": [
       {
-        "id": "309314c1ed4f97c2",
-        "title": "OPINION: New Jersey colleges drive economic growth, innovation - NJBIZ",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11WG5RcDB3Wlg3Z2QyTWtIaUVlaE5IWXpidGZFajYwNi1KX3hOVFVaYjc3RnVHVEtiUUs4YUNLR3BnZUgtQWxuazlSVWxtZVlXeWpIbkhmMkFFV3BSenhXRjFnOGZWOENRaWZwWjNTS3VLb3g5YVE?oc=5",
-        "source": "NJBIZ",
-        "published": "2026-12-07T05:04:19+00:00"
+        "id": "d6410654723932ce",
+        "title": "FREE COLLEGE, MORE OPPORTUNITIES: Governor Newsom launches first-of-its-kind tool to help community college students map their education and career pathways - California State Portal | CA.gov",
+        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUDVkeTY5d2Y2VnViM3dhVUR6VS1EVmdMd1VoaXBCOWJWTzhrdV9zdlVjdkx2ZXB5NnUwWFhxRXFiVEZNNV81WUdVVUlULXVZeUd1bUViWFYxYVc5RmtrOEJGblNibEx6bzVQTDktbTJqVS02ZXg3eGVmZTdGOUJjTG9UbTdrRTh4ZmdJYkZmYWE4RjZ1S0NfMHo1VEdvQmwyQlR6UmY4dy1BcTluM0lSTXhxNk94YUFkUXpHYXBTWkRnZ01yVWpIVUZZclNGN3l5ajBoZndTOEJfQWRRMXZ0WFd1RzdnMHJuejNYTFhhYUl0UVpZWUNvTjh2NHp1X3E2bHRzTk0zdDlCQzVsOU1uOUdmdHAwVXRn?oc=5",
+        "source": "California State Portal | CA.gov",
+        "published": "2026-12-07T16:09:07+00:00"
       },
       {
-        "id": "d0f2ada3570ced5c",
-        "title": "More High School Students May Receive College Credit with New State Grants - WHAV",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZFl0R1U0RTBQcXNkdXhYQ19Pc3VrSlJLNk1pcWhvdUd4Qld6akZHWnFTanZGVnk3UU9aR2tFWnNsSUZqT1o2bmRZaF80dHdBV1NUbk5sRzE4UmlXTWRudDVTTDdaeDREbXpXM09fTjJ5YjY0T053OVRFVHZNaWZOaEpjaHQ1aXRpWFdPOExQYnBqUnZJaEVLMEZBcGRCeGp3SkM0dER3?oc=5",
-        "source": "WHAV",
-        "published": "2026-12-07T04:00:41+00:00"
+        "id": "6deb9919c3eab45a",
+        "title": "Week in review: HUD investigates 28 colleges over housing - Higher Ed Dive",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLWRRZ0Q1X1RTaTBSU1JER2VDRWY0MDBJVEdrUW9HV1BBVVFoUFNEZFg2cW51MlVYNTlnV2syVW1DVXk2aUtXblRBbWRJcFVnS1pKbDZKMTZockFMSWFHN3FKQ2FUVU1GeWZ6NTl5YktDVkFYYUFGTDZvdEk5TE55VnIxRHZ0RlFNQXNmWC0xdkljSUQteGc0bFJQVjhNb0k?oc=5",
+        "source": "Higher Ed Dive",
+        "published": "2026-12-07T13:20:42+00:00"
       },
       {
-        "id": "c9a3e9b8743ab0a5",
-        "title": "Carina Niedermier Beck joins OpenAI for higher education work | ETIH EdTech News - EdTech Innovation Hub",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUzBfTExyYlZHMUl1cDNSQkJ6LWpkLXZyb2gtZUNreUdDaGRPNWZYeGRJaE55aS10ZUFfNFVGanZwdXVZWEtkd21xU0o4dDJydm81X0x4MEJQYXh2WTBjVTcwX19BVDJMd2diNXRuMkJqaTNQVW9lVTdMZ3pjNFBwU2dkQTNMMklRcER1aklGUzlfZjdiZXNQYXVrR3RZd0FMRjFqRXRUN3NkNnlsc0xOSTZraWVkUQ?oc=5",
-        "source": "EdTech Innovation Hub",
-        "published": "2026-12-07T01:16:29+00:00"
+        "id": "cfa16ed3c7de034d",
+        "title": "Houston: AAUP and AFT No Political Interference in Higher Education Rally - Texas AFL-CIO",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkwtSVNBUTlpQjdmbm54Yk1ZMzVKWUNxNVZMVGVhVEtxX0NDeE5hMzZ2Tl9sc2gzdFIwc2RVcUozRlVTblpuTnpfUEdRenV2TjZ1RE5obUZWSTczM0dnMDJ5TDAxNTZ2SU5KODVhZkF4ZUF2SGhTdE4xOE9PSDFQMk80QWFGamlJRXoxM0lPT1RFaHk1TkUxS0trcDhNS2p1TGc?oc=5",
+        "source": "Texas AFL-CIO",
+        "published": "2026-12-07T15:44:28+00:00"
       },
       {
-        "id": "9e228e98f419f269",
-        "title": "Ohio earmarked $59 million for college civics centers. Here’s what they offer - Signal Ohio",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FOFU5dXJZcWVTSnZMTEsyODJyMXlqaU8xMWprejFDZ0NqNFZOVzFTZGRQeHVDMExvUXZCM3BvU1E2NHhFYl9kNXdtWVlUSk4zQjRfeXdyeGxkamNkQ0RkMFZxU3NRZi1XYWU0UHZ3?oc=5",
-        "source": "Signal Ohio",
-        "published": "2026-12-07T05:01:00+00:00"
-      },
-      {
-        "id": "76c7fb12d5c49076",
-        "title": "College dropouts in Texas want to graduate. Here’s why many don’t return - Austin American-Statesman",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMU1ldnZoNWlLeHFsLXZnT0xUSXhmNklja0d1Mkx2STlCTjZqbGk1VVZFMW01YUVKUTRSQ0lEeUt1ZjVzN0wyNHpNY0FUVHFPYUFNX1RvRGtmNHdmS1BnUHVKOVpFMnJjSEpDWHpGZVBnNXB5MHNHS0dvMUxFNHNEYko1UXVScnJCTnE4LTV1ZkwzY2hTSG1HUUl1RWlWaEJxQ3Nfd1QybG1UWVktWlBpdw?oc=5",
-        "source": "Austin American-Statesman",
-        "published": "2026-12-06T11:46:16+00:00"
-      },
-      {
-        "id": "8198e1a857ca59b7",
-        "title": "The State of the College Student Experience - Inside Higher Ed",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONnItcmFmWGlLemE2SUpYaER5YkpQMnQ4ODNjR0FPWTk3QTVmaTQxaEozY2lLVm14YUVJWGktXzBDWjk5NEhZLWo5VVhBS0UxSE96Wllfdi1FdG9idVpoVjYwcGJreXptTHBVME50VU11YzFzWllqSXRaZ0IzbF9hc3ZyZ0oyVERjOFB5UjJnSjdPUkZQZTcxVTBDczZlWV82eWxuclVnUTFvWnRzUFE?oc=5",
+        "id": "e8467080c4d2368b",
+        "title": "How “Nimble” SNHU Disrupted Higher Ed - Inside Higher Ed",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWDNfTDBuZ2RZYWVwYnZ2aEdGd2dmX3Bzc2dWN2lRa2VUWmtSRXNhZlp4ekg3WFB0dm0xTkl6YjR1YzRPT3VIMXZzNERfMmxQdDJxOGVBU2xXTTVxTW5mZTh3b1B3SVBwZTVQT1ludng5aGlnaTc4aFY2Z1V3dmU2Sl9IY01TUjNsTHRTblM1SFNWcVZYMzlkQ3ZRMzJjZmFZdEd4ZllsTjVtZ1FFRUZBbWpJbkVZY3M?oc=5",
         "source": "Inside Higher Ed",
-        "published": "2026-12-03T08:00:00+00:00"
+        "published": "2026-12-07T08:00:00+00:00"
       },
       {
-        "id": "8e71c957490ab4eb",
-        "title": "Oregon higher education leaders hot and cold on Gov. Kotek’s proposed budget - Jefferson Public Radio",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbXFmZkJuRzZTWXZkc1ZjT05yeUJobnNMMWFUenBYenl0RXpfaVdiRThGeGFZa3JCU3FqQ3lJWC1uWDdHakx0Q3hfUTA4aFJGQW1haFJ4Z3RuRUtZOV9MSTJpTUpWUjlhNWxMR3lxU3E5QlhJc09xendwTWwyMndiMEhKRkFMWmlvaTljLWlyd3dRUEV5SGI1STBoNDNBRm5sWGFKVnhtTUM1ZFhDS1hlWnhjQUpPQXM?oc=5",
-        "source": "Jefferson Public Radio",
-        "published": "2026-12-05T15:57:00+00:00"
+        "id": "0b57992dfa2d107d",
+        "title": "Men still dominate at the top of the academic leadership ladder - Crain's Chicago Business",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXo3UHQyWERLMWVfcEg1cFJYa05FRGMzek9pRDhvU3ZoZ0ZKQWY0d3I4X3pqbmxOWFFJUlpmSjF1bGpMclhBVXJKWjZQVkpNUkdxYTdWby1mdG42cU16c1dxanVBV3FYNDA3ekJqaDRZc0gxblR3Tk9fNFRsZ1g3VDNheUJGSnItZFNQeTdhSjdVQVlMOHBJMHRmQnByTktw?oc=5",
+        "source": "Crain's Chicago Business",
+        "published": "2026-12-07T14:56:54+00:00"
       },
       {
-        "id": "081cefd48c304809",
-        "title": "America needs more colleges like this one - Mother Jones",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSkwxRFU0WmoxNGkzRjRMWVJmUWd5a2FvTW9WLV9keGJzdzliYWU3TzZyWG11aUpzXzV4WjNHOFhxYmpfbmlTVDU4Umdpb1R1RnBNS01CSFZsM0FFeXlOLWpvemIxaWlUOTBiVlJXQlB3RDFuU3Y2V055LVhxOVI1WUxnTFNka2ZXM2dLUEp6RGxqVkM4SGZINXBZc3pJZWNjNTk5SFJSQnFITnFfQnE5UmxMcFJmN1hJS200NzFMRUhVVzVBVVJfdWRNb05LNXlQOFBsWl8tRVM1NnhSRlliYQ?oc=5",
-        "source": "Mother Jones",
-        "published": "2026-12-05T08:00:00+00:00"
+        "id": "2f470fe15f9978da",
+        "title": "Jermaine Ford Appointed President of Stark State College in Ohio - The Journal of Blacks in Higher Education",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ2FpaGI5TTRwempYNDlOQ2JoZFdqeVNZdzlwMHFieHBiV1J4UFFfbmxwMFFTeGJYNmZQUEc0MDFBM01HZmpmSXRkQXBNckQ2TnlDX29hVVhEOHJDcjVLRXZZdmRDNTdsaU5EU2V5aF9iRHY0dmNMTVpYZ09GdWQyV1YzQi0tNmlDVm1QTHZ3WmtBTEJB?oc=5",
+        "source": "The Journal of Blacks in Higher Education",
+        "published": "2026-12-07T19:05:07+00:00"
       },
       {
-        "id": "41bd45a536955b30",
-        "title": "The Chronicle of Higher Education Is Sold to Millpond, a Private-Equity Firm - The Chronicle of Higher Education",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSk5JV2NmZW5vZUVzQWZ6UWZyQ3ZIWU9YaDc5elZKeHc2MmJSQzRvQXc2dXV3US1DVFRRZVlPR1RDMTktWXZtN1B0QXQxRG93ZzVyWUdtWV9rT2NlM3dzTzRTNkpHQlY5M2l2b1dwV0hxcDA2WHBlZVRKQWI4elo5eE41UmF6Rk1wZTAtc0ZsOTRNUF9QRjBzTGdwSFhFdmJUaWJZVUlaSnpsWUtQMUE?oc=5",
-        "source": "The Chronicle of Higher Education",
-        "published": "2026-12-05T02:17:20+00:00"
+        "id": "3ca075f33b1f62f5",
+        "title": "UPDATE: New dashboard helps California community college students decide where to transfer - EdSource",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeF9Ud2RiMC1TNTBpcnNMQXVNcXB1OVRYd3NBZmI1TDFMSHk1TDEyZlFUYnlyWFpMWTd4TUl1S3BKTGczLWozazFaYURyOUpoUzFIV3YyRDNjNXowdVlicXBNTWxpSGVlanFqdlBlVXVxc2N5YVdxMkkzZGpTcTBlRG9BMklnbzMzMzduM21kcDJhZG5qYmNFYTFXUWNBZ1NVeklZRGxIU2lGeTlFVldpXw?oc=5",
+        "source": "EdSource",
+        "published": "2026-12-07T23:44:24+00:00"
       },
       {
-        "id": "62c2b12fa7e1dc14",
-        "title": "Assembly Committee Advances Four Bills Aimed at Easing College Costs and Credit Transfers - On New Jersey",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdF8tR2kweFpPMm9Ta3BoYWVMMktaMV96VTFTRXpFUUtReHNLaDNObXBuZnQ0OHlpNXBPZ2tzckU4NTZkSl9SNVVKSFcxN1lnQ2RpODFYU3ZoMFdmbGZnQzV3YUQ1czdNUjJCcmc4X3RTZ3F2N19JTFY1bWVtNjBGY28tZWhHb2x4Unhtck9zekZqUDlSeUo3ODB3OWVQMXFacUE3MFUtaXhwYlBRaHY3QQ?oc=5",
-        "source": "On New Jersey",
-        "published": "2026-12-06T12:29:00+00:00"
+        "id": "7263ee7dff10088a",
+        "title": "Here are 3 college systems that tapped new leaders - University Business",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUWxPVGlxYmNLbV9MaTRsV3J1U0JQb2lXTmlsVU40VGtnN1FISUU3Mm9DblBzZGh1LS1TN25zUHhuYW4zbWVzb2VXc2R6NjBxcjg5STlNaGhDa3RzU0lUUWRNYk1WYjFUTlZqQzJtZHVqVEJPWHBkZGVwQVREWWJieEE1WktqR01VdWc?oc=5",
+        "source": "University Business",
+        "published": "2026-12-07T17:26:31+00:00"
       },
       {
-        "id": "fbe9cf41381a07d3",
-        "title": "ACE, Higher Education Groups File Brief Opposing Disclosure of Foreign Donor Identities - American Council on Education",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTnQ0OGtDRy10UlhVTTVmd2tJS1NmQk5kYXN6ZVpiX2tabVdxaWx4UldsTkhmLWZDUUY3OEdGYWVkVEdPbkkyN3lkbURDaUtjU3ctNGhGZDE1eDlmUVlfeEk2aWgwcUVsZi1FSjN1M2hHdFR4ek1wR2NPUG9DdVZYc0FRUnlUeUVKNld3aFphTVdCSUpEZE5uUThFVy16WjIwYmJsS3ZZcw?oc=5",
-        "source": "American Council on Education",
-        "published": "2026-12-05T00:54:58+00:00"
+        "id": "3a15e257938562c3",
+        "title": "Emory Advantage Plus eliminates tuition costs for qualifying college students - WABE",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNzZrNkN6dy13WWh4TlNUU2FpZ0lmRUpnaVJ6d3BVUm12UmpUdU9JbkdEeDMxcTZxQmxPUVIzamdrQlhFQWNJbE1UaW9CdC1waTlQRzY1SEZST3NMQ1RQcllaWXM5cXV0M3hCSFIzZnRYOERHTjRxdy1pd0ZRenBRb3A5aGlKWjRabEp1TFMzV2dUOElNdkJoYmNsbHVkZU9I?oc=5",
+        "source": "WABE",
+        "published": "2026-12-07T21:42:14+00:00"
       },
       {
-        "id": "7b3486934864bf37",
-        "title": "Trump administration scrutinizes 28 colleges over race-based ‘affinity housing’ policies - Deseret News",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNXdwUERKOEdnWGhYNHlOQnFsaXdQQ3lGQzlVbm91Q3RseVZ2MkVWM3Q5SjV4Y1V3YTB3Wkp1dENtSUswLVdQeE1rVE0tZmk4Rmh5WDloZWZxczNEbWM1M25zSXNJWnJtQ3VlcW9pdkFZVU9QT3VfTzU2b1MyOVRHQzVXNmxNVUJWZ1RNRm5B?oc=5",
-        "source": "Deseret News",
-        "published": "2026-12-04T22:39:01+00:00"
+        "id": "4c1ccfef1386214e",
+        "title": "New data tool shows most college students hoping to transfer never apply to CSU, UC - Sacramento Bee",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96VnZqbmxndkd6dEsxTzJMLWJnUEhFaXY1ZGhGVUFLM0FZeTd2NjBuUEFMS2o5cmdoaFItU2x6eDFUSFZWcXVTSFYtUFpMMTBmMjZ5Tl9QVkVHemJDZ0ltNVM1OFJjT19NVDhYbWk3NmQxVm_SAXNBVV95cUxQd3hFUjNOWmFmak5QdDlxY3FvMVZSWDRUMDFHUjB1UVNKc05CcDNibFVlMjZoTzlwZUwxcW5VczNwdWt6ZkpWX2F0OTBuUnJHWVc2NFQtSzRkT2dqT1drV083RmYyckRLd19vSmhyc1piMkVz?oc=5",
+        "source": "Sacramento Bee",
+        "published": "2026-12-07T17:25:47+00:00"
       },
       {
-        "id": "a8cc05995dcbc62a",
-        "title": "SC Commission on Higher Education introduces policy to evaluate public colleges, universities - WCBD News 2",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSndNTXNKQlJUQ0txc2RMdThQNUZxX1ExOHRvZjRYQ0hINDlybmNFeXRtUjJ5enNQa0FVX3FLRFBwWU9MTGVXNkxSbzN3d2RhdWJuSk56WTNtTE5ZTGpVV3lTeGdYRGphMVVhYjJZU0VlQndqbk9LTGRiZkM0ajVQSElrVUZ3UnJ2Vm83WnNIcVpXRF93b1M1QmFiZmc2MklQV0VpX3FEcDE5azJ0UGQ4bWVzZUJpOEYzTDhlVEs1aXQ3RjhScTdvaDhMUzhJalXSAdQBQVVfeXFMT3p4aWNJUWdtQWwtWjd0Sll5TVQwNXF4WEYxWWcxSGlTbW1NZzgwdkNlZVZ0VzBfNWN2dDZhZ0FxazV5ZmpYX1dQTWtDREdyZTNFcUd1MU9ULXlaTVF6b0lCdGtpX0g1X2IxcEMxYnRaTVNqTFpvZzEwLVdGQWZYQy1kRFNicXZobThhRFR1MV9BQmFLMnlGQ1ZXMkx3S1N6MXRCSm5NMDgwbjYtTzdoWXFwVFhBZ0E5VTNSTjJZUUVJLVRHX01RVGg1a2E3WUFRYXBfbHM?oc=5",
-        "source": "WCBD News 2",
-        "published": "2026-12-01T21:33:47+00:00"
+        "id": "e082db757065f17b",
+        "title": "‘Disincentivize them to leave’: Utah’s public university presidents will soon have to pay big fines for stepping down early - The Salt Lake Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkxic1ZhZ2R6MDJhc19IeFNCU2dLbTBRRVh0ZGhIdUFWWXNtM0ZGaTl3SkZrSXZhQzVvVFd6WUhhN0JmWThSSWxzSWFqOUJXeWtjUExhU1pJYXVGdFBTT0x5UVp0SWFlWTE4cFdmdkJqRkp0ZlFKMnYtRHh6NlRReGFXRFNPMDR6V1hv?oc=5",
+        "source": "The Salt Lake Tribune",
+        "published": "2026-12-07T20:22:28+00:00"
       },
       {
-        "id": "4ba23c845f21f053",
-        "title": "Opinion | Higher Education’s Leader of the Opposition - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVGlpTTFMeHhFNTV4bTFwQWxnNy1qR1J5QTN5QnhWZTdBQWZhaEExQm14TUUzYXYtaF82U3pvNWxqTmJycHZaSHpEcElXVV9XUTYtcVNHOHcxeGQwSXNjZHBNSGVCeTNkVThDWVdqVTlWSjNyeG5Sczg4YW5YTE5BNERtYTMyUQ?oc=5",
-        "source": "WSJ",
-        "published": "2026-12-04T19:38:00+00:00"
+        "id": "90a37b4d47ae0ef2",
+        "title": "Madison College sees enrollment rise as options increase at rural campuses - WPR",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtelNhY2pWMnVtaFlWbXhvZFEycExDdS1CSDAwWE0wRnJHWFE2Z1N2V0hObk1zdjJkZnpscFhfSWQxQmd0R1BlZTRYTVRVQzlXWEFzYnJQYTZKWkx1Vmxudmp1Z2Fla0dvZEU5SGhBanJ3ekxhNTBjTTMybw?oc=5",
+        "source": "WPR",
+        "published": "2026-12-07T15:21:31+00:00"
       },
       {
-        "id": "d46d4cc441cd1db2",
-        "title": "College of Education’s 5th annual research showcase draws record number of student researchers - Rowan Today",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeFFvR0VueFlKdV9lUjduc3ZMSV9QYy1mYjVmelZaWWRLLUV6NVhRT2h2OFVWcGlhV3c2TVFFYmpIT0c5Y1QxdTJnRER3dVZTZlhPckI3MEN0OU5VMzF4UTNTV3hvUFlKQnU1S0k1ZFM3S2ZLN1dsMUR0VTdEelp0eUplYnJCWXAtVG1yT2VLSG04d3ZKZ0ZvSk0tU3ZZdHp0eGhybVE3ckM2UVB1d29jMHdlMS1HNmhWZGVvak4zRXBXRlduM0ZuRjJ5OTd0OVJKN3c?oc=5",
-        "source": "Rowan Today",
-        "published": "2026-12-04T18:24:09+00:00"
+        "id": "9ffe118165c71454",
+        "title": "The Democrats have a chance to rebuild US higher education - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMXNXUlItd1NZZllLQ3ZVRlNMaGcwLU1KNDlRLTBZcDVqX0JqcF82N2dvSmJNZ0tZNzZiTUxsZHBCNnFBVEJMV3QwM3BtX1FvbTJ2X1BVamwyRF8zMlJLNzJMM2RnOE5oR0toQlBhMFZYZW1MNEowRTFDLVdQc0tFMjlWaUM4ZTdBZzlDN1dmOXB4c0pEblBmZnB3R056cnFGN25Jc3VB0gGrAUFVX3lxTE5ZWXdHQS1rcTdpazZlTnJ2YXRlZXZlanA0aVB5a2RwQ3NBbG42WGc1RElsNmM2RGJDTDJoR0V6RDBteDBxMENlb2ktM1VFbVdFcllReHk2WWh1dkxRMTNHdkVHekJCbnN2d3phcjhnZEdlSVNVM2NvZnpoeGNGVmRPQWZyNFV1QzA4SWV0ZWhsSTBxaFFmM0VoUzFHdzlOS3hNUDhFcEZGbHJzVQ?oc=5",
+        "source": "Al Jazeera",
+        "published": "2026-12-07T06:41:35+00:00"
+      },
+      {
+        "id": "e16b4e81d4963b9a",
+        "title": "Drax Foundation awards $25,000 to Tougaloo College to enhance career readiness and STEM education - Biomass Magazine",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMmFEVHVYdF9VajRWRWU0N3JPRUk1eXpVbnlweEU0Zm1QNDZZRUFzS1hINDVIdWZQMklfbzlDd2dSRGxtY1JYQzIwemk1RWRKNFpSR0FMYVR3SkxhZlJfMGdtb0ZWbXd1SWRNcXBuU0VGQnpucDNCemdkYW9ZVWNNMVZJZ3Atdzc1T1RsclNSdDRSczdWOE91TmdTYldOMmtMMHB5bFQwZ181SmhUbVg2OVdiQzVMdHFNOFdPM3dVNVFvY25tclNPODZVSEI?oc=5",
+        "source": "Biomass Magazine",
+        "published": "2026-12-07T18:20:23+00:00"
+      },
+      {
+        "id": "1d96eed5e9d34ce9",
+        "title": "University of Maine at Presque Isle President Ray Rice dies unexpectedly - newscentermaine.com",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM1U2clgxNE1qTVBfWlh6S240dlFfaUlvR2I5WXE2cTFvWEtrM3ZnbnpmTFlwWkVESGQwWlZjOEZueldrdHJIQ1pfaW91Y2x4VHFLQldWVmpzOXNoeDJadlJfdUVSVm9rUkVGejA4QjlhbzBYZ04tWXVnQ3ZCRzB1VE9HcEE2eTJYNUdEN2VUejEwWU5rNW9EcDlRQU5ZUVZEZHEwX28xNVQxcG9UTEZ0MzJPTlFwLUotN0wxb1pvWFFGY0d6N3lFMkgxUVlsMkMwWElFblFBOU03NzhUWWNXX3h3?oc=5",
+        "source": "newscentermaine.com",
+        "published": "2026-12-07T22:53:00+00:00"
       }
     ],
     "AI / Tech": [
       {
-        "id": "8db5b34493311753",
-        "title": "Tech giants agree to 10 rules for AI development after meeting with the King - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cWVNQ3dKRmxHeUMyTWdkNjdlWnhUV2hEZ3NLNlEzZUNSUE9yNk54bU1XYXRFbGV4LS13UHlKMEZ5UGJfRTdIdGl4N1h6clBDaTRrWUpsZnQ3LTQ?oc=5",
-        "source": "BBC",
-        "published": "2026-12-04T18:26:00+00:00"
+        "id": "50e2f3577b0659b6",
+        "title": "Va. General Assembly embraces flexible approach for AI regulation - Virginia Mercury",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT3V0Y2NtZTd1c1BCNmRmQ3F5VzRPVG9PNEdVX0RGQmRxemQ5aTltQ1dUQTAyUE5KU044dnRWejdKSjV6MXc2S0JrVVZUMlFTTXlqYzV4VHZ2dUZXcnhhSkUwYmZhRGRUOXVtUHZNRHpWOWh5SWN1OXh5TW9saHRQVlZaZ19YaG43bkVUZFNMRE1VT3ViazVCYVd2dTdQNEFqNTl4eQ?oc=5",
+        "source": "Virginia Mercury",
+        "published": "2026-12-07T10:29:07+00:00"
       },
       {
-        "id": "83e19e0d15c5d988",
-        "title": "AI is changing the labor market — even if it’s not killing jobs - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmJOdEh0YUhUcWhrV1BzeFBrbW9iMS1Za0tfSUlDc2hSNDMzVEFVTWlwcnZPcHA3SEJQbllTdlNidGxKZjZmM29PYkE3dm1VYVh2V3BQdU5BblNhZk0zTTFnbGtOWTdkblNXRzJtRVM0aGhVTWdCaEZWWHE4R2ZrbNIBhgFBVV95cUxNbWNLNnlpWXFCejhCV1RuUFVnTU5sZ0JzQ0VKZGJaSXZva3JRYVJPYjZPN3QxSnYtR3N1Yzh0bXJ4TGRXVkJSajBQRVQ4Wlp2cC03Sk5OQjdFd0pvc240a0x2bTkwMGdxNWdKbHlpOUJ5TDJfaXBzYllBMTZfd2h0V3JyanBxZw?oc=5",
-        "source": "CNBC",
-        "published": "2026-12-05T13:00:01+00:00"
+        "id": "1be002bfd4111460",
+        "title": "UK business secretary rejects calls for new law to regulate AI - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGZNT0xWU3V2Y2M1bGZ5SWJocmJGX3ZkT2ctdGNwSmFzMllOWHZzTkZ4T1MtMDRkSHN3dGJKQVJZLTdfUHA2U29leDJOaV94M2hMU1BHTWdmLWI2cVI4T19IaTd3S1UycUZmMnVka2c1ejVpMlNYR1R0ZnJMRzk2RlFWdFJVSTdoTGZnbjB5MjRldVJ3N0syV2pUUDdwWXRSaklQQkJHbHpfZUVBVmtDMF84em1uMXJ5NXBpYjg2dlVaZw?oc=5",
+        "source": "The Guardian",
+        "published": "2026-12-06T20:31:00+00:00"
       },
       {
-        "id": "cc3c1784e64bf5f8",
-        "title": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMzF1OVRsZG9WV1ZZdkpJWVdyWkJ6UUtCeTRLZHdBR0ZtUnJLaTJvUE9XZURLdmxPTkxZcnBJeHNCeUZ5WTdEby1NV0FDT2cyR0NKbTl4RnVFSmpQenJEaElXVE5wVC1MYWp0UjNuQTNJNWQzNHhGSUh3OUVoR2xXcHdrZm9VOFJtbU1zaUIzd1JOZmdTY0R6ZEJvNE5jSTRIVEZqcElkbkFubVZzU1lHUA?oc=5",
-        "source": "WSJ",
-        "published": "2026-12-05T21:28:00+00:00"
+        "id": "efcf6d87089bf87b",
+        "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVjdRNHh1bVY1QjFJcWZjZVlGWi1fVVpreVp2MGphZ2JxMy1GeUthcmNkZWVxalNIRUdjQUcxSHNraXZ1SzFobTk3ZG02N243ZDZ6d0M3dnRvcnNoMW5Mc2JaLVpXWW11Njd4dFJrQXg3WTR5ZHRISG9vZVB0ajNpWGRXT1pUQnRNajc5ZnhpRQ?oc=5",
+        "source": "The New York Times",
+        "published": "2026-12-05T05:01:09+00:00"
       },
       {
-        "id": "5e186c6d3697a064",
-        "title": "My open letter to Congress about AI | Bill Gates - Gates Notes",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
-        "source": "Gates Notes",
-        "published": "2026-12-07T02:39:17+00:00"
+        "id": "265a6028c585088b",
+        "title": "AI Is Making Tech Workers ‘Anxious and Overworked,’ New Report Says - KQED",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ29jSy1ndjdSOUlVZGhENjFBTXFjdjhLNzRlcmJsMzZZWjJKVU5TUFpFcTR5c0NrenRuS2RYT01FaHBUNk0xeTl1LUU1UnBtZE9kbUtvRlNKaFhlYWczQUhmQmN1azBCdzJ1YVlhNTBGc3dQMm0yTVlWMmNwRVhzWXN3YnVCVngyekNRcEtzdkJXSkFDc0ZhQlYwUE5SZ2Vy?oc=5",
+        "source": "KQED",
+        "published": "2026-12-08T00:07:43+00:00"
+      },
+      {
+        "id": "3b9b25943f06c40a",
+        "title": "AI can do more than make people more productive. It can turn workers into owners - Fast Company",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWmlSdDBUM1FYYk1PdzJuaFhkekFSRGNzNUpXbmNuMUU0b0RucTVQenBFa0lMUF9qa0hHRklhUk5CQWRSblZMRmI3d0N3XzRCZTF6TkU2bkhVNGNoZ0xiZnFUSzNJdkVUMFoyajFwUnRCNlBKb3h2djhTaF9BX3JhV2t2cHBBVDZZRzVFYWpUdVg4bjE4c1ctb2l4WXJON1ZnTzloRXlZRExuRUs5cE5zQlJhVHZubVRvR1hibVNtVXNWUFlWLXVKckZ2RTg4b2VjcTdvaHhYdWxlV3RRR09xcWVOQQ?oc=5",
+        "source": "Fast Company",
+        "published": "2026-12-07T10:44:53+00:00"
       },
       {
         "id": "ab91497176dee9ec",
@@ -466,74 +473,67 @@
         "published": "2026-12-05T14:00:00+00:00"
       },
       {
-        "id": "4f03c0437a748262",
-        "title": "Will AI mammogram technology replace doctors? These radiologists aren't worried - CBC",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5POXkxb3VYbUxLcmxrcnJnNnRjeW1qelB5YXZ1eHVYWWdSaDFxQVBad1VuZ1Z5ZlVDa0o5MWpvam1yNk56Qk5KUFNQWWxSUnl5SjZVT3NKUGNhNGgtb1ptTExmQ3RyRklM?oc=5",
-        "source": "CBC",
-        "published": "2026-12-05T09:00:00+00:00"
+        "id": "853faddb5874eab4",
+        "title": "Business leaders warn AI boom could be leaving Black Americans behind - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hR0NncHFCQlBWdzNvVk44S1Q0ME40MnlBV1JvR1UyZjdTejMyLXFvVmtxSVc5R2swaDdIdXdaNEJtLW5LakZ0cjVsc2tnQVVQUFNra1JCdzJzbzgwakFQRGk0bTZIRFZWYUHSAW9BVV95cUxQdE5PNDcxVGNfWUN5MnNhUEJxWnFNTVVHZFFDclYwVmEzcmQ4eU5GRzZTNEVIVjRUU1BROVJsRkpKbmRqQ1JmNjE5b1paWVVORVplTUxsa2g5d0RVZ0RPUDZxbWotX29ZVjBqWDRqb3c?oc=5",
+        "source": "CNBC",
+        "published": "2026-12-04T21:09:01+00:00"
       },
       {
-        "id": "efcf6d87089bf87b",
-        "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVjdRNHh1bVY1QjFJcWZjZVlGWi1fVVpreVp2MGphZ2JxMy1GeUthcmNkZWVxalNIRUdjQUcxSHNraXZ1SzFobTk3ZG02N243ZDZ6d0M3dnRvcnNoMW5Mc2JaLVpXWW11Njd4dFJrQXg3WTR5ZHRISG9vZVB0ajNpWGRXT1pUQnRNajc5ZnhpRQ?oc=5",
-        "source": "The New York Times",
-        "published": "2026-12-05T05:01:08+00:00"
+        "id": "44be9d142f37788a",
+        "title": "AI’s cryptography scare exposed a communication problem that isn’t going away - MIT Technology Review",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVlh2RVFUNlpKdkdtTlMxeWFOSXJ5WjFhWWE4R0M3aHlGREk1MFFLSTkzME9ZTEpWQnlEdzRaNUZjYWFYZVN5eDhVQ1JOdU10QmQySTlpS0J2QjVLRFdha2hEYjhWLWliTFdyTnN2MUxBdTE1MGdaUDFZVVoxYWVWYXNIOFEwYVdzTTVZV3ZPZXo0c1lrakxLVU15U1dGX2puTl8zU1N1WVFZNXhsS21zWjNrRm42MFQyMkRCbTY0a05wa2JKZzZJ0gHMAUFVX3lxTE1PT2ZTZUxwUVpUNG1PdVY3UERRQXdydXc4b3VoMl9oNDJGOF9BRTVjUldxTm9iLW1KMkVzUXY1cU0wMFRSZ3JEdjB1RmRXWmJJbUxHaE5nNUtRd0pfcndzdUtfVXM4Q3V3eEhzdlJLQnVjdW56TEpvd1dGLTJ6SUF1UGViRmNDWVdJT2dmc1RETHIwZjlFd05iRGR6ZnhfbzJJeDEyYnZxU3A1Ym1QT1gyNjAwbUd4NmNhZkJrVVhzUzJPWjFWWUc4bDZybg?oc=5",
+        "source": "MIT Technology Review",
+        "published": "2026-12-07T18:28:21+00:00"
       },
       {
-        "id": "fd3fdc4fa416dd01",
-        "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation | AI (artificial intelligence) - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5",
-        "source": "The Guardian",
-        "published": "2026-12-05T15:20:00+00:00"
+        "id": "63e2817666aed33d",
+        "title": "Chris Schremser Joins Structure Health as Chief Technology Officer to Accelerate AI Innovation and Advance Intelligent Healthcare Infrastructure - Morningstar",
+        "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOcHhWa0FUcU9vaXRYUExkNEVnMFhfVFFPNXYtMnB3NTFGWmUyNm16cVJQcFNTWF9JQ0RzOWpLbGRYWXpOSzlPREYyeHJGdHZDY0xSeFhXdFRYT1JnOXBxQmYzaS1seFh1QkF0UUVfa29uaGRxTVNmYkQ0ZTVDcUNIMjhKNkpkRXZYQk43Q2xzRkVwTkhacmlBSUllYVpvXzlIQ3dxVVd0am10REhGZzlOR2N4cUdoU3JERXNNOG1rUE1KLTZzcHN4dWsySEV6N2xNTnNxUUFiZGs4LW5HemxpZkU0b0xzc0Zxa0JrRGd6QXZaTzBYRmpJbWhsTFFMMEUtQUV1Z0k4Y2lhWi1rbHdtQllHZFNZZlBYN2lLcl8tM0NiNW1hbTlpM1BCTHB3YWs?oc=5",
+        "source": "Morningstar",
+        "published": "2026-12-07T14:30:00+00:00"
       },
       {
-        "id": "e662a07cf31dbeb1",
-        "title": "The AI Race America Needs to Win - Time Magazine",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pclZjVk1LUXR2eWdMRi1YSThtZTY3eWIwS0RaNFNUcTBDY1ZXYXpJWHhyMXV4aXdQUmhzUm91OHhJX3k5czcya1dQWGktRUkxdU1jbDBEQ1QzSm9YVFcwZzlJSXBpa1gwUFh4LWhBQWZZOXo2ZnNUTw?oc=5",
-        "source": "Time Magazine",
-        "published": "2026-12-04T12:00:06+00:00"
+        "id": "7323cef2e3bcadc6",
+        "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI - Japan Today",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc1RDX2dJb3JhcEp5OGo3Yk1RcTB0azNDcF9kZFU0X2xwTDZZYks0QlE2aTdHa1p2bVd0dlZONXk5VUVfQjREMGZxTDJ5ZGFZcGMzazFiQTVXUUNKU0c0MXpzaWpYM2F4b3RUSzF5RlVxVVRKZ05YMUN1Zjc5VkdSeWVuOEdLeFdDSFlZRHlMdEpHeHV3OTB4M2V5eW1pcjFvWHdPNDRiMUhUWmtDWFB2dWZ2bzBZTjFRNklNX0JsVE5pV01Y?oc=5",
+        "source": "Japan Today",
+        "published": "2026-12-04T20:30:00+00:00"
       },
       {
-        "id": "0fafb641f3842ade",
-        "title": "A New Font Offers a Clever Way to Thwart AI - Inc.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZHNENkY1cWFuSGJHYVFFb1NnN2VzdnNJTC03VmtfMFR4SDRqbjA4ZVAySFNEUjYxejlTaE1WVFVRX3hxWjhaSEFkenBmQWpnRVdHSlUwMDlxOTZLcUwwcFpqZVRYYmpGa1QxWWQtRWFyOFJuQmpGNlQ5Q19WRG9BazItNGVxaXBGY3lqaWRn?oc=5",
-        "source": "Inc.com",
-        "published": "2026-12-07T01:51:36+00:00"
+        "id": "8b461e51045ceb02",
+        "title": "Artificial Intelligence Technology Solutions Inc. Subsidiary Launches ROSA Video Challenge - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeWw5OVVTVjdmOFA1Nm43YjVKelNEUEZXYWJzQ3FVUWpiY21iLUtPTXZPNUJsN2FSMllsa28xWnRvVGF3YlRsV2lWZmI4VmkzcDRySEhDeEZfTXZfU0dTN3NIY2NlTmliLXJvdGp2dFVWZEZ4Rm5sNmFVN2MxYlVzRzQtZHRaa0hnUkZ0MkZNTTJqc0JJaFM0ZmhRcVc0R3d2bzNKUHdNYTlETVpGZlhQa1ZUQ20yOE5ucURicWJn?oc=5",
+        "source": "Nasdaq",
+        "published": "2026-12-07T12:00:00+00:00"
       },
       {
-        "id": "39bb17b108cb852a",
-        "title": "Cody Miller: What Should We Allow Artificial Intelligence To Do? - New Jersey Globe",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdWJYTDVDNTd3N0QtWWNoTDRrcXgyOGZHampHOThPM0xTQ2tZVWtWcE5VQkFKVnFnS09XcmJUYTdsZnpWalYyQzJOajZ4UjZZT2RNWTFoa0ZLclNnNXdEeGFudmJjb3JQVUJVT3U3cVBnb0lqaWE5cmxqVlBGRFpfbFFObzYyRkZTUTJiSENRMDdCMW8yREU1cG1pU0RhSy01MVNIRA?oc=5",
-        "source": "New Jersey Globe",
-        "published": "2026-12-07T06:24:49+00:00"
+        "id": "ecdd0bc8cfc51ebf",
+        "title": "Artificial Intelligence at Honeywell Technologies – Two Use Cases - Emerj Artificial Intelligence Research",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ROXVrYXlnaE04T29mbmJjaVRKT0c5M3NsbS00YmNFSTBjOHJCdEhFc0p3WW81Sm9DX1NrQlc5QTJ5eDVDNlBFeWU1ZVFFdGhsUEZ4V3JGWmJvRVBQSmdoU1BaQy1XX3dPTjlodGFBZTZoT1ZheFo0?oc=5",
+        "source": "Emerj Artificial Intelligence Research",
+        "published": "2026-12-07T11:03:54+00:00"
       },
       {
-        "id": "11e5a27d89c40416",
-        "title": "The Hidden AI Technology Building Pro Sports Schedules - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUzRnRWlmeGVNTXVlMjk1ZnNGVlRUT0M1emg1cUF2VkE2V2xaOGVZMGU5dm0tN3BjbENQWlYwa0dyeHg4NGp1M2NLaF8zY1NQWl9EeW9uQnJQYUVuU2c1bXJzTmN1UWJDcnhQeWthMEVlZG5XVWpFaWRUaVBhblplamk5ellBcThvWkYwR1l6UFN3dw?oc=5",
-        "source": "Yahoo Sports",
-        "published": "2026-12-06T18:33:12+00:00"
+        "id": "a704691bf373f62f",
+        "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level - Los Angeles Times",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTmo4OHJwWU9udzZwYVJWOG5QWHowMzdIU3pXQWc2SUV4LTdNYmNlX1Nib0VFaWY1U243a2VacDdOZ2pmSzBHRWRGRlIyVXUtV0l1aDJYbVpRY1VhQzVyczBhdi1ITldBbjR4RUE5ZS1VVzI4c09NSGFxYkVaVXo3cVpGeU9zU1V1TGFJdlp5eXFxLWxHdnpfbG8yQUFFcFBVTGVaajEwOTdWTHptY1BDRWIwVmZVbEY5QmZ2ek9sRU5UOUJCZDZrX24xaEFHd1BPZkx1MQ?oc=5",
+        "source": "Los Angeles Times",
+        "published": "2026-12-07T23:25:00+00:00"
       },
       {
-        "id": "7328ffa4c7724a1f",
-        "title": "Liu Cixin on AI: Why Does Human-Created Artificial Intelligence Increasingly Resemble \"Alien Civilization\"? - 36Kr",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Gd3ZUY3d1TWFJc3RUNE9KYUlnNk9VNkhxa0lWMjhuS09UTV9sNHBoTkZtX1FSVklkODVzVVZ1U3FjbXVUamFEUDExS2g5Qm40cW5z?oc=5",
-        "source": "36Kr",
-        "published": "2026-12-07T04:23:09+00:00"
+        "id": "39c616970da63306",
+        "title": "How will AI influence geopolitics in 2027? - Hopkins Bloomberg Center",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnVmxFWHdqLW05bk9TVk9CUnI5UzVuWjhuV2tUQVQzUTBHTEZIakJlTnE3QmVMSHlibmhTTFhSMHZiUkVOZEg1UmktTC1aSGNBWVF4cVBXREdVSld2NjRWa2hpSnRSVG12WmNzSg?oc=5",
+        "source": "Hopkins Bloomberg Center",
+        "published": "2026-12-07T13:05:58+00:00"
       },
       {
-        "id": "841a1847d5b64d1f",
-        "title": "Anthropic boss backs global AI pause if China included - France 24",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT1l5dzZDbTFSU1ROaXFtZEFQMi05bXhGOFZqMGxjbHM2WDVYUWlncnhzZzVwZUVIbEpwZ0tHUy15WWhBVzJvMVB2a091RGY3R01zV1d1dGJBTUlSNV9CRWtjNGIxcENLZFZCdjRqNVJXd0dUb3Rub0ZTV05VZjhFaFhzMGdOOFdBS016UWFLcnZBbzBfX2R4V3pYbDNlV3BBX0Fn?oc=5",
-        "source": "France 24",
-        "published": "2026-12-07T06:55:20+00:00"
-      },
-      {
-        "id": "04cf56a6bfda68b5",
-        "title": "Artificial Intelligence, Emerging Technologies, and the Women, Peace and Security Agenda: Mapping Risks, Harms, and Benefits - Georgetown University",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQb3dmSVJtVjluSzVpc1BLTHFFV190WFNXMTR1dktpTGVfMF9BbnZHZTFrNzI0Tno1THgya1ZaeWVnWmFYejVZNDc4MkZMQS1ZOEdiZDBGQi1MVlVqdVl2WFFUOUg2aW5MeEtuSGc4ckdFaGFQUU1pYmd3Zi1GMy1OS3BFaXhOaTYtWDIzZTQzWm5nYWVENXVrN1dfdkZXZEcxWHFpVHE3VjVOdmFsMUdYbGUxVUJYaFgwQ0trak9oZ2Z2TUJFaE9wbFNyUDVsM1I2RmdkSHFhOEFya0VOT0p4UHhUSWhiY2FKVXZSWTJB?oc=5",
-        "source": "Georgetown University",
-        "published": "2026-12-04T20:23:21+00:00"
+        "id": "977382d06b4fb4bb",
+        "title": "Bay Area lawmakers announce bills to slow development of self-improving AI - NBC Bay Area",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRE1oY1hVOUtERmkzdHcyMjhNNkRwX1dNalo0S0hmSVd4RWstUDk3QzB5V2piWkJ1X0xZTjZMaVFhejNqeEk4TFAyQVk5clkzdXZNMkFubDlwUXVzWXJpX3hXajZaY25uZFJWVWR1WlRYbEF5WUxKRW9GT1RtMmRDMDFwNnY3X0xadVdZRlRDZE1Fck3SAZsBQVVfeXFMT2h1Wkx2N2xDVk9aMkFuekZhVldSWXlrZG1aVGJEdkVXd2s2MlpRM21xb2hCTFZYaFcycXVYZF9WTVlIVVZBMWdnMkpDTFpHaFdRa2hNQ19rVFdjSEFxZWdJRWZBeDdvYmdqeldSYlAtdkpGWXc2SWxsdmJjTk1hYjNkWHF5SkZ0LXVHLW1BX0ExVERwcVJzMXMtM0E?oc=5",
+        "source": "NBC Bay Area",
+        "published": "2026-12-07T21:38:34+00:00"
       }
     ]
   }
