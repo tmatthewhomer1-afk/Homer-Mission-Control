@@ -1,183 +1,134 @@
 {
-  "updatedAt": "2026-12-09T17:56:23.842862+00:00",
+  "updatedAt": "2026-12-10T08:50:20.965820+00:00",
   "categories": {
     "Top": [
       {
-        "id": "96acfa487207b2aa",
-        "title": "Listen Live: Supreme Court hears arguments on Trump's \"third-country\" deportation policy - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIWEZxb0VHRkJucnhwYU9Fd25LMUlSTy1DdXB6d0lQVkpvUkc2MHdkWEs0d1pfaE1BU0ViVU11N05oSGZSbUdLa04yTVByUDZHcG0tSEFIT2JudFVYQy1ac3J6MTIteEJRSUNrRkQ1aHFJMGJuYmoyN2ZR?oc=5",
-        "source": "CBS News",
-        "published": "2026-12-09T15:04:11+00:00"
-      },
-      {
-        "id": "f4dd890103a7aa1f",
-        "title": "Andrew Tate charged with four counts of sexual activity with a child - Sky News",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaFZ5ZVFyMGZHU0NOMXdPdDNrZTFPVFhLSmFMRk51SEp5eEJuRklVZ2VHcTh3T1I4bEowSzhMSXZsODZoTGNEOXZFRFB3Sm5hUmhOaWtfcjNwUnRCSGxLRzRYRW5vVkF3VDAxNklVSERZWlRqZWRYTTZLUVhCSEtXU0QwQTIxMS1RM2JGVmdHbmRhSHFyYkZtY1htOTZqN2NOQnBUUHZCdw?oc=5",
-        "source": "Sky News",
-        "published": "2026-12-09T15:31:46+00:00"
-      },
-      {
-        "id": "882c242ed8b2bfc7",
-        "title": "Putin pledges to take Donetsk, Zaporizhia; US-Europe-Ukraine to discuss war - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3UyNTJaUmlpbmxpY09uSGg3MHRrbVZFX3A1eDNZRk5OYU0zR2JkeGliYU1Oa21nOEZvTXBEQWhUZDNuX3VsVG5oWnYwTmZHNjJwa3N5UF80SXJmWkpyV0pTRDNEOGtYVkNBZEFDNG9MUDRLS0RyYkVwQ3JiVGlUanV2eWZHM0NTVEdZaENGaXRIS0U3SGRtQmZTNTNkbWtRVGdtRi1uc9IBrAFBVV95cUxOaUFkcUV6M2ozc3lfUWtxbTBaZENHNlkyclNmOENvRkNKQmhFdHdkQTRQYWhJdGpjMDVVUGJ6MXpBZWd3UnpEd2JJbWFreXdRM0NaM3VxWkVYdzNYV0hWM1BOOWN4dHRhbkFRclItUGl0T2lFakcyNWNOaDBHM1E3czBpZ1NHWkt1MEJYQlZaRFA3c1hLYkU1NldZZDYwa3c5cFZNTDZmRGRUNHZH?oc=5",
-        "source": "Al Jazeera",
-        "published": "2026-12-09T14:17:11+00:00"
-      },
-      {
-        "id": "b86ca680e7711b2a",
-        "title": "AOC's Senate bid leaves Big Tech in limbo - Politico",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYlc0al9vVFJJYlh3RmhzSzdLTDhrOU9iTThQYmxKZnNfcDIzdVVmOEZEa05XNUJPUkFqbnpZekpDVTdwb2ZZdHo0Z1ZVNFA1NWdONEFzZFlWVDAwc1hMaU9LMlRuOURwbzZ6Y3QySzJxVFZpV3Zqa29zQmxRMy1pZEl5N3NOYVV3T1ZWeG9jblN5YUU2?oc=5",
-        "source": "Politico",
-        "published": "2026-12-09T11:56:00+00:00"
-      },
-      {
-        "id": "66022d82969a41f7",
-        "title": "Inside Trump’s DOJ, judges describe threats, orders to lie, pressure to deport - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSnV1OUh5Q2hFa0ZXcFA4UF9XX044d0FfS1MtUXlVYTlmRkRibHVJTDVoMXdUNjR6andIREEzNDkwVDhIZDlHLU10OGNOUHZBOUVPWmpEQlIySEFqNkJyQVFRQjVicXBOcnVkdVFyOUFpOF9EN2lRMGVsRGdQVVBoY2w4RUUwNWE0Mzk4cklqd0VWT2g5dm54U2tla2R4T0pxbThHRGcyYlBaeWl1RzBtUDBmU1NsazJ0a3c?oc=5",
-        "source": "The Washington Post",
-        "published": "2026-12-09T14:55:14+00:00"
-      },
-      {
-        "id": "971e67228df1364b",
-        "title": "Two victims, suspect in Weinland Park Elementary shooting identified by police - The Columbus Dispatch",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOEpwVVl5M2F5RXpLd25DdXZNUFd6V19oNlozbUx5ZG44ZGpNVWJ4enZSS1Q3c093Vm5SOTR4TXhYV2IxcHdOOU01YTNzU2wteDh0Sm9ydmE2Q25HTlZ5RG81bGxkWUJiX3pXU0xHd3Z5X0w5dk9BZV93X0NTTVdqbXhteVBaRnh4VFFRMHJVRnpEdzV6bDVqLU1IZXRCbGpsckdMWTFTWEVuUHp5elhMVnc5dlRXUQ?oc=5",
-        "source": "The Columbus Dispatch",
-        "published": "2026-12-09T08:57:09+00:00"
-      },
-      {
-        "id": "cc6c683b33d61a21",
-        "title": "Teen suspects in beating death of Brooklyn chef Jacky Liang have history of arrests - ABC7 New York",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObUtIUks5UjgwMHc2eEJ0d2d3MXM0T1F4cXdLc1Yzb2wyWlRadU13X1VzY3ROYk5EdW9NSFFycENEVFBqY0htR18zdTFVX1pLaXFBZ1lacUhRbTF3SER5RUlrY0NlRmNHc1lkOUVpcVZnUnZaRi1LdjkyM2lIdW1ZWDdjV1kxZjlxMi1NVTNzdHFiVG9WSTR6aw?oc=5",
-        "source": "ABC7 New York",
-        "published": "2026-12-09T17:22:36+00:00"
-      },
-      {
-        "id": "1bc2d395d831bf51",
-        "title": "Will the government shut down? What to know as funding deadline looms - CNN",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1JzbmFPZHl2VDhSOGprUFJ6XzFJaTRaaXB6OGVrWTFPV2ZtRGdmTU56QjRHaTYySUpzdnAwNklBdWo3TFBlUFY5Ti16UTQ0aEJ5SDEwX3hKOFFzWVFENURPNnUwOEdLQWF0ZkVUR1ljOGRheEVVLWFfM3B0MHJhTkUtRkNSS3o1NHJoYg?oc=5",
-        "source": "CNN",
-        "published": "2026-12-09T11:00:15+00:00"
-      },
-      {
-        "id": "5104314791db4149",
-        "title": "ICE had dozens of chances to investigate, detain suspect in Elko New Market police chief shooting, sheriff says - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTcwamo5SE1zU2pFaTYxcWNXQmxpcXJuM1drREg1bEpTNlhpWkh1MXZXZFJLaC13dUhEbDBiS0JNcUhmSGxmWlJ3YnlPdVkyd3k0Y01sTUhqRm1XdGdDZUlYUFpwWEY1MlhES0hUc3A0aklJNmdxQTVWaEh4X0NFQ3JMR1VNSXpHY0pwaGRULUhFcFlpXzl2MXkxdw?oc=5",
-        "source": "CBS News",
-        "published": "2026-12-09T16:43:00+00:00"
-      },
-      {
-        "id": "eaad499bbe9e0212",
-        "title": "In Arkansas county, ardent Trump supporters join efforts to release man detained by ICE - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWl1Wnl3SFFuUl9QMjQxWmVfTGJBdWVRdHFfNVVpSWJZanFtN3BsNmxWck12b0ZOOFZzckZoSUlPWVdXMUFIbUZ6T0sxTEYwN3BUcExoYmlrRkRjVXdlV2w1bDVINDJBV3ZCN1ZEVG9KVWR4X09fbUpJdmhfb0pUdmRCalpnalJWVEVBeTZEbTJKLXlCT2MwZWVrb1FfSW4taDRpTjRwMFJGcGVHYzBlbkdObk10TDQ3d3c?oc=5",
-        "source": "NBC News",
-        "published": "2026-12-09T08:56:47+00:00"
-      },
-      {
-        "id": "bb6f9c42fb3cbdd5",
-        "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target? - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3I5VGhDaUlpaWdyWGRDNloxSEJ4WkIyTGRqdXdwX3EyV3VqTHV5SXYzZElRc0FGS2IzMEdhcFAtWGctYXRGYjVqUW1xQ1lPcmJKLUFqREdWcUVPTUQyNUdJalJDZTEydGdnN21MdEZwZC12aDZ4azlneUI2LUdXOEl6SDh0d2dNYXUtWVhkR1FJWnl3RkNzMGN6clk2Rk5JdV9pTzZlYWd1TWRNUkZ30gG0AUFVX3lxTFAtNm1Dc2RMMU1jUy1SQnl6UEU4cVRNR0JhVW5XNGtyTEtmdHRxdUkyaGxJMDNhUngtNHhiZlVHSjA5VnFub3djVW96eTlNMzFNWVprSTNvTnlOcThQTF9zY0hmN09sUDVnalhPcmt6NUVtMlpVZ0o3RGlTSWlFWnF4VjRlN1RsVVJvYko1UVFKWFI2S1o0X0U5U2g3ZTc4MlRWRk8tYXMyeTgwR2ZUSS1OYnhMdA?oc=5",
-        "source": "Al Jazeera",
-        "published": "2026-12-09T11:01:46+00:00"
-      },
-      {
-        "id": "27c2a51d510d2405",
-        "title": "Germany shaken as AfD wins post as state governor, a first for a far-right party since Nazis - AP News",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHB6OGRoa19aTjQyWEVsTjJNTVNuYzlEd1Vjd0pmUG0tX2d1NXFKZnQtWm8tSTh3cDF1c3RRR0Z6RmhqQmx6VVlfLWhxZVdHVHlsMExJdWlDeDJEc1pQVFRuUUZqeGlNNHRydS14dmRoOS00SzZqLU54dTBhdWxSQm9ZX0hZeGxZd2pZd25UVDNZVUtzeEJFc2szSGxHdw?oc=5",
-        "source": "AP News",
-        "published": "2026-12-09T16:22:00+00:00"
-      },
-      {
-        "id": "f2b206cecb2579fe",
-        "title": "EU to target magnets, inverters as first step to cut reliance on China - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzZKem9tU19xdDEzSW03QWZQTWZhUG8xR09Xa0RPazlldHFCNWdfUmwwZ2M2dUdPWElWeXRteHE4bGN5RnJiWGYwM1lMNG9fSGxrV000RDdhVXBQOXBCelNhYnNqb0ZzQS12ZWJKWEZaTU9hQk5iODRxbzQ2NGRmZm9FUWViLS1JRzlPSnMteW41cllSQllxRU04aVZHaFhsX25UY2ZPN0loV2U1ZWNGbGRaNC1HSzdyTktjU2QwNm5EUQ?oc=5",
+        "id": "789206941784ee87",
+        "title": "Israeli parliament to vote on new government, pushing Netanyahu from office - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
         "source": "Reuters",
-        "published": "2026-12-09T15:21:07+00:00"
+        "published": "2026-12-10T07:57:18+00:00"
       },
       {
-        "id": "4caefd9ba9546ecf",
-        "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX1R0MDcwNjBaeXlOcDZCLUZSeXlieVhFaWNqSEVVSDZQbjBUbUdMem9Vcko1dlBBM3pZRUlFdjNGQ1hkQXE2NGU0RU1uWlNzNGRpOE00elJsMUZUYUZBdWdiQjlvaXdWYk5MSW5oZDg4bFA3SkRpQ0o0UUUzMGVPcmhieW5CLWV6cVI0SzN0Mkg5LTdGanc?oc=5",
+        "id": "8edcc7253abd43b6",
+        "title": "Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVkx0WUljMnk2TTNFdHNQWFl5cGNtNl9FV1BTMndxdmhzb2FuTlNHRG5DNW1ydklDTXRpUEhZWEVuTWNBMldILTlGV1o0OGVCejBraklNbVVZUU1WTnBCTXB2dGZrcnkxUXh6Z3RhM1psOTM5dWlGZklBLXdhell6NlRYOHNpdnNo?oc=5",
         "source": "The New York Times",
-        "published": "2026-12-09T15:40:00+00:00"
+        "published": "2026-12-10T01:44:51+00:00"
       },
       {
-        "id": "c3aabad7e9bf0d43",
-        "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE0gGOAUFVX3lxTE9tVHE0U1FCMkcya3k4MFVJcnpuekdscklqM2o3ajJVZ1p1YTd3OWxzNy1lXzZoTlFOcWc1Tk5vd2ZZVWpUbC1UVVJ5SlNTNG53Y3RackV4Y2tMYzJOYkF6cXpKbC0xekFpenJXT2pxakJySVZpWktNdDd4ektjaGNWZDZUTlBsb2JZMXFQenc?oc=5",
-        "source": "CNBC",
-        "published": "2026-12-09T17:41:01+00:00"
+        "id": "b90ee3d9b52aff18",
+        "title": "The House passes a short-term government funding bill to avoid a looming shutdown - AP News",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcV9JUFhkY3pxSVJKWGN4cjJFcEpkQm9fMGZYQ25JdkFRU1o4cXRvSkc3c0JLaE8zLXFWUk80eVlLdXFpTHZ3LXRSZk5XWEZfbEZLaFlRSlFhb1hXb0hhVElMdklnQm9kSm5jdGhVTVNlMkVlVFo0UWxEZFRwYmY4VXhVREdUeG1ORWJCTjhfQkc3SlotRGVKMk5WZTlNalRzUnpoc2R0elYxRE1kZXc?oc=5",
+        "source": "AP News",
+        "published": "2026-12-10T01:41:00+00:00"
+      },
+      {
+        "id": "ca633cd16202576d",
+        "title": "House votes to ban lawmakers and top federal officials from buying stocks while in office - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTnhYbEM3UUowNHFPTG1wUzBKS2hha3FMRWVMMlUxZG1FTUxmb3V1clRraEU5cVBHTHRYdmpxMmhOQ1gyWWdpaHE4N3p4czdfdzN5bDUzOEhTTld3UVF4LTZRX1AtWEVhVXRaVVRfVEdKb1dLNHlZR2tPcDBvZHRYRmViU2NjMWF3MHRnenIxQmpiVzM0VDZHTWJnaFZXOVJmUzhKQTlIV1ZsUzlWYmIzT19pbTdSUQ?oc=5",
+        "source": "The Washington Post",
+        "published": "2026-12-10T03:32:00+00:00"
+      },
+      {
+        "id": "e6f52471b2999050",
+        "title": "Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5",
+        "source": "The New York Times",
+        "published": "2026-12-09T23:04:01+00:00"
+      },
+      {
+        "id": "21bfbb0e8cb656f5",
+        "title": "César Chávez accused of rape and sexual misconduct involving children in two new lawsuits - Los Angeles Times",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcmFRbGhrNWc1QU02U1lsNkVNVkctZERmX1BuVHJYLTJ3dzdTR2Y5M2VMZXB0UXhadXlPSzlLWEh3MnZwbkFfMXFJMWRDaDItWi1QUFVSNGJtSTJOOHcyY0dYLW0zeWw3LW4wZzljT3JnVWVKNWh0aEJYVVBLWWp2UnlyVy05cFVwSmFUZzZB?oc=5",
+        "source": "Los Angeles Times",
+        "published": "2026-12-10T00:52:26+00:00"
+      },
+      {
+        "id": "1583c0a9db69275c",
+        "title": "NYC subway attack suspect had previous assault, gun and burglary arrests, records show - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmbWNET0lZZGZiQm1nQXhncGY0aHJnS3VpaWVaNEZObGZranctNTdvck5IYy00VXh1dzVMOFlJb0QtdXZVWjd6TVdYbGEyd3FfRXY4V1gxZ0x3enpzNDdSUkJJM0N3OGk3eDRxM1RZLVRJLVRRc0x0eGNR?oc=5",
+        "source": "CBS News",
+        "published": "2026-12-10T02:51:00+00:00"
+      },
+      {
+        "id": "2781afc6299c8c2f",
+        "title": "Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT1RvWWlqSkpRakJUeWJQeHFtczVoNHAyOGJhOF9hMnhSX2Y0NEdnR1Y1ZzNSTlhfSGdaS2VvOGphZ1EwandKX0FEUUZfNEVVLUVvWW1BaWtNeG9JVWpfekJrTDNqNGhxUm9seF8wbnViNUJyUlpMa19kbGFIRkxWRV9jWmFkWFdWWmV4T2k0UDNzcnhWN0RjYXQ3aVhtd0VvMUdLOHR4d0NPaEo5S2szd0lZcFJBQUJEZlE?oc=5",
+        "source": "NBC News",
+        "published": "2026-12-10T05:46:00+00:00"
+      },
+      {
+        "id": "d7ef31242b5f64e7",
+        "title": "An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter - AP News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYU40d0w3a2psWEFTdi1uRUtZd2hETTM1QmQwY09zNXVSTmhJa2dqUGZTSl85RWZ6RkZnX2ZpZkJ4ZWVNcWFxODhUdi1hOXZDVE9RZ21KdGp3V1I5c19Qa3FnVkdaZnRoN1JtQ1UxaU9Qc3VFc1hVWHNiUXFNS2s2RWdlYm1HXy1Saks3c3BTSVM0REhRTGFXQjlFcUpGQQ?oc=5",
+        "source": "AP News",
+        "published": "2026-12-10T02:13:00+00:00"
+      },
+      {
+        "id": "35cde20f0a51b7bb",
+        "title": "House blocks latest Trump impeachment effort by Democratic Rep. Al Green - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vOW5uRXR2ZWFuS3N0TDNxTlRkLWthTVozRU13aHJmaHBlNjF6dWo0LVZDVmwxYlExc29YdkRlZDJuN3BxN2JxNEhmNFYwejhwT3h2ZDZWQzFrX1RMelhRSU1qeWFocmN2Wm5nRTBObw?oc=5",
+        "source": "CBS News",
+        "published": "2026-12-09T22:39:00+00:00"
+      },
+      {
+        "id": "ec133e288d729369",
+        "title": "China flexes military muscle at Zhuhai air show as US rivalry intensifies - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOblp4ZDB0R0F2QTdtVklJVHg1U200cXNWUS1fbFVhbHQxQUhiMHR6cWRhTUdOQjdEMU54WXFrVUt6a011eER0SUFRZ3dNVjNLczZnakpyb1RYc1Y5WUpWSW03UHk4TVBqZTlad3o4TEc0X1NIWEQ5UzB0MnZSdWxkLW1KcndrOEtraTdvOUo3bElTMXYzalJjNkRfSUhtNkExMFJQRFZvZEtOR1ZQMXZfSDRpb0w5MG1ic1BWVWx2RFRXcHN6cEdGbmJ3?oc=5",
+        "source": "Reuters",
+        "published": "2026-12-10T06:50:37+00:00"
+      },
+      {
+        "id": "12239fa559369146",
+        "title": "Supreme Court wrestles with Trump’s 3rd-country deportations - Politico",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmt2ajNwbmZQbTRFak1zNmpUSXJxZ29UOGVibWt5VE1mRE9YNGF6a1FMcm5SWGpfeTBhMEU0WFctWGtCY2RzUE9WRVNnNV9EbFdUR1ZxYUFZODhkSHRnTkxvTjdZTldmd0NONFRhUzNSQ3dERVBwVUFnTmhPcFFTd3NRWktlTnJDUVBHMW9VNEdPV1ZNd1E?oc=5",
+        "source": "Politico",
+        "published": "2026-12-09T18:56:00+00:00"
+      },
+      {
+        "id": "f924714371e691d1",
+        "title": "Japan's military buildup reaches an island paradise where war ghosts linger - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXd5ZnNWWUM2OVVra1hCMGtZOE5CT2lZczZWa1pvSlJhU2ZfSENBZ1pvMEVOTmpwWjRsbUhMUzVQaWRQZ0hxMHNqRmJ0dkJtZXBlZVc4bWxaMVVta3Foc3FvRzd1YWZTc1BOSGRHUDVFdFVaaE1STUdGSkZxeGR4N19jVkQwcVA4bVlSeVZfeWJOOGpxUU56S3NsakxzNU5wTnhtM3lDX0gwSC1UN1lIXzMzaERXSkk?oc=5",
+        "source": "Reuters",
+        "published": "2026-12-10T05:29:24+00:00"
+      },
+      {
+        "id": "fd36208ad94fc48d",
+        "title": "Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWZyLUxuTXNlSUFjdXlxaXdPaDZ5Z0M5bm1IeGpGRkdXa2pBOUNaRmtOOTZXRE84N3BsaGlJNHhQYnloSnZ5NEFJWk5keVBxbG9SMVgyUXc1blVteGN3RlkwT2JRbEhJM2Zlc2c3RnZWSVZWRF9adWhtbm92RVE4TGFBcTVNZ1lpYklNakhfYjJmdlRteUMwa2FmNW55RENBSFJoSTFTSXhFNjhzLU1xMGhNVW0wREE2UEh4cQ?oc=5",
+        "source": "WSJ",
+        "published": "2026-12-10T03:00:00+00:00"
+      },
+      {
+        "id": "ecfb7d6e01036e97",
+        "title": "Fed Raises Rates as Officials Signal More Increases Ahead - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSnNJM2F1NXczSzhLeHJiZHZsVXhsREFhZzZza3RNUzFZdjF0ZEtvMVpBblFFaEZpc2FEdE5LMGxid1gybllqLVJxQkZZNWY5THZjS2pjV2xWemp4YVBXbVJxQm1QaDVKQ0ZfQ01lSjhKMnhSRkFmVWpTbUh1Zw?oc=5",
+        "source": "The New York Times",
+        "published": "2026-12-10T00:44:30+00:00"
       }
     ],
     "Texas": [
       {
-        "id": "562024822254d85e",
-        "title": "About $1 billion was spent in Texas this election cycle. Here’s what else that money could have bought. - The Texas Tribune",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQzdPZ0FmQV85ZExia3ZIMTQ4SXlOQ0kwTFFsUEZONlJWaTAyWE1XN1NRS1lLeklVT3g3QmNxY0gwdklWaGRJMHB0SUVRTXA0TnVhZzBwakhzZWVMVEV4OE5hSzU4WnhZTF83V1Y2azFMUzFKWHp2ajZaOExIZ3pmRmJSQXkwaDFsZlJYR1dESXRtM1E2cVdmcEhaUlBWbTQw?oc=5",
-        "source": "The Texas Tribune",
-        "published": "2026-12-08T11:00:00+00:00"
+        "id": "09693f7f272d3c9d",
+        "title": "Texas football star Colin Simmons named SEC Defensive Player of the Year - 247Sports",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOW5ITjgyU1F6Y1Z3NmlXaFBmVkMybl9BaGl4R2dQTkJUb1NvM0xfUFFjT0ZxTGJEV2dUcVVtT2tGZlphb1JHVUdxRVAwaTZldGs5dS1VY2ZmcFBTQmpCQV9ER2NiZHRhMVp1WU1ORk9qcTRGWXo4d1pMVU05UDAxSTNUQ1RYd1ZNSXhPR21CRnhvTHZaZ19lSThYcnA1c0xyQ21hUnQ0TXRoVVVEYVpOQUlrNVg5alJNMlN1QUcyRzFYc1ZjRGc?oc=5",
+        "source": "247Sports",
+        "published": "2026-12-09T19:58:45+00:00"
       },
       {
-        "id": "0e29d7054ef0c1e1",
-        "title": "Breezy, warmer conditions expected across North Texas - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVlFNR0RXU0pzZ2FTZ1ZIV1B3d2syZFd1TVFUeDU4U2tGalI5aHptcnpwS0ExcGh6emhSXzRGQzI4bHR0YlBjZ0RvbDBCeGFfY2doTnUwVEsxc3hsWFluZ1Q0dW83bEc0dFBhT0lUU2xMR0kxTGlyalVkQzA4NEZVZ1QzbVNzODhrQV9lbm5CSjYxd0E?oc=5",
-        "source": "CBS News",
-        "published": "2026-12-09T17:33:00+00:00"
+        "id": "c9d4b366cf3b4560",
+        "title": "Texas Longhorns edge rusher Colin Simmons wins 2026 Lombardi Award - KHOU",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcVViU0J2a1lQeXN1ZVF6ZDJjelN6b0huenh0OXo3RllBaWpKQjZxMXl0Qmt4ek9kUHU5SzM4NFk4NUZTeUE1dXZPS3Vfbm1nRFFBWTFMMGlVdXZJOVFzenlkYlJXcGVrQ09naDZtbEZRRWY3T1ZydmQ1azBobnBDMGJRS1FwYXdBV2ZuQmRDZGZzeVVxZlg0TnVpRFNfUkx1UVNQaVhfZ0I2WVdQODlaeUxIS21rZkRXQ1U3UktpMkU5NDdzVDlpRWVicW1UZGtPc2djaHBDa1c?oc=5",
+        "source": "KHOU",
+        "published": "2026-12-10T02:26:48+00:00"
       },
       {
-        "id": "6f9a40fa6470a53f",
-        "title": "Steve Doocy explores 'Twinkliest town in Texas' for Christmas - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1MTBaYmdlQzJMaWdGcGVSX3pYeG1wcHpZUktwaHhFVnZFS3d2TU9LTHo0ekVzZkE1eU9wcmdaT2xpZ1JERGhvRFkwMWhWY2hwNGp6WDFR?oc=5",
-        "source": "Fox News",
-        "published": "2026-12-09T16:42:02+00:00"
-      },
-      {
-        "id": "527d1098eb3d0200",
-        "title": "Feral Hogs Have Spread to All but 4 of Texas's 254 Counties, and Shooting Alone Can't Stop Them - A-Z Animals",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNklOVF9QWFY3dnctODduclZyZTZBMGh5QnJGRDRfcWJQZmlQQS1SX1lIbTBKX0dzbU5rbkFpcjg5XzEweUJqbThuMjg0X2NVcEhmV0N2YjVnT1FKblJrNmowdFRSX3MwLXg1STA3LVNzazZ4YzBTN2g3S1ZNaFpWWVd4aXRWMlZpTF8wTkdYNEV4U1dpMGVoV1FfRnZ5NnJNTlp0SGphR2libl81X2JuZVlYQnNKR3pBVFZIN3pzYmVmNHVC?oc=5",
-        "source": "A-Z Animals",
-        "published": "2026-12-09T16:53:33+00:00"
-      },
-      {
-        "id": "bc80781ebca0849d",
-        "title": "Georgia holds off Texas, wins third straight SEC title - ESPN",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUl4cE45elFxMDRDTlNIV3NTTnVBdTJVZUZOX3N4SFRmSTlWYjFTdmpZa0FGczNxZ1dMQVpCaXR2V0VBY2VienczY1lRLUYtX1ZJekc0eUxYSXZPMFBzWTRFcjFaVnBBb2otNnc2bHNlLTRuYS1rSmFFSGpaM2Y3bHRIRGtUb3lIQzdMQnlGcU5kX3h3Z0sxLXNOXzRsLUFfUnF0U1V4RXBLZjg?oc=5",
-        "source": "ESPN",
-        "published": "2026-12-06T00:49:00+00:00"
-      },
-      {
-        "id": "91c358807d4bed6d",
-        "title": "How Derrek Cooper gave the Texas running game a lift against Georgia - Burnt Orange Nation",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM3RjM3gzMTJob3l4Q1JfOGdMRl94S2F3OGp6VzRKRVYyRTlhWnowNzQzMmJVRmNmYkt0U2lWV2QzSUlqOGNmRy1QWm94VDEzdERUaFQ1NGFBbkNlLWpZMGwycC1mcWVPQmdhSUs3YTZRMllCVGZTU1JLcjN3Y3lFZ3ktMVBjaEdqa052Qm9VMV9YaGRiNFJwT2Y5QWRuU3dfeDFlVkpqYkNsS1RsVUFmSTVB?oc=5",
-        "source": "Burnt Orange Nation",
-        "published": "2026-12-09T16:40:00+00:00"
-      },
-      {
-        "id": "1d6ed7b32f246ee9",
-        "title": "What Texas' three losses reveal about Boise State's chances of pulling off an upset - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb3RRamRIVkNMRzFiUWExRkFpZzhyQWd3cXdCT1lmbjRNYy11TjFYQ2ppLTlQTmxSNnF0YWlCWlQ0ZVNXczN2bzEwUDZGMlk1bndBOER1TFlWY2kyWU5sY29LSUUzVUMzSGdYNndoaWpJVmkzRDdmUG1qakx3WEk4QlgwblYxcGx2V1ZNeGp3bi1pb3dDVnJIdHEwdkN3QQ?oc=5",
+        "id": "7e60f48c5a66cee7",
+        "title": "Texas’ Colin Simmons Puts God First in Powerful Lombardi Award Speech - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDUyb1UzX2o1VDF0WjdBaFdMT2FFTFJSMkRIYXJJVFZJQ3ViRnMyR0dvVDk0cEM5Vks2UG5MQmRmbnpQT1VNNFVlOGdBVHA2RklmTzVIV09wTWVHNzNzeG01amNfVmFTYUxVd2hza19FN3M3dDAzMFR0VU5RQzZkRjBMUmdZQVBPY1NFLUZtd1ZGSFVULWRiR0Vn?oc=5",
         "source": "Yahoo Sports",
-        "published": "2026-12-09T13:00:04+00:00"
-      },
-      {
-        "id": "1c5833e1bbfd5ba8",
-        "title": "Texas man accused of intentionally crashing truck into elementary school over sexual assault allegations - Click2Houston",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdVFlMWRWRGFVblo2SUtsU3ZfSVBrSXdjbktoaGEyUjg3TWk2Zk5NaVlIVGF4RXpvTnVhZUJWTFU5Yy0wV0JYMjhNN2UxOGMtdFFUeVc4UzFlZ1hPOXd4ZG5tNVhqTHdBZDNqZUFRQ3BmV1hsY3JmMHdlZlByS1VKYXhOSVJRR1dkTWhFRFNwejZLVG5BaGRqMEFOVXJ0LXJMTGNIdFgtaE5xb2xWQTNFYkFNenQ5cDA0RDVXbUtRVVFHMzFockFRczNkQWhsbGhLQVBEVkJRa1RoUVZzR21ZWVVjem5idGw3Y2dtYUpn?oc=5",
-        "source": "Click2Houston",
-        "published": "2026-12-09T15:05:31+00:00"
-      },
-      {
-        "id": "86d9eaa6937371ea",
-        "title": "Texas dad crashes truck into elementary school, alleges sexual assault - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0c4WkRiV0lpcnMtSmRuUVZKdG9JYnlPY3pwRGhIREdnRXBuYTNHQ3pkOXNocEJpMmFEdUJYSy1Ud3dlWXdJSDJsZDhuaGxRbVY0ZVQ5Q1dEZjZDdjUtbi11aHBhcEdCZGVINV9QcmRVOUJ6MUNwSHBPcHJ1cnJEQ0RVZ1hMcGhZS09qUFZvT2REQQ?oc=5",
-        "source": "Yahoo",
-        "published": "2026-12-09T17:25:09+00:00"
-      },
-      {
-        "id": "07364f90ece2bb46",
-        "title": "Man Drives Truck into Elementary School amid Claims of Exposing Strip Club - People.com",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYXJidU9UcWdsNWtFN0huMVZsWDZNQ29MdVNJMzNiUk5rb3BjVWhBdUhxd3lsY3A4ZTlOaXUtZHdlQkhfUU1PbzdBT2RhSlJOcktoeE51VGZJMnFuVHJUVVdUWnd5NVZhYTZiRDQ1NmR2d0VreWJLOUZtb0VfVWgtWmhfZFZwdm1OOWJONzZCZ01QZGVKQ29wamZlbmFsN0gyVWhmc3hXeUM0azlTNjJ4SGM4dUp1THB3MjVmMWpBbw?oc=5",
-        "source": "People.com",
-        "published": "2026-12-09T12:08:04+00:00"
+        "published": "2026-12-10T07:29:50+00:00"
       },
       {
         "id": "3b71161d013d9070",
@@ -187,62 +138,90 @@
         "published": "2026-12-09T11:50:06+00:00"
       },
       {
-        "id": "e8d7d83271136472",
-        "title": "1 transported to hospital after shooting involving Texas DPS trooper at McKinney gas station, authorities say - CBS News",
+        "id": "e727330a7cdfefcb",
+        "title": "Texas DPS trooper fatally shoots man at McKinney gas station, officials say - WFAA",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNVFiWWp2Vmw5WkRmSmFMR2RxZFZmTTZyYzA1MTlfMVljeDdCTHR4MVJ2UEp0WEVlOTR1cXBDR2tNeGU3eUVzSXBVY3FYaUx5VWROWXc3NXhfR280aTc2MjFNWXpRSUlLOEJqLXdOYmtyUFo4SW9JWUgzWXo3YXc2Q3FablNRdmV3TkRNOUxPOWZHTkhhdllrNF8zdTV6SklqQXVuMkRmaWVleDVPemFrUHpVR1lxMmNSaHRyNE5ZMHptSEFCdlhJV3VR?oc=5",
+        "source": "WFAA",
+        "published": "2026-12-09T16:41:09+00:00"
+      },
+      {
+        "id": "d498cf5e260b5031",
+        "title": "Passenger killed after shooting involving Texas DPS trooper at McKinney gas station, authorities say - CBS News",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMjBWZVlmbUZPRUwwTGMwUXBfWTZPMS1vWjVWeVc2X0dMSlRQZGRPZkdNSU5SaXR5VFM2U2FrZ3ZGSjNmU3UtcTZaUE56ZWdDR2o1ZTg0TXE0RkN4T0VZX1JuR0lyTnYzbWtzaXo3a29wZlNhZGJHZDdxUG01NjV2NVo5T29FMHhUY19LTU9yM3F5WGxycENKYVZ2UQ?oc=5",
         "source": "CBS News",
         "published": "2026-12-09T12:00:00+00:00"
       },
       {
-        "id": "d38d923f63d321d7",
-        "title": "Texas DPS trooper fatally shoots man after 'struggle' in McKinney, department says - Dallas News",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY3VwZHZIRm9hUHpQZ3AxRkJudmpKRUhJbXA1dE0zMzdrb0Ezb0F1ekZlSWUtS3h0TmNtZmJhczZQck5XSzZJWkc0TlJyRlh4QVZRUkNRU1Q1TlFSRDNUNTJfVzRKRFlLVjFhMjBVY3RwWktEaWRsLUV6SDV3M2kyUmVOQkpUQ2Y2N3VDT05lQzRYdmlrSjZQRXBBcw?oc=5",
-        "source": "Dallas News",
-        "published": "2026-12-09T17:26:02+00:00"
+        "id": "8230cccf859c0eb9",
+        "title": "Texas dad crashes truck into elementary school, alleges sexual assault - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVVUzUlRIY29mTmVBUWpIVGRUa1dQX0FteHhfamU4WWdxczdKdnM4ZFRoS2QtT3JKcWYzSXlfeG1DaFhMUDRiSFVWeks1Z3JwZkRkdTBRZ3lVb1dDYWlqSVNkSHFxTG0xbk81VzRqTXBCNkgtU2dibFFnY0E3Tnk5N2tfdWJLaFBicU4zb0Qxdmc3SGRCeXVXOXAyRDBzcWI0dkFJdEdROWxVclZZYm1SZUpMbkc0UU05R3dGOWdPeUprUk9PdGxPNFY0QkR6NUVTT2JpYXRlWk9qcHBobncxbFJpYw?oc=5",
+        "source": "USA Today",
+        "published": "2026-12-09T21:40:00+00:00"
       },
       {
-        "id": "2b276c549d2d577a",
-        "title": "Proposed casino resorts could inject billions into Texas economy, study says - Dallas News",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVW1vMnJlNHVNZVVDdzF0akhMWUZWY3ZRNG1LYkk4eU5KUHBXZjlGWVBTMkhvc3JfRlhYWGVYT2lhcnZubTNnYzJ1WWdCNEtqd1dwR2hwYURlNGE4TmRFZXdrdk5NQ1A0ZUdDVlNyQVo3aTFFM3lVZXBrc3dlRVcxVUxNdTNnc1FKT0tCUWN0Q1Q4cU13dklaTXVlYVY5ZGUwdWU1TTl4SlA1SGtxLS04NFhmVlNhVWs?oc=5",
-        "source": "Dallas News",
-        "published": "2026-12-09T11:16:33+00:00"
+        "id": "0a6fd5bc0bcedf63",
+        "title": "Texas man accused of driving truck through elementary school after 7-year-old daughter was reportedly assaulted - WUSA9",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeW04UUFlLXRCYnZSNHZYdXJWTGtfUnA3WVJmVzF0V3ZTWW1XWUdjWWd0UEhFZVR3UXU0aVA5M1FQbmVWZGw4NG1GV083WnNxTFdHVWU2UkNCSGh4Qzg4WGl6VE1YREVXTFYyOUJWeXBxZGZRWnJtRGo5ZVpmTS1BbVU4MzJVY1ZLYUlZbGtCV3FyUU5ZRXNUVnRtbkdnNEhfdVJ5S05UelNwU2FJM2xpbE50QWhWR1U0a0RZeWduSXM0VDdtc1RKYWtWOXY3bEQ0ZUdzcm5qNDNLajZKX1VQcFhlWktGUUdpc3lOZnp5MWttODN4aHUxaGJQcnc?oc=5",
+        "source": "WUSA9",
+        "published": "2026-12-09T15:00:00+00:00"
       },
       {
-        "id": "6e76507a4889a3fe",
-        "title": "North Texas Commission report weighs $15.4B casino boom against crime concerns - FOX 4 News Dallas-Fort Worth",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejVsNS1lWFoyY0JaQi0tcTNyc2pfUjhiSXNuRGM1SkZtNkRST1d6U3FSTmlvRnNTRGRiXzBoUDRNbHMybkhJbE42cG1sSjVETi1GMWk1V2x2d3lYTmJ2X3JhYXV4Q3RZQ2s5WXc5UGduLUxCNlp3V0ZQbGtBMWRGQUZiOHNxS3JPN21HTjd0S0J4d2wxMTlpRm1OZk41Y1VoNUpmZWM4Z05iSGvSAbABQVVfeXFMUG52VmJpVFZ5MlVJaXhpakRCaktjbGFqZDZHMmRTTWFzNWg4VmFMeFhLSFE2U1pUdnRySnRHeWhrSnV5MjE4WWlrTmJOcVphV1AzS25NMVotdjdJVnVVZUlrOEpLcFFVSHNyYjhFa0RxUTBoTExTWHZObGJnaTl4d0ZKZ1BuRzlmeUVLUDZBM0sydi1iVzBuYXNIMlR2NVEtQWhPajNnQTdHcWd1dnd5Mnk?oc=5",
-        "source": "FOX 4 News Dallas-Fort Worth",
-        "published": "2026-12-09T17:19:37+00:00"
+        "id": "1c5833e1bbfd5ba8",
+        "title": "Texas man accused of intentionally crashing truck into elementary school over sexual assault allegations - Click2Houston",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdVFlMWRWRGFVblo2SUtsU3ZfSVBrSXdjbktoaGEyUjg3TWk2Zk5NaVlIVGF4RXpvTnVhZUJWTFU5Yy0wV0JYMjhNN2UxOGMtdFFUeVc4UzFlZ1hPOXd4ZG5tNVhqTHdBZDNqZUFRQ3BmV1hsY3JmMHdlZlByS1VKYXhOSVJRR1dkTWhFRFNwejZLVG5BaGRqMEFOVXJ0LXJMTGNIdFgtaE5xb2xWQTNFYkFNenQ5cDA0RDVXbUtRVVFHMzFockFRczNkQWhsbGhLQVBEVkJRa1RoUVZzR21ZWVVjem5idGw3Y2dtYUpn?oc=5",
+        "source": "Click2Houston",
+        "published": "2026-12-09T15:05:31+00:00"
+      },
+      {
+        "id": "a22f4d70001ce6da",
+        "title": "Texas lawmaker says 'Snip Snip’ child support bill aims to spotlight bodily autonomy - KEYE",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPazdMelVUeWxtcXRoN0hzUmVCd0RucTBEbTVnWlBmNmJYdDJycjlqRXByaWJFTV9KSnFQVGNYN1BOOER6YUlPQVpjaGktU2xzaVAxSHlvWEtwclptMV9XRFlHUFM1UDhsdFAtdmxranFtby14Qnc2Qjl1SkF1SEdyR1AwRlVmMXV2TXFzR2JSSy13SkI3S1NpNkhjUkhXX2J1VW1YbW5GOGVRbzJVSDlFWUx5bm5TZw?oc=5",
+        "source": "KEYE",
+        "published": "2026-12-09T22:35:40+00:00"
+      },
+      {
+        "id": "1c4237b630bb7236",
+        "title": "Texas ‘Snip Snip Bill’ Raises Constitutional Questions Over Vasectomies - Newsweek",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFsNVdLWWlseHBRdW1YT3J5czE4U0FFUHNqZFRHUUt1clFUMjEwblpUYXBrSk0xeXIyM3EwZm9NVnI0bDlISUl0NnpGOUp2d29MZ2lFeHlzUlZGYkc5YzVONVRHeUwza1hVTWZkcUFSZ2hpRk5nbW1sTFd3ZEZUZF9SUENsOUpqN1NXNW0tNG00c2RNODdwZHNkS2p4blR3S0JQMy1R?oc=5",
+        "source": "Newsweek",
+        "published": "2026-12-10T00:19:00+00:00"
+      },
+      {
+        "id": "203b5c8853ed3e9d",
+        "title": "Texas bill proposes jail time and vasectomies for fathers who owe child support - 10TV",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWTg3M1N0amdScFkyUEJLa2NVa05BMXpQM1V2Q0RaWUE2d20xRXpBa1dCcmhiOEhRdGp1X1c5WVFvTjZhdk1SeE5EdWFVSTFST0pIWnJLd1EzVzN5ZWJva2h1NWYyWVNhQnNyYjRzUkNkQWhqSHVySF9NUEpfdTNqU0xPT3QzQkRDMlFLN3dHQmI5U3lJNlQtNWNULUVGMzlfMFBaSV80TEZpempURTJHRWwtc1VFVDk3bVZjaTNOQzMxREU1QjhBV0N1cXgtYWs?oc=5",
+        "source": "10TV",
+        "published": "2026-12-09T21:34:00+00:00"
+      },
+      {
+        "id": "d630c925a1a24f7d",
+        "title": "DHS chief suggests Texas won’t get entire $7.5B border security reimbursement - The Texas Tribune",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUXdkR2EtMjZSWjBuUnlLS09oOTlFeUptX2t6SjBBd3ZubWRzNlg1cVktRThIeEM3SGV0N243NTFSQnJ0aWFtR1puZU1yNU9ia0x6OUd2VWcyYVdZUUtfRFdtQ1Y0ank0YXNqTGdCMmg3a3lGNF9uMFFzWkI4aHFtdjJScjd2N1ZIb0Q0NkZobHZtUG9XQU1LZ1U1SEdRZw?oc=5",
+        "source": "The Texas Tribune",
+        "published": "2026-12-09T01:48:48+00:00"
+      },
+      {
+        "id": "b75d876fc8883224",
+        "title": "It’s time for Texas to start taking climate change seriously - The Climate Brink",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10VlFaZW5IOVZtOGw2c2JVX2wyTzFsSWdxck9Mblc3RTN0cHVIWWRmSEswVy02bnI0bHJqM050TnRTbEJpU3ZILWl0ZHdFeFAteTJfd3M2bjFrTlJLRE11TmpPTm5BWEgzbUJ4MDdTZld5d2JLUVo4?oc=5",
+        "source": "The Climate Brink",
+        "published": "2026-12-07T18:06:17+00:00"
+      },
+      {
+        "id": "81504e08a901e8ea",
+        "title": "Antarctica's highest mountains traced to Texas - Phys.org",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRbnR5RXBNUkVmMDZnM3N1TmdlZ0M5LVQ1WEVwcm9zdVFTUHY3R2lIbmlHVmZxdml2WmE4bDlHMEwtQmhtNE15OF9tZ05LTElaMVlCUncxcUJzOWZsVDFNTEtfcXRoQ3p0bHVUc2k2SnF0azA4ei1Tcg?oc=5",
+        "source": "Phys.org",
+        "published": "2026-12-09T23:20:04+00:00"
       }
     ],
     "Politics": [
       {
-        "id": "1bc2d395d831bf51",
-        "title": "Will the government shut down? What to know as funding deadline looms - CNN",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1JzbmFPZHl2VDhSOGprUFJ6XzFJaTRaaXB6OGVrWTFPV2ZtRGdmTU56QjRHaTYySUpzdnAwNklBdWo3TFBlUFY5Ti16UTQ0aEJ5SDEwX3hKOFFzWVFENURPNnUwOEdLQWF0ZkVUR1ljOGRheEVVLWFfM3B0MHJhTkUtRkNSS3o1NHJoYg?oc=5",
-        "source": "CNN",
-        "published": "2026-12-09T11:00:15+00:00"
-      },
-      {
-        "id": "122b7ca5b9119097",
-        "title": "House and Senate push ahead with different plans to avoid government shutdown - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwN0gxRmZDSnlDaUJYZ2hwUTluWUVnLVB6aTcyeXRtQkxxZUsxRDV6US0xdTlGUzlIS2xpbF8zRUdoa1BoNUE0dVlwemhNbGVya0l2czk0Z2NUbGdIb2N4eVVBSmM1U0Jhbm5YRVNfV3puWDNMNmNj?oc=5",
-        "source": "CBS News",
-        "published": "2026-12-09T14:17:00+00:00"
-      },
-      {
-        "id": "fb0300b3570c4489",
-        "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXBaX3ZzQmJWWmI2WGFELTB2T0FtcnprSkNZUVpSd0cydEg3NDZwREE0RGhPQ0dETk0zWUU0N05ucElXU0hJNno3Z3FqQ0ZScld0WWc2RDYzSDJRbmJQU2xkZ0hTMzBIX3VYSGhGTy14RWl4YUpwM2dyWnpXdWtFZ01pZ2taRnIzQU5mZkZVRkw?oc=5",
+        "id": "05cf9d5a86801e3f",
+        "title": "House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaYjdWeU9xUHkwOXJDVXhLMGRZQVVIU1dxQXR6MW03YmZPQUdXQ1ZaMjZQRERNUEpRR3hIaG5fdkExV1FvdFJsak05MkxHV3NOc01Fek5DUzdqZXYtYnlqT21KZnpxa1VrWFM1Y2NlMG5BWTZlZkYzX1Q5Yw?oc=5",
         "source": "The New York Times",
-        "published": "2026-12-08T08:00:00+00:00"
-      },
-      {
-        "id": "7f36af0588e4cd1c",
-        "title": "Supreme Court justices seem unlikely to stop Trump administration’s removals to third countries, but some raise concerns - WTOP News",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQckdwamlqanc3ZERPNC1RV3BEamlDSlUzdUYtYjAtcjlkNW5UNXgyZk9YMmNtMmFDU3BGbkZwNzlRc3lxTjY2Y041ZkNVZmlLX0dYa2Rxa1h2MTBOaHhaWFpaS2U5ZU9IVmlQeGVXVFY2bXczM2ZFVkstSF9YX0JXWkpjY0xxakIwbnhzbkFWM19KVFVpWEROT1FvbzVLVmtPdDNRYXp4b25GQ1ltLXBTM0o2WHA3LWZnczE0VGxkNjV1MEJiUk94MVhTZUJsX1BSOWdv?oc=5",
-        "source": "WTOP News",
-        "published": "2026-12-09T17:10:56+00:00"
+        "published": "2026-12-10T00:23:22+00:00"
       },
       {
         "id": "c74f61dec391357c",
@@ -252,11 +231,11 @@
         "published": "2026-12-08T12:18:11+00:00"
       },
       {
-        "id": "758ef9fb201a3d5c",
-        "title": "Congress scrambles for a funding deal with shutdown days away - The Christian Science Monitor",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcGVVc3lIbHRuVEdYWUlIVGlvdzdaNFV2dmVCcDJuTmpmSm1SYXlkNXluLS1vU3JiQV9tOWlYbXFfQ2tBNGNLN09HazVOY0FDRmJRQXZWQzlWZHBiOHBJcWxxRXZhSUJMLVRpX0V1VUh1WEVTMlFsVDZiODAxeE5wQ2pGRHNYZmpSLUprVE93?oc=5",
-        "source": "The Christian Science Monitor",
-        "published": "2026-12-09T05:00:00+00:00"
+        "id": "1bc2d395d831bf51",
+        "title": "Will the government shut down? What to know as funding deadline looms - CNN",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1JzbmFPZHl2VDhSOGprUFJ6XzFJaTRaaXB6OGVrWTFPV2ZtRGdmTU56QjRHaTYySUpzdnAwNklBdWo3TFBlUFY5Ti16UTQ0aEJ5SDEwX3hKOFFzWVFENURPNnUwOEdLQWF0ZkVUR1ljOGRheEVVLWFfM3B0MHJhTkUtRkNSS3o1NHJoYg?oc=5",
+        "source": "CNN",
+        "published": "2026-12-09T11:00:15+00:00"
       },
       {
         "id": "3ca535220ea22198",
@@ -266,39 +245,18 @@
         "published": "2026-12-08T00:38:07+00:00"
       },
       {
-        "id": "e74c36a519c806c1",
-        "title": "It’s Beginning to Look a Lot Like…a Government Shutdown - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQnAwVVlNdkd0YWNnZ05ka1lKdDVsVTJPWlVUMkVaMzNkWVE1OFdBUEJTaTNYVkNadm1pS2Nkek5VZUFHRllRWDluSjNpWTVuX3VBYTM5NWNWQzdwLXV4NXhsMFB3LVNhY0FjcmJkQ21hX1pWZHBPOW1EYWZnUlUxOThxbTNGeXdURmZUbEdEU2lXT2VUaWVibVNUc2stZXM?oc=5",
-        "source": "WSJ",
-        "published": "2026-12-08T11:54:00+00:00"
+        "id": "58add8e10ffee5ae",
+        "title": "Trump administration notifies WTO of plans to block Canadian businesses from selling to U.S. government - CBC",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbTdjeWh2cTVoRjA1TW9BRzhnY01Nams2Nm9DeUJVZDNPTjZvVHk5S085RVktMUdpOVdFTmRiSVdDQjJxTzJra2ZKWXNVbmJRVjFnYkJtSGVWQzRYdEI1ZGlfTmMyY3pvSUtsRkdSWVQ5RXdtMElLUVhodmdlamh2ZE5MQzM3OF9FOGZhSjFpX3FuWEJFSEE?oc=5",
+        "source": "CBC",
+        "published": "2026-12-09T21:53:56+00:00"
       },
       {
-        "id": "d47b22e1ff68eb41",
-        "title": "US government scrambles to avoid shutdown, jeopardizing Ukraine aid - The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1leWVMdGtfeFFKZDNUWTlVNHhYVTQtM09WR01JS20wUU1DQlJQSFRndHQxOE1memVyVlcyOFJOWGR4WEVTYV9rQi1xRHZuU3NNWkdJWnBBZzhYRFp6Q0UtQjhENTg?oc=5",
-        "source": "The Jerusalem Post",
-        "published": "2026-12-09T14:59:42+00:00"
-      },
-      {
-        "id": "eec0987ddf0be062",
-        "title": "Holiday travel warnings as Congress has 3 days to avoid a government shutdown - The Independent",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQakkwZ252YkJDTXRyQjh2NkJjOENJYlc0X3AxZlIwNTBIcnNlaldUV21XQ1ctZndjaXVrM3lmSmZqejV3Q3g3aXN2Sk9nOUdHci1LdktKOVlNcGUyZ1Y2c3E1Z0hoRnNnRldsX0p2VGFXcWdvMERTUnh6ZEdjbnhqbXZNLTdJeUZacWptWEtmYlNEelRNWG9PZ1FfT1d5SVRCampNQ2xXaXF2c0xyVFRDcQ?oc=5",
-        "source": "The Independent",
-        "published": "2026-12-09T16:06:00+00:00"
-      },
-      {
-        "id": "63bf20c969fff130",
-        "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX1hrUm9QZjFCUHMxRjNCUkpfanY1SWlrZjRyNDloc2Z4VDRQUGhUNjUtN1pnbE8xa19MMUxRX214TWpzUWJqQUdfMjR6Y1lWanZiMkFKaVc5NDJmdXJoWGVLMzR4cGRPYnpKTEx4eXVjeWRLRWR4RnpqMnVuenpHZXNHaEpnVXFDR1Qyc3ZyTEMwd1U?oc=5",
-        "source": "The New York Times",
-        "published": "2026-12-07T21:42:39+00:00"
-      },
-      {
-        "id": "14572c50cb3e8599",
-        "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run - WTOP News",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeTlZLWNVMVdBcFV2aEFGSVdGUmJmdThETk5hOGxwX3N1SUdCSmlGRllUMGdnRVNrSnNnNFc5RHh6bVc2MmxsY1RhZkFjZ1lGazNmV0hqdERjSk5YRmdBamRySXhoX2JxTkU0MGplczVoR2ZKT1VnZDdsNGtaNC1RVXBsOU1qSEtUcFZZQ2hPa3RpNG1PYW4xMUFTNk56bGd0c0xoOEVuT291a1VDTjViZmNtSFV6UWhlNUZxY191VTQ1R1hocGVQbw?oc=5",
-        "source": "WTOP News",
-        "published": "2026-12-09T03:04:06+00:00"
+        "id": "ffeafeb7b0f41304",
+        "title": "House votes to avert shutdown, daring Senate to risk 'crisis at Christmas' - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNnZNbEdfNEdELS12VG84UzZUaFUyOC1uT1AxMmZuU1Y3OUdMeVg0OVBLSWlOYWk4M1ZRcTNic1pOQk1sVl9EWkZxRUp4ZW5ORjVjUl9Ya0I3R0hBcF94U3BsdkpnSWZfcy1EeXU3Z25jWmtGaDczc1JaRmpjb1UzLW5uaWhwVmJTcHhkMWNPM2ZZakF3bkpoMEcyQkh3YnJZSFYwMzg0SUhXaWplTlM3WWVsUUl4QXlKcFo0Rlp3?oc=5",
+        "source": "USA Today",
+        "published": "2026-12-10T00:37:00+00:00"
       },
       {
         "id": "b4aa33aef7bfe02b",
@@ -308,11 +266,11 @@
         "published": "2026-12-07T23:19:00+00:00"
       },
       {
-        "id": "e8d9896145fa470c",
-        "title": "Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down - CNN",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0hUTk1rcGdDeF9IT2kycEJRcUxReGZTQl9zbVNEdHpOcUU1dnVuMFkxbENOYVVTOW44Z0NzdVJ6d094dTJ1cTZrYnk3MV8wUUs3dm5SZWNydkFCeWJYYzRvOHpVLXRLOWNOOEtJVDdoLVJPQ3lhczBsLXFmSEpjYg?oc=5",
-        "source": "CNN",
-        "published": "2026-12-07T19:34:34+00:00"
+        "id": "0e645fd44e949410",
+        "title": "House Passes Bill Limiting Stock Trades Across the Government - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRWNkYVBZSHdIRWJzdXZnOHo3VDg3Q2kxUy1CMUl6b3pJNTE5cHhNb2l5R3V3UjVhWGZjZkFPckpoOHpNWk9GOEotSXlFNVhMM1FHb040cFBEQ1h5Q3gtNkh6Z1BvbWVCT0szVjlnZzhYT2dsMlB0WDBZbHd6RUliQ1R2anNyY2JqdzJobkxJWkRzOUNNMlhn?oc=5",
+        "source": "The New York Times",
+        "published": "2026-12-10T01:22:59+00:00"
       },
       {
         "id": "ffa595f559d7e33e",
@@ -320,9 +278,58 @@
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPblAxNWp3Qk1XT0JYVG5mMmRsMUdjQWJoOTdXUTB3bWZfNnVVYnd6amtJeVFRNmY0ekRvdWtxX1RXMHVCMG1TMDREblFFRDNUcnRPMHpIYkFPdmZkbzc5NEYyQUI1b2xreGhURG5WNmtCdHFMcUgzSU42Um5pY2QwaUVPY29BZ3ZCMGE2QkNzTjVobEVmLW9ja2FpZ1ZXU2x3TjNsbEZheUdGQXd2ZUxZ?oc=5",
         "source": "WTOP News",
         "published": "2026-12-08T19:30:35+00:00"
+      },
+      {
+        "id": "758ef9fb201a3d5c",
+        "title": "Congress scrambles for a funding deal with shutdown days away - The Christian Science Monitor",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcGVVc3lIbHRuVEdYWUlIVGlvdzdaNFV2dmVCcDJuTmpmSm1SYXlkNXluLS1vU3JiQV9tOWlYbXFfQ2tBNGNLN09HazVOY0FDRmJRQXZWQzlWZHBiOHBJcWxxRXZhSUJMLVRpX0V1VUh1WEVTMlFsVDZiODAxeE5wQ2pGRHNYZmpSLUprVE93?oc=5",
+        "source": "The Christian Science Monitor",
+        "published": "2026-12-09T05:00:00+00:00"
+      },
+      {
+        "id": "e8d9896145fa470c",
+        "title": "Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down - CNN",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0hUTk1rcGdDeF9IT2kycEJRcUxReGZTQl9zbVNEdHpOcUU1dnVuMFkxbENOYVVTOW44Z0NzdVJ6d094dTJ1cTZrYnk3MV8wUUs3dm5SZWNydkFCeWJYYzRvOHpVLXRLOWNOOEtJVDdoLVJPQ3lhczBsLXFmSEpjYg?oc=5",
+        "source": "CNN",
+        "published": "2026-12-07T19:34:34+00:00"
+      },
+      {
+        "id": "fb0300b3570c4489",
+        "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXBaX3ZzQmJWWmI2WGFELTB2T0FtcnprSkNZUVpSd0cydEg3NDZwREE0RGhPQ0dETk0zWUU0N05ucElXU0hJNno3Z3FqQ0ZScld0WWc2RDYzSDJRbmJQU2xkZ0hTMzBIX3VYSGhGTy14RWl4YUpwM2dyWnpXdWtFZ01pZ2taRnIzQU5mZkZVRkw?oc=5",
+        "source": "The New York Times",
+        "published": "2026-12-08T08:00:00+00:00"
+      },
+      {
+        "id": "ea9b984397b5178b",
+        "title": "US House approves stopgap funding measure to avert government shutdown - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNzh4R1huR3UwajV3SlN5Z3Z2YlA5Z0FoY3ZqZHQzSnVDSDdiQmRQVkRsTS1ramc1LWJkVjU4TkxKRGRfN1JlR0Jac0s1bTY5ZGp1QzVJVUt1RE1EQnI3TnpScVpjYmxKNXV1UW5ZXzdEcVNLem9pTjB0VzhZeXFMVlZSRQ?oc=5",
+        "source": "The Guardian",
+        "published": "2026-12-09T19:02:00+00:00"
+      },
+      {
+        "id": "63bf20c969fff130",
+        "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX1hrUm9QZjFCUHMxRjNCUkpfanY1SWlrZjRyNDloc2Z4VDRQUGhUNjUtN1pnbE8xa19MMUxRX214TWpzUWJqQUdfMjR6Y1lWanZiMkFKaVc5NDJmdXJoWGVLMzR4cGRPYnpKTEx4eXVjeWRLRWR4RnpqMnVuenpHZXNHaEpnVXFDR1Qyc3ZyTEMwd1U?oc=5",
+        "source": "The New York Times",
+        "published": "2026-12-07T21:42:39+00:00"
+      },
+      {
+        "id": "087341c17f86beb2",
+        "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVllkWVBycFdiVndVNWR1ckgwRC1jbUpaQkNoQmt4RG1IVmFEZVY2Q0NQVy1JTVJ1TUhfWl9DdUNwV2FmYUZmMTdieUJkbGlIYkxJc2ZyMXNlN0Q3aUxQOEt2elRyT1o5N3JpcVBGNGRWcjh1bGJ4S3VLcUJaNzZqcm1LTU5yREJpVnVqWGpKZkI?oc=5",
+        "source": "The Guardian",
+        "published": "2026-12-07T21:01:00+00:00"
       }
     ],
     "Higher Ed": [
+      {
+        "id": "a61aa1f16d0764cf",
+        "title": "Building on What Works: Higher Education Funding’s Next Chapter - Texas 2036",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa1lrdE9UUmNZSV9pVURDQUVPTU8xTFQ5WThRZ0dyVnhLMGV4NmRGSmZWandobVk5c1g2eGRHT3hjeTdHLWkyWTUtZHQyM0JUZ0I0MjdOU0xSVm9rU2NzV3l1YWpKMDdEM2JJOU1sV1NKMWZZWkFoMUdXdHZicnk0QTJ0YmFhWkxKZXA4SjlKRU92c09UU2lnMzg2aGlRZEk?oc=5",
+        "source": "Texas 2036",
+        "published": "2026-12-09T19:39:35+00:00"
+      },
       {
         "id": "9a0fd59fdefd5b29",
         "title": "Current Issues and Emerging Evidence in Rural Higher Education - ACCT.org",
@@ -331,67 +338,81 @@
         "published": "2026-12-09T14:52:44+00:00"
       },
       {
-        "id": "45f604aa680a4428",
-        "title": "Fate of the Protect College Sports Act far from certain as House nears vote - Higher Ed Dive",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUF9qazlPaUhBUVhTTDRLSDA2bFhBQW5LbDExV090VGdEbHd3eGVjaVFPUGY0WDh2VTZOYWJZSWlDVjBjT2tSb2hFTmxTUnEyeFg1QXR4dFd1QTJIMkhlM19NQTBzQmFEX29wZWxQRzdHcDNtVFFKRWtJSWlpakg2SjV3SGxwNFdIYmhnRmd5MVE0WWY4czZMTnYtYnBYV3QwQXZBc2Z6ZlNsTmhuMmNpVlQtdDN5dE9a?oc=5",
-        "source": "Higher Ed Dive",
-        "published": "2026-12-09T13:33:44+00:00"
+        "id": "9a7c9b7b4c61298b",
+        "title": "Essay: Democratization of higher education - New Hampshire Magazine",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CVDcwcXVKQW1obzNueTZBSDZCeW8tSmxPSmFEU09mWmhwejRUVHBZUGQ1cVF2TmFyMXFxTVdJSTFWWFk1VjZWSVJ6ak5mSzhjN3AzZkdKczJ5TVNzX09hOU9OSGJxOE1ZYXJrbDlSYm83emVVTU8tMw?oc=5",
+        "source": "New Hampshire Magazine",
+        "published": "2026-12-09T21:34:33+00:00"
       },
       {
-        "id": "29e2f8d56aa04561",
-        "title": "New Mexico Sets Record For College Degrees As First Opportunity Scholarship Students Graduate: Degrees And Certificates Up Nearly 15% In One Year - Los Alamos Reporter",
-        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNT29kbGNnVlEzUnZ0Q21MblJvdG81QVA0OEFfNkJ2alZ2aU8xVGJYblczd1JYN0dzRkpQbGhQZFBkcVE4VHJ5UGpxOHFhWWxucVNZRHpiNVFxMkVhdS1YUnFqQlBPUGF6cUN4RnNUR25ESWRNSXJfZGtvdjl6c0w3a0FPOERGUXI4VGtQbFB6cVAxSHE1TGlfMkFKeWxRQVJLNUwwOExkSW5MRkQzX1o5LTkzcnlkdkhKMHh2TEdBOWswMlRwSjdxYzQ4NjdWZjA4WkR2MGlMeEt6TW00U1BzSlJVWXVHSVhrWVpVWkpDWEp6QUt3TXMxeUZPMVktWWp2RGZNRnI2cWhoTWw4LVFaRDJzaw?oc=5",
-        "source": "Los Alamos Reporter",
-        "published": "2026-12-09T02:23:51+00:00"
+        "id": "aeda18e817327458",
+        "title": "New Mexico higher education agency requests $1.6B budget, aims to boost adult ed, loan forgiveness - Source New Mexico",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFBLazJPd1FTcG5VeWlSUWJRN084OUxscXVVQXo4S1pkaF80WUZpRlJJeVNBS05aSVJTVl9iR1ZFTTEzOVB3c0dYUXo1VzcxdU1WUlRHdjhFQzI2dHBRUzU5UEtUUXlmMUVWa1I4M0lxdjBla2VWOGkycTJVVWJKRGxIX1FGaTk2ZFBMcmhCYUw3QXA2VXAwQXh0NDNkYjRWV3RKNUdyd295TFJiV1JSR05FdVVRSjdidUN2cGd3VWFUQU1jbnh3?oc=5",
+        "source": "Source New Mexico",
+        "published": "2026-12-09T22:12:31+00:00"
       },
       {
-        "id": "55b42cfa3a96a9e5",
-        "title": "Adam Weinberg: One way to restore trust in higher education? Reveal the true cost. - Chicago Tribune",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdEphb0RhT25MVWg0Tm1FQkthal9tZ21wUThaYUhYZlJyVkVFSlAxN1BMTFVlSmc1Z2dFSnE4ZUIycjZjdFI0SXp1Qy0wUnpBTHp1Mjg3VG1IUFBGNFZxdE1SVXNWa1NmdnpCSWR0aFBnT0d2Y0dId0xEY1JZVVJhVmZqSnZGM2Q1ZXpoUG9B?oc=5",
-        "source": "Chicago Tribune",
-        "published": "2026-12-09T11:00:26+00:00"
+        "id": "4fb2dca3fe3ce21c",
+        "title": "Large Swaths of Students Say College Hasn’t Made Them Active Citizens - The Chronicle of Higher Education",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWkJUOWg4alI1V0I1aE5UaWFVTDNTbDJWVklENjlSOV82d3RybFE2UldqNHUzLVVnY3RNdU53THREMHJaWEd0V0hpZi1DSVpkclVrWnN3c0NSSHNaRXY0VGEzbHRtQ2F0SXJrRnMzSjhJX0w4YXJzcnYtbDJVOTdUVkdrQWhOX0NiMFlmUy1tOVFudGlaX2hpWjJ5ZEtheFB5QXlrNw?oc=5",
+        "source": "The Chronicle of Higher Education",
+        "published": "2026-12-10T00:41:12+00:00"
       },
       {
-        "id": "9e05d6d4c091b0a1",
-        "title": "New Kentucky higher education funding model awaits legislative action - Spectrum News",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQkVxUXplNlNUZ1JaNWdheTgwNE1DeUNzb1dlNlRva3d2VFNFeVdFUGFUR3VsampFd2FWOUxkOXM3cl9pTU9MMHhRek9LV1UyaVdMNU9GdE9HNGJuUE5XazNVTGZrVEdUWk0zUnlFTkNqbzZUZ1A0cXozbk5MbHpraQ?oc=5",
-        "source": "Spectrum News",
-        "published": "2026-12-09T10:00:00+00:00"
-      },
-      {
-        "id": "066e8783752814e4",
-        "title": "Commonwealth University’s Mansfield campus faces closure – Pennsylvania needs a plan for rural students - The Conversation",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU21YYnIxcXJqT19fTllfb1RwVlAzcWxNel9SZXc3Q2o0YkItSWo2bU95MWRmdTBGQnVQMlpXRjI3NC1kNHpQQkxGdndtUW91YVVjQ2EyQzNVbFRwZUt3alhiSmtGbGNVUEpreUdkZ0VyblB2WFpTVUE4VmJZakxTTC1sTmVUT3JNdzRaQU5mYjIwVkE4VmtaNUFYNnFXMGs1ZmxCcHhvRVUwQUx0Q1R5d2ctM1Jta25QZVJ3NWxrMzdSRWtscHU0TzRXa01XZWgw?oc=5",
-        "source": "The Conversation",
-        "published": "2026-12-09T13:13:31+00:00"
-      },
-      {
-        "id": "d361265ba5657675",
-        "title": "College Completion Rate Increases for Pandemic-Era Entrants - Inside Higher Ed",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRHFIWlRFUVRtd1hPNjEzdjVUQmlxamtqdGlOS2QwQUpBQk45WlNpLVJOZHl5cEdmNlczZ0JSSkF4N2FXTHdUekI4ekRubjJRVERFZ1JWc3VpS3BOdktPNEpqQk1ybTZubVc2cUlnT2RwS0VRa0k1RWc5akZkLUt3WV9sWlNxWm9ST3R4QkkzWmFZN3ZIWkdDOHV2WFpndENqSS1fSDhRT0JXeENhTFVIOFVRRkNqUmNkNFdyYUtQQzM?oc=5",
+        "id": "96474f8bc8d12e74",
+        "title": "The Push to Put 988 on College Student IDs - Inside Higher Ed",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObHE1c2ROWjRHbG93X3hNdmxGaURWOE5sMzN2eWNsSnBYR3hVMmtKSFhyV3RRRVpBS18ybW1CLW1la1hCQWlRV0lhbUxnT2NQUGlmSVpEZjBlN3ZyOGNYbXk1ZVN4dlRHcXV5UFJRQmprNHB0UzNNdFFZUHJXWFE5anl0ZXdadDJwVWR3LWZRVE5HUjU4UnNzX0hYb1ZHako1VVBISFhqNWtUbnhXRExsNw?oc=5",
         "source": "Inside Higher Ed",
-        "published": "2026-12-09T08:00:00+00:00"
+        "published": "2026-12-10T08:00:00+00:00"
       },
       {
-        "id": "42f758eb1c98a592",
-        "title": "College Completion Rate Climbs To New High, According To National Report - Forbes",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNjNPeVJvVnVNdW9CQ04tQlAtaktjSUd2MUY2bVhfMHJEMllpMllWVEtqaHJGVU03OERCbVRBQVlWNFQzTWpwd0d4TG9FNVJVRXBjTS1OZzB3VUZ0d0ZHUWhtUTliUzJhUWNHVDEteFNaWFRSSnppcF82dkZCOFhfczN0VkpBVURhV00yVXExRDJKWHFVTnBFY2NOd25OYUZkVUQ5ai1XVHNvQ1lPMnhKNGJQZXFWclZIZEVvckxKUWhBVUVWMFdF?oc=5",
-        "source": "Forbes",
-        "published": "2026-12-09T06:15:00+00:00"
+        "id": "aa0a6350d6c0d053",
+        "title": "Bennington College placed 'on warning' by higher education accreditor, plans to lay off faculty - VTDigger",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPekFUTENDM0FZc2R2VUx1eVFJREtIQlJHZkVNY1JRdmFYcDFVajAwZ3dYaWdRQmtHOGQ3dFZRN0t3aHhXTWRhTi1jZE9fOUtMREg1SUlVRk9wUnVzYUN6VDlia0YyR2stWWZzTzNhd29Ub2JZUUJqbEtXOW1JaEFneG8wdkxIRG9jVmp1NmJfWmdEdjFFRUhXblpUdGtaQ250bVhOaktNWU0wQ2txOFJWS29CX0hqdlFUd2ZVN0dsU1lhbEU?oc=5",
+        "source": "VTDigger",
+        "published": "2026-12-09T23:01:15+00:00"
       },
       {
-        "id": "9e1d1f9f61d65780",
-        "title": "After thousands of Illinois undocumented students lose access to state aid, some put college dreams on hold - WBEZ Chicago",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeVBCdlQxYW1oVkYyNWZTaVFjQW8xS1RzQXJWbVdxRVVtZUxaN0Z4VmdSOU10U3haSjJuMGdTNk1VcGhOYWlUcl9ld0FWNFpGb3RBaGpuaWZ2YkhmNEtrbVJRZUhqdkN0cFpMbk5MbUdfTmJPcDM0M19zYVRjdnFwNWppdnpiX3daZUl0a1lTcXBqZDh1a2ZzSjhfblNpNGR3NFdqTjFsc1JMUFNRV2lGNnhLV0Z4SDdCMWl5QnBZOHotVEowMFJfdFlCZG1PT3h1algxRUZxWjlOMVVGTFlxSE9n?oc=5",
-        "source": "WBEZ Chicago",
-        "published": "2026-12-09T11:35:00+00:00"
+        "id": "e4c95929fa598a28",
+        "title": "LA Valley College Earns a California Black Serving Institution Designation - The San Fernando Valley Sun",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT016TkptYnktTjhpb1B2TXN6NGxqQVdwbjBLbDhvR2VIVFJDS3ptX0tzS0dKS1E1LWRWV2FQUUtESE5hVE8tNEVPMVVfcEhZTFhzUEZ4MUxyX19XT0c0SWZicDJWeXZKNzhjOGd0LWNraXZXQlJXYWtZX0VIenJvYTNpT1FWZ0pfbkJzQkFoRVFlZG9CNUlOYVM2XzRTUzhCeFc1Ym1URklJbHB1TUxPdVhtbw?oc=5",
+        "source": "The San Fernando Valley Sun",
+        "published": "2026-12-10T04:49:10+00:00"
       },
       {
-        "id": "df4864e1a63f96bb",
-        "title": "State Proposes Major Investments in Tuition-Free College and Job Training - 96.3 KKOB",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXpvWDN3QVV1SDItaUlCNXdrb01xU0M5Q0NnazJUS3ltZklZRGlhaml4LTlMel9rZVpZZW0xbmJsbW5fQ1lYWjR4N1BVc1k0SHVsSnY4ZjRJemdObmg1LW14ZHFfblRweTNlWnBsRDAyR1VrbnlGYjVLZmJQWGgwRU1Ba3drQ2Fob3U3Z3h4cVQweElzOEk5eGNxYVcxVU5Dam5fZkZPV1BaQ1UtLWhBb1E2ZDFSQQ?oc=5",
-        "source": "96.3 KKOB",
-        "published": "2026-12-09T16:29:39+00:00"
+        "id": "7fab0a28f59e0421",
+        "title": "Leri Argueta’s Journey From First-Generation Student to College Access Advocate - Georgia Institute of Technology",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONkJUVnJJNU11Q1Y2QTI4NjZtZzdXeEVsbnd5NkNjMTFSa3ZLdTRkd19kSXoya2h2ckFPZV83cHRIVDBkaXVKN19HQUVoeHVRWi1haXlGV2F0TnQ4RHBxc19oUXFpa1RCbHJtaGFJSFNqdU0yQ2NKOHJvcEJtQ2xnRlhSejVFQQ?oc=5",
+        "source": "Georgia Institute of Technology",
+        "published": "2026-12-09T19:05:16+00:00"
+      },
+      {
+        "id": "b281ad81e281dfc8",
+        "title": "What’s next for Antioch University as it fights for its independence? - Higher Ed Dive",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM3RKVlBnc3ZyMU1ESVUzcjFNMVhvSU1yU2NFTmNhT0QwVzRJQ3Nta3ZyWThTbzRxNDhQM1E5UFpuSUsxVmZ4eUpQX2JjbjhaRnBPcm40M3p4TjZmZGxtR1d3d1JpdmJvd0k0QmhBekVWbkpuZ0xvQUJPTmw5TWRqS1JmOHlzdFVWODV0R2JZQ3ZmN0hQcTlrZV9Id2hDTkxoVk9hWndJU3FmY2FEd3c?oc=5",
+        "source": "Higher Ed Dive",
+        "published": "2026-12-09T23:11:25+00:00"
+      },
+      {
+        "id": "91f8cb52df7d5390",
+        "title": "New Mexico sets record for college degrees as first Opportunity Scholarship students graduate - Office of the Governor",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWERqckU2emgtd1V1dlIwNkZYczNvMTVvSmFBRG1ULWZwYnMyc2ZIUjEwd0hZS2M1bk1OTDA5dExTanR2NEFqR0FOcXRRQ3ZUQ0dSQUJXV1ZnX2Y3RnRiX0hVdmlON2lNNC1zaFVBNk1RZUlKX25xRTNFOUJVejdKMlpuNm90UmdtcGpvTzBvSW9WZ2UyTzVzVjJJMnlPYkZGaTQ3UV8tNGI5WkpvVUMyd0VqVXZmblZrTmc?oc=5",
+        "source": "Office of the Governor",
+        "published": "2026-12-09T07:46:05+00:00"
+      },
+      {
+        "id": "e74f302e58bb929d",
+        "title": "Bellevue University Receives AI Transformation Learning Grant - Bellevue University News",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb1haSUllQVQyVVA3WndMN1lvZEtFcmlqYWNuZk5QUWdxYU4yUE4tc0lmOU5HS25fVWFoSnBPNmM5NTRWU184LW5aT0hZb2E3YzlFMjl3R054MXp4TG1lY0RINnlkSXRBOWlPVTVqdEdONVZ2aE02NFpBLTR6TTlnd2ZlalJjVXk2NDZocWtsdFBqdw?oc=5",
+        "source": "Bellevue University News",
+        "published": "2026-12-09T14:23:27+00:00"
+      },
+      {
+        "id": "ed8a8e4539734b58",
+        "title": "American University teams with Google and three business schools to study AI's impact on higher learning - The Business Journals",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0FQR2VZYlBMZS05UlhZcmlTcjZRUmQtU0xSX2ZLb2thQ0FTUURlSkNsZEZRdi1Cc1RSaFZzU2lha2wtMmc1bS12Qi11WkNicXhrUDE0MzlmZC1KSGFKU1VCOS0yR1ZPQnh1RlpXUEtlaDhDNXY4NlhtN2NTUEExTTF1THMxcWtwTjYwNGxvUm5OdkQ3aWZtT0J4LW5od3d4a0JDRDZidW5PUQ?oc=5",
+        "source": "The Business Journals",
+        "published": "2026-12-09T19:28:00+00:00"
       },
       {
         "id": "d6410654723932ce",
@@ -401,32 +422,11 @@
         "published": "2026-12-07T16:09:07+00:00"
       },
       {
-        "id": "34cb5abd5dfce4ff",
-        "title": "Completion has improved: Are more students finishing college than ever before? - University Business",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT0U3RUEtVEQ0OFlLY1N6ZlBmdEJuUkppMmprY19GNjJBdFNza0FQdTdoamNVMmpUaDFsWERWNzN5dFdBQzhwdXhpREZVUEd3NGZwXzBwYlBYYnRjTS1oaTZkcGFXbGNJZklXZk41bXp1SjJKMFJvRV9pMjRqNEItY0FYWDNOcTBzcEt4RG5sRHBiRmtTSEtyRVJoazBKc0ZIb3dVX1JoSWlZaXNf?oc=5",
-        "source": "University Business",
-        "published": "2026-12-09T06:07:34+00:00"
-      },
-      {
-        "id": "d60cf0e877941de4",
-        "title": "E. Gordon Gee has a new job. This time, it isn't on a college campus - The Columbus Dispatch",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORVduRGpYV1pjS0dVZXhYM2s3ZVEzc3Bud3ViZ1hHcS1wS05Wd3RnamVQOVJMX1lrTTJldi1vUGV0VEFBS3VWYXBPaDl3X1RyejVMV1hBcGxEd0RHdy15M1lCV0dZbGdleW9OREhOeDU3V2h4amxjLXVFODFSRW9ha0xMSjhucG9JaS1oWlQwaXFXQ1BHcUpIUi04WmJIZzJIWjlmVGQwS0x0eGpxdlplUmVMRVRaZ2pEVW8yUERBbnlhWXhDSm9HVDRvWDJuLWVoVnhBMHUyRDZDY1RpUkE?oc=5",
-        "source": "The Columbus Dispatch",
-        "published": "2026-12-09T10:06:00+00:00"
-      },
-      {
-        "id": "7279cbbe63b7ae0f",
-        "title": "Nursing school Jersey College earns institutional accreditation from SACSCOC - ROI-NJ",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2pUdlNmS0RpdGNkalRYUV9vZUc4ODd1cEloLWxiZmdrMUZVdXFwS00xTmdxanZoWFp3WXlmRmxHdXJvelpPclJvcGdtN3p4X0VoLTVHYVhvWmxxRzJLSHlLOHlOT19wOWJxZzdlY3U0Wm1ldW1zZE9BNzNRb2hJVTViaGpsbUFqOXl3YV9VNGxic0Ficmd2R041R09INVNrNGUyN0Utb0N2YmpDSjJMMVFQQWlrbmhncFg3ejZ3?oc=5",
-        "source": "ROI-NJ",
-        "published": "2026-12-09T11:04:41+00:00"
-      },
-      {
-        "id": "75f9d18091dc2939",
-        "title": "Expanding the reach of a University of Utah education - The University of Utah",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0VBbzMwaktxM05JYURoa1RDWFJjTEw1M2ROX05QWWRtTm5vM0NfTEM2bkhaLWx1ck1XbDB6RVh6UlVCWUxLUHM2Z1FwbXdKOVJxSG9BbHZWdm81dkxOMExxcTU1VC02dEFvTENJZlYtRU5Da2FneUNyNzdFX3FKalR1dWJrWV9uZXJvdUYzQ1FQSXJqYnc?oc=5",
-        "source": "The University of Utah",
-        "published": "2026-12-08T17:38:15+00:00"
+        "id": "55b42cfa3a96a9e5",
+        "title": "Adam Weinberg: One way to restore trust in higher education? Reveal the true cost. - Chicago Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdEphb0RhT25MVWg0Tm1FQkthal9tZ21wUThaYUhYZlJyVkVFSlAxN1BMTFVlSmc1Z2dFSnE4ZUIycjZjdFI0SXp1Qy0wUnpBTHp1Mjg3VG1IUFBGNFZxdE1SVXNWa1NmdnpCSWR0aFBnT0d2Y0dId0xEY1JZVVJhVmZqSnZGM2Q1ZXpoUG9B?oc=5",
+        "source": "Chicago Tribune",
+        "published": "2026-12-09T11:00:26+00:00"
       }
     ],
     "AI / Tech": [
@@ -452,39 +452,46 @@
         "published": "2026-12-08T17:47:05+00:00"
       },
       {
-        "id": "0f50a3df612252c7",
-        "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence) - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUZlb2hUeXlISHBTS094VFhkSW1KQUItYTltbXJUOEVRZG14Zzl6X0pXQVM2TWdFMjR6YlA4S0xjWjNTaVA3d2g2di1EQUIyVVZ0SlliR25FZGZlNXpSQlN2RGJORWE0WWpUcHpJMWszMFVkX2NrQ0V4RXh1cWY5WUgwQWlyN2pGcjJaX0JSYmlRZ0h4R092Q0U4Y0g?oc=5",
-        "source": "The Guardian",
-        "published": "2026-12-08T14:22:00+00:00"
-      },
-      {
-        "id": "bca8f0dba0d7bdf8",
-        "title": "Microsoft president calls for regulating advanced AI like nuclear technology - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMXd5ZUtJRUpQY2M0SXhKRnFNOVRGS3JwdkdxS3hTSlB3ei1lWHFoQ1ZzbTdZZDM2d0EydmVMRE9JWU5JOUFYT0NGQmdqcVIzeDd4UElrTXN4dEc2TjJhVllMbUVMYXRlLUM2TEhvSjgxVVlpdXZxYlVqazRCMXFKU0gwZXl3Z1dTOVJNbk9sZ2VHenpDOG1tWFlZRk44WWczbzVXdWJ0c1doa3M?oc=5",
-        "source": "NBC News",
-        "published": "2026-12-08T15:13:39+00:00"
-      },
-      {
-        "id": "4e9a8819fee1b733",
-        "title": "Some AI may be too dangerous for private firms to possess, Microsoft says - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUW4xTl9WRzZ0dGRtTGpZLUNyS2xQTjdkbGo2VjhVZ3p3TWQxR1NBb1dRSTEzZXh0VkZuNlRMdk9zQzM3LS1KNVdYbXBCdGVBOC15NFQ3Q1VGMHpYalpwYjMzWjkwalo2ZnlXeklUc0p2LWJMTy1VeVgyamhFQkJNTi1QMmlmaFZLSXRNSnpmZlBGcjdXVGI5a2RIMDNnM01BUWJMblJ6WGU3eVRzUjdKTFlIaDZhLWhMVEd5S2J1MUJGM3FsNWFHeFdUdHBfRXBOeFZqd1FGVkJMYTFQ?oc=5",
-        "source": "The Washington Post",
-        "published": "2026-12-08T20:00:00+00:00"
-      },
-      {
-        "id": "7bacaa465e4d7c11",
-        "title": "Microsoft Seeks Limits on ‘Most Dangerous’ AI Capabilities - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRFlxY1RVOVdRS18xd1dIT1RxNmxjaFRDZ055ZFB2VE5VMjhTczlqdjlkNlAtcnl6VmdBWWpQbnNHMWRfUGY1VDl0bFoxVG9takZKQ0thNlB0R3dwSkNIR2NaYXB3LVZiTmlmOThRUTMwTnFSOTYzVTR2R1JjUF9fR2l6SU1oU21GTTJxRWFkdzBua0NqTkNWei1lRnRsVXRPRkJvSzVrSUdqQkowSmdSUGU4UQ?oc=5",
+        "id": "05642847806565e0",
+        "title": "Citadel Securities Warns Fading ‘Jevons Paradox’ in AI Boom - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcU1VMjMwNW4yNm93d3Eyd0JqRnVDa0VtbTF3T0ZKd2ZSbV9FU0o4RGhlOFRfeVpFTXBJSnhDdUd4dEpkM1p3M2R6UjlRWEtUWDNsdlZSZ1ZyS3UxTXZ0WGFfM3NBbDVYQkktdW42bnRKRzJVXzNBekcyOExQeTJWQ2FPaW1uREl3T0FqMlJBbjVKRF8yekFHUWJjTVdWZ2M1amN5clYyUDIxQUpa?oc=5",
         "source": "Bloomberg.com",
-        "published": "2026-12-08T15:09:47+00:00"
+        "published": "2026-12-09T18:10:23+00:00"
       },
       {
-        "id": "e6e1b93301fd1877",
-        "title": "‘Humanity at risk’: Microsoft president says AI is out of control - SMH.com.au",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSm1USmFhREJWSVlDRUNYbWlZWVp3Z2NvVjBaR3p6aENVVXMtWC1OWkIxNFFkRmhlREVMdG9YSVNkWXhKVTc4bE91a0QxSXBKNU5ldk8xanNNNXBpWTlNR3lLeTNDczM0MVF1dkxuazkwbVk2d3hNV3JxVzJzRS1SaENYT2VQWjZ3OGZnR0tIeFNLOEdJY3J6R2U1UHY2WUYxTWdYY1FvSFowOEZrNE1yY1I2ZjhkU2hyUVVqRktJVDhKcUJyTTJOVWplSm5OZw?oc=5",
-        "source": "SMH.com.au",
-        "published": "2026-12-08T21:47:21+00:00"
+        "id": "3c40692db875531d",
+        "title": "Anthropic tries to block Claude AI from being used to crack security systems - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5",
+        "source": "BBC",
+        "published": "2026-12-09T13:08:04+00:00"
+      },
+      {
+        "id": "7af5f6f6de311282",
+        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world - MIT Technology Review",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcFBkMl83VGpDbVNLa0lFbmhWczVodnlhOEZVelg2d3pWcFM0LWNWd2g0Znk2Y0dCZHl6bmNGLTBQRnEwWDdpeUFDTWE5T3R0SHRkU0JYMi1zSVRHT3dJUHpPOUdGVnlCUnF0UmNFZkZaOGpabnVlMjhjS09qWkprbWJBR3NnMllFR2xtR2UwZHAwNmZnRFHSAZsBQVVfeXFMUE1WLUNLN3JXdFVmc3hYZzdfcDF5VWZ2cnlHR19tUXR4c09zNGdDc0docHJYLVpVWGxXUnpaTDNjQ3NhOUtmd3VmdjJ3aGh2akpTd1NUZENJWlptUEpCY2d6cUtxT2RJRlhPVWd5OVdtbnFaYjJYdTBHZElSdjVxNE42NWh0Njd6MUQwUU5TVkd2LUttLXU0QUtkb2c?oc=5",
+        "source": "MIT Technology Review",
+        "published": "2026-12-08T17:00:00+00:00"
+      },
+      {
+        "id": "504fb98754e9f838",
+        "title": "Ukraine’s Next Revolution in Warfare - The Atlantic",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWWh6X1FVSUV2SGVTY25IUVdsTG9MbzY1dzVtSkszSkdBUElsYzcwWFU3VUxrWjJTTi15aDM1ZUk5MTA3cVpzUEZ0YTFNazN3Y0kzV0h3MWJDcEQ0TGw5UnZGSGhQc0szWThHeW9VQlZYYlA3NnhXRU1kdE9IVndkYnpCNWhPTlA2R0NCcTJVZ2FrQQ?oc=5",
+        "source": "The Atlantic",
+        "published": "2026-12-08T12:30:00+00:00"
+      },
+      {
+        "id": "919460c1fc3b0f82",
+        "title": "Will AI Break the Internet? - Jacobin",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdHdvWnkyZUJVd0pWRjZLcjlWM1FJUGtSNHRwb2pTYm1jZFUtMnVSNGV0RHhHcFU4OWNfWFk3aHY5SF9SZUl1WjF6NUR2cktJU1RkTGI0R29nLUI0VXlDVnFtUnNwcTdLZTNLVHFwNkhZUHNSbmpXV3VYM245WWZkN09FeVNVT2s?oc=5",
+        "source": "Jacobin",
+        "published": "2026-12-09T14:40:00+00:00"
+      },
+      {
+        "id": "a009ddc570845a17",
+        "title": "Retailers ramp up anti-theft efforts with new AI technology - KSL",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWXBNQ3kzdkFvdDRQM2VYaGpoY1FKZkVKYmpZT3N3MkYzTjExck1QNnBrOG5nd0xRdFV6dnFlMzZpYUp6anVMU2hXOUMyejJ3WWFFX2I4cTV4RHgzNl9xZHY1bnZGRVBMc1Ruekx0VklwMjRIZFFQMEU5UkVGX21aeFY1RV9VRllfNENybFVfV2d5MnQ5VlNoQ25TMTA?oc=5",
+        "source": "KSL",
+        "published": "2026-12-08T05:00:48+00:00"
       },
       {
         "id": "ea4a4af565e7972a",
@@ -501,39 +508,32 @@
         "published": "2026-12-09T11:04:00+00:00"
       },
       {
-        "id": "919460c1fc3b0f82",
-        "title": "Will AI Break the Internet? - Jacobin",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdHdvWnkyZUJVd0pWRjZLcjlWM1FJUGtSNHRwb2pTYm1jZFUtMnVSNGV0RHhHcFU4OWNfWFk3aHY5SF9SZUl1WjF6NUR2cktJU1RkTGI0R29nLUI0VXlDVnFtUnNwcTdLZTNLVHFwNkhZUHNSbmpXV3VYM245WWZkN09FeVNVT2s?oc=5",
-        "source": "Jacobin",
-        "published": "2026-12-09T14:40:00+00:00"
+        "id": "3f7df3e5cdb588d4",
+        "title": "AI doomerism has gone mainstream but often overlooks the real risks - New Scientist",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc2NyYU5hU2VxSVdOQk4wUDRqa2JMemxIV3d0dlVpUEx3QjZpRnhiNVZid0xQbE0tY2lRYjNFbmV6ek5JNDdlNTNtbzk5YVlVc1E0MVREOTlsVTRxb1Z6dGVKMmk4Y00wOVU0eUIzckVjMFhPajZ0Ui1YY0tHaVAzVmhuanltaUw4WGtuR2VvdHRrenJQZjBhXzNFeTR4dXVEeEdHSkJHLWlMSWNqTFp3SFJGRQ?oc=5",
+        "source": "New Scientist",
+        "published": "2026-12-09T01:53:25+00:00"
       },
       {
-        "id": "89d224ca639fcbc4",
-        "title": "PERSPECTIVE: Why Federal Agencies Need to Test Whether Artificial Intelligence Delivers Real Results - Homeland Security Today",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQVkzalFqVUlTUXQzLUlCSWNYU0xGbC1sbV9mVG1yLUtWeXZFYndWampiMk1nRnFCWDVGYTFzWUNQTXZKNFh0T01IOU1XUGlrOTRNUVlmaWlCeXdEaUVxT2VtUV80M2JSV0pCSDd3V0dRZHpuTEFKNlNlampZcFNXNGNfUFNBQ0gzMC1zcEFrWlJMaEdCSnhsdGloQ0Y1NXVkVFM2R1M3T3lCV0NtNjRhR2RMUjd6bHFLcGdzajdTd1NSbHlZQkotbXJabVFOYW96eHBJMUF3aHBEMUFQNFRxeEhQQ05JTjM3aE1HbHdEb0hNR3BVTVZkTA?oc=5",
-        "source": "Homeland Security Today",
-        "published": "2026-12-09T07:29:41+00:00"
+        "id": "5b03c56770be6073",
+        "title": "California lawmakers launch new session with dozens of proposals to regulate artificial intelligence - ABC10",
+        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNREFRdDd0UzJGbXhtVHVSUHNiYTZ0eVBQektjTEEtMk5kNl9KMVNXa1JFQ2tOVEk2bzlON1R5SGs2cm12WDNDNi1Gc2lkem8tNHNWdE9VTnhzQWctdVdqUVJxOEFoTzg2YktwLXpuNGctRGlmUjFWcFlvX0pJckN1SWV6RFhseTVvVHNMU2ZONEg5bElXblc3NE41SFI0SG1lWEhpeFM2TVgxMXZKT0liSU9mUE1sMjg2S0ZLalVnMHc3SWdYSHgwT18tSTlJc0JKNnR1NDBKNExMOVJKYVp4ZU52bjlORVdhN3RWeFo1R2NxanlLemlXalAwUHBEUW5LVktXbUEya3QzaHZrMEtuX2RlY2h5VUdHbk1mYVB3?oc=5",
+        "source": "ABC10",
+        "published": "2026-12-10T03:01:00+00:00"
       },
       {
-        "id": "1dc98cdcfb13649e",
-        "title": "Companies Can’t Afford to Wait for Congress to Get it Right on AI Regulation - Tech Policy Press",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSTVkc1BsQWQwM29YVGJZQzFpZ0hpR1ZuWDZWcDRVang1LWlwOEdkbHIyc0lRNWpaRlUwa29TLXlnbG5HeWxrRWdRMTg2UXRhQVRkeWhaSFBhLVdBSE9lNG91ZTBoVDlmZEJvUTZ4SjV6dFBsamQ3RzBFcnNOMjZTcVROV2RMcFhiZndIcFJaTzlRQ1YxNVVMRnU3NXVZM09XVTF4TWR5OVk?oc=5",
-        "source": "Tech Policy Press",
-        "published": "2026-12-09T15:18:50+00:00"
+        "id": "b82bfe3eaaacfcd2",
+        "title": "AI has created an invisible governance crisis - Brookings",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0lFdjVMdHFneEs0djd0OTRORjFyM2JKQ01na0c3OVdHci00Qml4Qm5xdzhRTDRCLU9NQVVSQU9hcmRMdE1YUHV6OURTWHdvZXFhdXBsRTFrRmVybkxKU0JNVHZ2NzU0c2VyZEtUeG5PX1UtWXhyTHhyVzYtMHp0a3hrS0lIaTkz?oc=5",
+        "source": "Brookings",
+        "published": "2026-12-09T21:57:38+00:00"
       },
       {
-        "id": "f8fec0150a32b449",
-        "title": "What a Year Experimenting with Artificial Intelligence Taught Us About the Art of Military Planning - Modern War Institute -",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUWMxYzJfMzhwRzZNQXBuR2I3bG9iS0RLTUZ4Qzl4THpYYVAzU3duUWZoaG1nWjFGN05CNF9GdlR5bkU0endiSzVHckVnTHVHUHdoM0daZFVQQzdFMzNtOTJUeGtfTUtLbnpRdjlJcXNTdTBfMkY3aVpOb2pSX0Y1ajI1UThNaV9WbmRKN2J1YWE4MXRqWHFnUEZ6dlpjREdVY05TQnp1VDM1UGJqVlJmMEJvcjBheHNabXB2ek41cGFlTE1t?oc=5",
-        "source": "Modern War Institute -",
-        "published": "2026-12-09T11:51:36+00:00"
-      },
-      {
-        "id": "f989c829be017257",
-        "title": "Wave-powered AI technology tested off Whidbey - South Whidbey Record",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdlZKbTBMVDVoWUpnd0ZvbzFNZmQ5d0NCT2FMVjJzLWZoWlZQMlJSWXFYZE1nbjdrRHV0V2Q5dUxyNW9ma1c3TkpCNlpJTXF5eUk4YmM1TXRoSUdTM25DNnJoWkd5S3FzbHBjb1N1Sl9kb3BrWWZZUm1lUGdFTVRnZkh4ajhoWnpfeHpoNEpUZjhfa0tMN1Bz?oc=5",
-        "source": "South Whidbey Record",
-        "published": "2026-12-09T01:54:03+00:00"
+        "id": "4c9ffc60fb20fa53",
+        "title": "Making AI show its work on cancer data - ASU News",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1JJNzVnRDBUUk1DNWFva3cxdVo0LUVJNDJING55V1gyd2V1cWY4czh0dm5qTzQ0TkFDeDhkTTB3SGxsd1BYajE3ZUFkeU1iSFNDV0IyODQ4c180b0dYVEltQlBiZHh3YmZ1dVA5MVQ2QkxIOG1sODdUMDFnUzRIU2dqcUVrUUlWNDJsc3BHMXFhdw?oc=5",
+        "source": "ASU News",
+        "published": "2026-12-10T03:39:11+00:00"
       }
     ]
   }
